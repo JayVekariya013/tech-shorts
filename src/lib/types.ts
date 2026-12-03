@@ -1,4 +1,5 @@
 import type React from "react";
+import type { LookId } from "../story/looks";
 
 export type Word = { shown: string; spoken: string; key: string; spokenKey: string; s: number; e: number };
 export type Line = { i: number; text: string; shown: string; s: number; e: number; words: Word[] };
@@ -39,4 +40,6 @@ export type EpisodeDef = {
   chapters?: { line: number; title: string }[];
   /** main accent colour (palette name), used for the progress bar and chapter chip */
   accent?: string;
+  /** story look (see STORY-LOOKS.txt). Without it the episode renders in the original box-world style. */
+  look?: LookId;
 };

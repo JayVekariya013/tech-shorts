@@ -1,0 +1,114 @@
+STORY LOOKS: the Indian-mythology picture styles
+================================================
+Three looks, one set of components. An episode picks one with EpisodeDef.look:
+  "papercut"     Layered Paper Cut: warm soft paper layers.
+  "puppet"       Leather Shadow Puppet: glowing lamp-lit screen, perforated leather figures.
+  "pattachitra"  Pattachitra Scroll: bold black outlines, patterned cloth, flower border, cream caption band.
+You write the scene ONCE; the look decides how everything is painted. The pipeline tells you which
+look to use. Don't pick another one and don't hard-code colours that fight it.
+
+Rules A1-A4, A7, A8, A10-A13, Part B and Part C of HOW-THE-VIDEOS-ARE-MADE.txt still apply.
+Parts A5, A6, A9 and Part D (the box-world kit) are replaced by this file.
+
+1. SHAPE OF AN EPISODE
+----------------------
+  import React from "react";
+  import { Character, Animal, Prop, Chariot, Fly, Label, Setting, Burst, Move, Shake, Float, Sfx, defineEpisode, tween, useScene } from "../story";
+  import timing from "../timing/eNN.json";
+
+  export default defineEpisode({
+    id: "eNN", timing, look: "puppet",
+    flags: { progress: true },                       // use the flags you were given
+    scenes: [
+      // L0 "..."
+      ({ at }) => (
+        <>
+          <Setting kind="battlefield" time="dusk" />
+          <Character kind="warrior" pose="aim" weapon="bow" x={380} y={1270} size={1.05} />
+          <Label x={540} y={300} at={at("teer")}>Teer!</Label>
+        </>
+      ),
+      ...one per script line
+    ],
+  });
+
+2. THE CANVAS
+-------------
+1080 x 1920. The ground line is y = 1262: stand people, animals and standing props at y = 1262-1300.
+Everything visible stays between x = 80 and x = 1000 (Pattachitra has a border) and above y = 1340.
+Keep Labels between y = 240 and 600 or so (the chapter chip lives in the top-left, above y = 200).
+Captions are drawn for you below the art. Later JSX is drawn on top of earlier JSX.
+
+3. SETTING (always first in every scene)
+----------------------------------------
+<Setting kind time orb />
+  kind: plain battlefield palace forest yagya village river mountain sky cave
+  time: day dusk night          orb={false} hides the sun/moon
+Change setting or time when the story moves; keep the same one while it stays in one place.
+
+4. CHARACTER
+------------
+<Character kind pose mood weapon x y size flip at out skin cloth cloth2 heads halo feather old />
+  x, y = the point on the ground under the feet. Faces RIGHT; use flip to face left.
+  size 1 is about 800 px tall. Main character 0.95-1.15, two people talking 0.8-0.95, crowd 0.4-0.6.
+  A figure is about 300*size wide (400*size to the front side when aiming a bow).
+  The face is near (x + 40*size, y - 620*size).
+  kind:   warrior king man sage woman queen child deity demon
+  pose:   stand bless namaste point aim raise hold sit
+  mood:   calm happy sad angry shock closed
+  weapon: none bow sword mace chakra staff trishul   (bow + pose="aim" draws the drawn arrow)
+  skin:   fair wheat dusky dark blue green ash
+  cloth / cloth2: red green yellow blue saffron white purple pink brown black
+  heads={10} for Ravana. halo for a god's appearance. feather = Krishna's peacock feather.
+  old = white hair and beard.
+Give each person in the story a fixed set of props (kind, cloth, skin, old) and reuse it in every
+scene, so the viewer recognises them. Define it once at the top of the file:
+  const BHRIGU = { kind: "sage", cloth: "saffron", old: true } as const;
+  <Character {...BHRIGU} x={760} y={1270} flip />
+Act out the line by changing pose and mood on a word:
+  ({ t, at }) => <Character {...BHRIGU} x={540} y={1270} pose={t < at("shaap") ? "stand" : "point"} mood={t < at("shaap") ? "calm" : "angry"} />
+
+5. ANIMALS AND PROPS
+--------------------
+<Animal kind x y size flip at gold color flying />
+  kind: mongoose snake horse elephant deer cow bird fish   (about 300-450 px tall at size 1)
+  mongoose gold={0..1}: how much of it is golden. bird flying: flaps.
+<Prop kind x y size at color tilt full />
+  stand on the ground (y = their foot): fire altar tree hut throne pot bowl rock drum palace mountain scales
+  float (y = their centre):             scroll lotus sun moon bow arrow sword mace chakra conch coins crown dice
+  scales tilt={-1..1}. pot / bowl full. At size 1: throne ~540 tall, tree ~560, palace ~600 wide x 460.
+<Chariot x y size flip at rolling rider={{ kind: "warrior", pose: "aim", weapon: "bow" }} />
+  about 760 px wide at size 1; x, y = ground under the wheel.
+<Fly from={[x,y]} to={[x,y]} at dur size kind="arrow"|"chakra"|"snake-arrow" arc stay />
+
+6. TEXT AND EFFECTS
+-------------------
+<Label x y size tone="main"|"alt"|"danger" at out>1-4 words</Label>   x, y = its centre. size >= 56.
+  Roman Hinglish only, no emoji, no dollar signs. About 14 characters fit at the default size.
+<Burst x y at color="yellow" r />          rays, for a reveal or a hit
+<Shake at amp>...</Shake>                  impact (put Setting OUTSIDE it)
+<Move at dur dx dy scale>...</Move>        slide or zoom (put Setting OUTSIDE it); good for walking in
+<Float amp speed>...</Float>               bobbing, for floating or divine things
+<Sfx name="ding|pop|clunk|whoosh|success|error|tick|buzz|click|beep" at={at("word")} volume />
+
+7. A SHAPE THE KIT DOES NOT HAVE
+--------------------------------
+Draw it once at the top of the episode file with Sprite + Paint, so it takes on the look:
+  const Boar: React.FC<Place> = (p) => (
+    <Sprite {...p}>
+      <Paint parts={[{ role: "fur2", d: "M-150,-90 C-150,-200 90,-210 140,-110 L120,-40 L-130,-40 Z" }]} />
+    </Sprite>
+  );
+Import Sprite, Paint, circle, useLook, type Place from "../story". Origin = the ground point.
+role: skin cloth cloth2 gold hair wood wood2 eyeWhite iris ink lip brick fire fire2 fur fur2
+      furGold furGold2 white string feather leaf leaf2 stone stone2 water
+A part with line: <width> is a stroked line. Don't change files in src/story/; old episodes use them.
+
+8. MAKE IT GOOD
+---------------
+- Show what the line says: who, where, doing what. A viewer with the sound off should follow it.
+- Vary the shot: wide (two or three figures), close (one figure at size 1.5-1.8, feet below the
+  ground line is fine if the face is well placed), and detail (a prop alone, large).
+- Something changes in every scene (pose, mood, an entrance, an arrow, a label, a burst).
+- One idea per scene. No clutter: 1-3 figures, 0-2 props, 0-1 label.
+- On the contact sheet, check that no weapon or label covers a face and nothing is cut off.

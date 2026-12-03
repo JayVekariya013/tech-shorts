@@ -1,0 +1,1535 @@
+{
+ "episode": "e17",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 68.82,
+ "lines": [
+  {
+   "i": 0,
+   "text": "One arrow carried two enemies of Arjun, but Karna knew only one. Who?",
+   "shown": "One arrow carried two enemies of Arjun, but Karna knew only one. Who?",
+   "s": 0.11,
+   "e": 4.7,
+   "words": [
+    {
+     "shown": "One",
+     "spoken": "One",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 0.11,
+     "e": 0.369
+    },
+    {
+     "shown": "arrow",
+     "spoken": "arrow",
+     "key": "arrow",
+     "spokenKey": "arrow",
+     "s": 0.369,
+     "e": 0.756
+    },
+    {
+     "shown": "carried",
+     "spoken": "carried",
+     "key": "carried",
+     "spokenKey": "carried",
+     "s": 0.756,
+     "e": 1.274
+    },
+    {
+     "shown": "two",
+     "spoken": "two",
+     "key": "two",
+     "spokenKey": "two",
+     "s": 1.274,
+     "e": 1.532
+    },
+    {
+     "shown": "enemies",
+     "spoken": "enemies",
+     "key": "enemies",
+     "spokenKey": "enemies",
+     "s": 1.532,
+     "e": 2.179
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 2.179,
+     "e": 2.373
+    },
+    {
+     "shown": "Arjun,",
+     "spoken": "Arjun,",
+     "key": "arjun",
+     "spokenKey": "arjun",
+     "s": 2.373,
+     "e": 2.761
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 2.761,
+     "e": 3.019
+    },
+    {
+     "shown": "Karna",
+     "spoken": "Karna",
+     "key": "karna",
+     "spokenKey": "karna",
+     "s": 3.019,
+     "e": 3.407
+    },
+    {
+     "shown": "knew",
+     "spoken": "knew",
+     "key": "knew",
+     "spokenKey": "knew",
+     "s": 3.407,
+     "e": 3.73
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "key": "only",
+     "spokenKey": "only",
+     "s": 3.73,
+     "e": 4.183
+    },
+    {
+     "shown": "one.",
+     "spoken": "one.",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 4.183,
+     "e": 4.441
+    },
+    {
+     "shown": "Who?",
+     "spoken": "Who?",
+     "key": "who",
+     "spokenKey": "who",
+     "s": 4.441,
+     "e": 4.7
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Kurukshetra. Karna's snake-mouthed arrow is flying straight at your head. You're Arjun.",
+   "shown": "Kurukshetra. Karna's snake-mouthed arrow is flying straight at your head. You're Arjun.",
+   "s": 4.91,
+   "e": 10.19,
+   "words": [
+    {
+     "shown": "Kurukshetra.",
+     "spoken": "Kurukshetra.",
+     "key": "kurukshetra",
+     "spokenKey": "kurukshetra",
+     "s": 4.91,
+     "e": 5.546
+    },
+    {
+     "shown": "Karna's",
+     "spoken": "Karna's",
+     "key": "karna's",
+     "spokenKey": "karna's",
+     "s": 5.546,
+     "e": 5.888
+    },
+    {
+     "shown": "snake-mouthed",
+     "spoken": "snake-mouthed",
+     "key": "snake-mouthed",
+     "spokenKey": "snake-mouthed",
+     "s": 5.888,
+     "e": 6.572
+    },
+    {
+     "shown": "arrow",
+     "spoken": "arrow",
+     "key": "arrow",
+     "spokenKey": "arrow",
+     "s": 6.572,
+     "e": 6.866
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 6.866,
+     "e": 7.012
+    },
+    {
+     "shown": "flying",
+     "spoken": "flying",
+     "key": "flying",
+     "spokenKey": "flying",
+     "s": 7.012,
+     "e": 7.403
+    },
+    {
+     "shown": "straight",
+     "spoken": "straight",
+     "key": "straight",
+     "spokenKey": "straight",
+     "s": 7.403,
+     "e": 7.746
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "key": "at",
+     "spokenKey": "at",
+     "s": 7.746,
+     "e": 7.941
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 7.941,
+     "e": 8.186
+    },
+    {
+     "shown": "head.",
+     "spoken": "head.",
+     "key": "head",
+     "spokenKey": "head",
+     "s": 8.186,
+     "e": 8.43
+    },
+    {
+     "shown": "You're",
+     "spoken": "You're",
+     "key": "you're",
+     "spokenKey": "you're",
+     "s": 8.64,
+     "e": 9.475
+    },
+    {
+     "shown": "Arjun.",
+     "spoken": "Arjun.",
+     "key": "arjun",
+     "spokenKey": "arjun",
+     "s": 9.475,
+     "e": 10.19
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Krishna stamps the chariot one cubit into the earth. Clang! Your crown flies off.",
+   "shown": "Krishna stamps the chariot one cubit into the earth. Clang! Your crown flies off.",
+   "s": 10.4,
+   "e": 15.59,
+   "words": [
+    {
+     "shown": "Krishna",
+     "spoken": "Krishna",
+     "key": "krishna",
+     "spokenKey": "krishna",
+     "s": 10.4,
+     "e": 10.733
+    },
+    {
+     "shown": "stamps",
+     "spoken": "stamps",
+     "key": "stamps",
+     "spokenKey": "stamps",
+     "s": 10.733,
+     "e": 11.114
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 11.114,
+     "e": 11.256
+    },
+    {
+     "shown": "chariot",
+     "spoken": "chariot",
+     "key": "chariot",
+     "spokenKey": "chariot",
+     "s": 11.256,
+     "e": 11.732
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 11.732,
+     "e": 11.923
+    },
+    {
+     "shown": "cubit",
+     "spoken": "cubit",
+     "key": "cubit",
+     "spokenKey": "cubit",
+     "s": 11.923,
+     "e": 12.351
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "key": "into",
+     "spokenKey": "into",
+     "s": 12.351,
+     "e": 12.684
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 12.684,
+     "e": 12.827
+    },
+    {
+     "shown": "earth.",
+     "spoken": "earth.",
+     "key": "earth",
+     "spokenKey": "earth",
+     "s": 12.827,
+     "e": 13.065
+    },
+    {
+     "shown": "Clang!",
+     "spoken": "Clang!",
+     "key": "clang",
+     "spokenKey": "clang",
+     "s": 13.065,
+     "e": 13.35
+    },
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 13.86,
+     "e": 14.253
+    },
+    {
+     "shown": "crown",
+     "spoken": "crown",
+     "key": "crown",
+     "spokenKey": "crown",
+     "s": 14.253,
+     "e": 14.804
+    },
+    {
+     "shown": "flies",
+     "spoken": "flies",
+     "key": "flies",
+     "spokenKey": "flies",
+     "s": 14.804,
+     "e": 15.354
+    },
+    {
+     "shown": "off.",
+     "spoken": "off.",
+     "key": "off",
+     "spokenKey": "off",
+     "s": 15.354,
+     "e": 15.59
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Now rewind, years back. Khandav forest is burning, and Arjun's arrows block escape.",
+   "shown": "Now rewind, years back. Khandav forest is burning, and Arjun's arrows block escape.",
+   "s": 15.8,
+   "e": 21.41,
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "key": "now",
+     "spokenKey": "now",
+     "s": 15.8,
+     "e": 16.06
+    },
+    {
+     "shown": "rewind,",
+     "spoken": "rewind,",
+     "key": "rewind",
+     "spokenKey": "rewind",
+     "s": 16.06,
+     "e": 16.58
+    },
+    {
+     "shown": "years",
+     "spoken": "years",
+     "key": "years",
+     "spokenKey": "years",
+     "s": 16.92,
+     "e": 17.209
+    },
+    {
+     "shown": "back.",
+     "spoken": "back.",
+     "key": "back",
+     "spokenKey": "back",
+     "s": 17.209,
+     "e": 17.45
+    },
+    {
+     "shown": "Khandav",
+     "spoken": "Khandav",
+     "key": "khandav",
+     "spokenKey": "khandav",
+     "s": 17.75,
+     "e": 18.162
+    },
+    {
+     "shown": "forest",
+     "spoken": "forest",
+     "key": "forest",
+     "spokenKey": "forest",
+     "s": 18.162,
+     "e": 18.574
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 18.574,
+     "e": 18.728
+    },
+    {
+     "shown": "burning,",
+     "spoken": "burning,",
+     "key": "burning",
+     "spokenKey": "burning",
+     "s": 18.728,
+     "e": 19.14
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 19.52,
+     "e": 19.749
+    },
+    {
+     "shown": "Arjun's",
+     "spoken": "Arjun's",
+     "key": "arjun's",
+     "spokenKey": "arjun's",
+     "s": 19.749,
+     "e": 20.265
+    },
+    {
+     "shown": "arrows",
+     "spoken": "arrows",
+     "key": "arrows",
+     "spokenKey": "arrows",
+     "s": 20.265,
+     "e": 20.665
+    },
+    {
+     "shown": "block",
+     "spoken": "block",
+     "key": "block",
+     "spokenKey": "block",
+     "s": 20.665,
+     "e": 20.952
+    },
+    {
+     "shown": "escape.",
+     "spoken": "escape.",
+     "key": "escape",
+     "spokenKey": "escape",
+     "s": 20.952,
+     "e": 21.41
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Trapped inside is a young serpent, Ashwasen, son of Takshak.",
+   "shown": "Trapped inside is a young serpent, Ashwasen, son of Takshak.",
+   "s": 21.62,
+   "e": 25.57,
+   "words": [
+    {
+     "shown": "Trapped",
+     "spoken": "Trapped",
+     "key": "trapped",
+     "spokenKey": "trapped",
+     "s": 21.62,
+     "e": 22.018
+    },
+    {
+     "shown": "inside",
+     "spoken": "inside",
+     "key": "inside",
+     "spokenKey": "inside",
+     "s": 22.018,
+     "e": 22.53
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 22.53,
+     "e": 22.7
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 22.7,
+     "e": 22.814
+    },
+    {
+     "shown": "young",
+     "spoken": "young",
+     "key": "young",
+     "spokenKey": "young",
+     "s": 22.814,
+     "e": 23.098
+    },
+    {
+     "shown": "serpent,",
+     "spoken": "serpent,",
+     "key": "serpent",
+     "spokenKey": "serpent",
+     "s": 23.098,
+     "e": 23.61
+    },
+    {
+     "shown": "Ashwasen,",
+     "spoken": "Ashwasen,",
+     "key": "ashwasen",
+     "spokenKey": "ashwasen",
+     "s": 23.93,
+     "e": 24.59
+    },
+    {
+     "shown": "son",
+     "spoken": "son",
+     "key": "son",
+     "spokenKey": "son",
+     "s": 24.82,
+     "e": 25.034
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 25.034,
+     "e": 25.195
+    },
+    {
+     "shown": "Takshak.",
+     "spoken": "Takshak.",
+     "key": "takshak",
+     "spokenKey": "takshak",
+     "s": 25.195,
+     "e": 25.57
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "His mother swallows him to save him, and rises into the sky.",
+   "shown": "His mother swallows him to save him, and rises into the sky.",
+   "s": 25.78,
+   "e": 30,
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 25.78,
+     "e": 26.036
+    },
+    {
+     "shown": "mother",
+     "spoken": "mother",
+     "key": "mother",
+     "spokenKey": "mother",
+     "s": 26.036,
+     "e": 26.42
+    },
+    {
+     "shown": "swallows",
+     "spoken": "swallows",
+     "key": "swallows",
+     "spokenKey": "swallows",
+     "s": 26.42,
+     "e": 26.932
+    },
+    {
+     "shown": "him",
+     "spoken": "him",
+     "key": "him",
+     "spokenKey": "him",
+     "s": 26.932,
+     "e": 27.188
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 27.188,
+     "e": 27.444
+    },
+    {
+     "shown": "save",
+     "spoken": "save",
+     "key": "save",
+     "spokenKey": "save",
+     "s": 27.444,
+     "e": 27.764
+    },
+    {
+     "shown": "him,",
+     "spoken": "him,",
+     "key": "him",
+     "spokenKey": "him",
+     "s": 27.764,
+     "e": 28.02
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 28.35,
+     "e": 28.57
+    },
+    {
+     "shown": "rises",
+     "spoken": "rises",
+     "key": "rises",
+     "spokenKey": "rises",
+     "s": 28.57,
+     "e": 29.12
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "key": "into",
+     "spokenKey": "into",
+     "s": 29.12,
+     "e": 29.505
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 29.505,
+     "e": 29.67
+    },
+    {
+     "shown": "sky.",
+     "spoken": "sky.",
+     "key": "sky",
+     "spokenKey": "sky",
+     "s": 29.67,
+     "e": 30
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Swish. Arjun's arrow cuts off her head.",
+   "shown": "Swish. Arjun's arrow cuts off her head.",
+   "s": 30.21,
+   "e": 32.58,
+   "words": [
+    {
+     "shown": "Swish.",
+     "spoken": "Swish.",
+     "key": "swish",
+     "spokenKey": "swish",
+     "s": 30.21,
+     "e": 30.53
+    },
+    {
+     "shown": "Arjun's",
+     "spoken": "Arjun's",
+     "key": "arjun's",
+     "spokenKey": "arjun's",
+     "s": 30.53,
+     "e": 31.107
+    },
+    {
+     "shown": "arrow",
+     "spoken": "arrow",
+     "key": "arrow",
+     "spokenKey": "arrow",
+     "s": 31.107,
+     "e": 31.491
+    },
+    {
+     "shown": "cuts",
+     "spoken": "cuts",
+     "key": "cuts",
+     "spokenKey": "cuts",
+     "s": 31.491,
+     "e": 31.811
+    },
+    {
+     "shown": "off",
+     "spoken": "off",
+     "key": "off",
+     "spokenKey": "off",
+     "s": 31.811,
+     "e": 32.004
+    },
+    {
+     "shown": "her",
+     "spoken": "her",
+     "key": "her",
+     "spokenKey": "her",
+     "s": 32.004,
+     "e": 32.26
+    },
+    {
+     "shown": "head.",
+     "spoken": "head.",
+     "key": "head",
+     "spokenKey": "head",
+     "s": 32.26,
+     "e": 32.58
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Then Indra sends a fierce wind, Arjun is dazed, and Ashwasen slips away.",
+   "shown": "Then Indra sends a fierce wind, Arjun is dazed, and Ashwasen slips away.",
+   "s": 32.79,
+   "e": 37.68,
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "key": "then",
+     "spokenKey": "then",
+     "s": 32.79,
+     "e": 33.082
+    },
+    {
+     "shown": "Indra",
+     "spoken": "Indra",
+     "key": "indra",
+     "spokenKey": "indra",
+     "s": 33.082,
+     "e": 33.433
+    },
+    {
+     "shown": "sends",
+     "spoken": "sends",
+     "key": "sends",
+     "spokenKey": "sends",
+     "s": 33.433,
+     "e": 33.842
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 33.842,
+     "e": 33.959
+    },
+    {
+     "shown": "fierce",
+     "spoken": "fierce",
+     "key": "fierce",
+     "spokenKey": "fierce",
+     "s": 33.959,
+     "e": 34.368
+    },
+    {
+     "shown": "wind,",
+     "spoken": "wind,",
+     "key": "wind",
+     "spokenKey": "wind",
+     "s": 34.368,
+     "e": 34.66
+    },
+    {
+     "shown": "Arjun",
+     "spoken": "Arjun",
+     "key": "arjun",
+     "spokenKey": "arjun",
+     "s": 35,
+     "e": 35.356
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 35.356,
+     "e": 35.534
+    },
+    {
+     "shown": "dazed,",
+     "spoken": "dazed,",
+     "key": "dazed",
+     "spokenKey": "dazed",
+     "s": 35.534,
+     "e": 35.89
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 36.31,
+     "e": 36.529
+    },
+    {
+     "shown": "Ashwasen",
+     "spoken": "Ashwasen",
+     "key": "ashwasen",
+     "spokenKey": "ashwasen",
+     "s": 36.529,
+     "e": 37.077
+    },
+    {
+     "shown": "slips",
+     "spoken": "slips",
+     "key": "slips",
+     "spokenKey": "slips",
+     "s": 37.077,
+     "e": 37.406
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "key": "away",
+     "spokenKey": "away",
+     "s": 37.406,
+     "e": 37.68
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "He doesn't forget. At Kurukshetra, he secretly enters Karna's arrow.",
+   "shown": "He doesn't forget. At Kurukshetra, he secretly enters Karna's arrow.",
+   "s": 37.89,
+   "e": 42.49,
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 37.89,
+     "e": 38.051
+    },
+    {
+     "shown": "doesn't",
+     "spoken": "doesn't",
+     "key": "doesn't",
+     "spokenKey": "doesn't",
+     "s": 38.051,
+     "e": 38.427
+    },
+    {
+     "shown": "forget.",
+     "spoken": "forget.",
+     "key": "forget",
+     "spokenKey": "forget",
+     "s": 38.427,
+     "e": 38.91
+    },
+    {
+     "shown": "At",
+     "spoken": "At",
+     "key": "at",
+     "spokenKey": "at",
+     "s": 39.32,
+     "e": 39.534
+    },
+    {
+     "shown": "Kurukshetra,",
+     "spoken": "Kurukshetra,",
+     "key": "kurukshetra",
+     "spokenKey": "kurukshetra",
+     "s": 39.534,
+     "e": 40.23
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 40.51,
+     "e": 40.68
+    },
+    {
+     "shown": "secretly",
+     "spoken": "secretly",
+     "key": "secretly",
+     "spokenKey": "secretly",
+     "s": 40.68,
+     "e": 41.302
+    },
+    {
+     "shown": "enters",
+     "spoken": "enters",
+     "key": "enters",
+     "spokenKey": "enters",
+     "s": 41.302,
+     "e": 41.755
+    },
+    {
+     "shown": "Karna's",
+     "spoken": "Karna's",
+     "key": "karna's",
+     "spokenKey": "karna's",
+     "s": 41.755,
+     "e": 42.151
+    },
+    {
+     "shown": "arrow.",
+     "spoken": "arrow.",
+     "key": "arrow",
+     "spokenKey": "arrow",
+     "s": 42.151,
+     "e": 42.49
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "But here's the part most people miss. Karna had no idea.",
+   "shown": "But here's the part most people miss. Karna had no idea.",
+   "s": 42.7,
+   "e": 46.43,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 42.7,
+     "e": 42.931
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 42.931,
+     "e": 43.45
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 43.45,
+     "e": 43.623
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 43.623,
+     "e": 43.969
+    },
+    {
+     "shown": "most",
+     "spoken": "most",
+     "key": "most",
+     "spokenKey": "most",
+     "s": 43.969,
+     "e": 44.315
+    },
+    {
+     "shown": "people",
+     "spoken": "people",
+     "key": "people",
+     "spokenKey": "people",
+     "s": 44.315,
+     "e": 44.719
+    },
+    {
+     "shown": "miss.",
+     "spoken": "miss.",
+     "key": "miss",
+     "spokenKey": "miss",
+     "s": 44.719,
+     "e": 44.95
+    },
+    {
+     "shown": "Karna",
+     "spoken": "Karna",
+     "key": "karna",
+     "spokenKey": "karna",
+     "s": 45.29,
+     "e": 45.564
+    },
+    {
+     "shown": "had",
+     "spoken": "had",
+     "key": "had",
+     "spokenKey": "had",
+     "s": 45.564,
+     "e": 45.792
+    },
+    {
+     "shown": "no",
+     "spoken": "no",
+     "key": "no",
+     "spokenKey": "no",
+     "s": 45.792,
+     "e": 45.974
+    },
+    {
+     "shown": "idea.",
+     "spoken": "idea.",
+     "key": "idea",
+     "spokenKey": "idea",
+     "s": 45.974,
+     "e": 46.43
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "The snake returns and says, \"You shot without seeing me. Shoot again.\"",
+   "shown": "The snake returns and says, \"You shot without seeing me. Shoot again.\"",
+   "s": 46.64,
+   "e": 50.94,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 46.64,
+     "e": 46.823
+    },
+    {
+     "shown": "snake",
+     "spoken": "snake",
+     "key": "snake",
+     "spokenKey": "snake",
+     "s": 46.823,
+     "e": 47.19
+    },
+    {
+     "shown": "returns",
+     "spoken": "returns",
+     "key": "returns",
+     "spokenKey": "returns",
+     "s": 47.19,
+     "e": 47.68
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 47.68,
+     "e": 47.924
+    },
+    {
+     "shown": "says,",
+     "spoken": "says,",
+     "key": "says",
+     "spokenKey": "says",
+     "s": 47.924,
+     "e": 48.23
+    },
+    {
+     "shown": "\"You",
+     "spoken": "\"You",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 48.66,
+     "e": 48.817
+    },
+    {
+     "shown": "shot",
+     "spoken": "shot",
+     "key": "shot",
+     "spokenKey": "shot",
+     "s": 48.817,
+     "e": 48.974
+    },
+    {
+     "shown": "without",
+     "spoken": "without",
+     "key": "without",
+     "spokenKey": "without",
+     "s": 48.974,
+     "e": 49.287
+    },
+    {
+     "shown": "seeing",
+     "spoken": "seeing",
+     "key": "seeing",
+     "spokenKey": "seeing",
+     "s": 49.287,
+     "e": 49.522
+    },
+    {
+     "shown": "me.",
+     "spoken": "me.",
+     "key": "me",
+     "spokenKey": "me",
+     "s": 49.522,
+     "e": 49.64
+    },
+    {
+     "shown": "Shoot",
+     "spoken": "Shoot",
+     "key": "shoot",
+     "spokenKey": "shoot",
+     "s": 49.84,
+     "e": 50.34
+    },
+    {
+     "shown": "again.\"",
+     "spoken": "again.\"",
+     "key": "again",
+     "spokenKey": "again",
+     "s": 50.34,
+     "e": 50.94
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Karna asks who he is, and hears the whole revenge story.",
+   "shown": "Karna asks who he is, and hears the whole revenge story.",
+   "s": 51.15,
+   "e": 54.66,
+   "words": [
+    {
+     "shown": "Karna",
+     "spoken": "Karna",
+     "key": "karna",
+     "spokenKey": "karna",
+     "s": 51.15,
+     "e": 51.51
+    },
+    {
+     "shown": "asks",
+     "spoken": "asks",
+     "key": "asks",
+     "spokenKey": "asks",
+     "s": 51.51,
+     "e": 51.87
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "key": "who",
+     "spokenKey": "who",
+     "s": 51.87,
+     "e": 52.11
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 52.11,
+     "e": 52.29
+    },
+    {
+     "shown": "is,",
+     "spoken": "is,",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 52.29,
+     "e": 52.47
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 52.88,
+     "e": 53.089
+    },
+    {
+     "shown": "hears",
+     "spoken": "hears",
+     "key": "hears",
+     "spokenKey": "hears",
+     "s": 53.089,
+     "e": 53.456
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 53.456,
+     "e": 53.613
+    },
+    {
+     "shown": "whole",
+     "spoken": "whole",
+     "key": "whole",
+     "spokenKey": "whole",
+     "s": 53.613,
+     "e": 53.875
+    },
+    {
+     "shown": "revenge",
+     "spoken": "revenge",
+     "key": "revenge",
+     "spokenKey": "revenge",
+     "s": 53.875,
+     "e": 54.294
+    },
+    {
+     "shown": "story.",
+     "spoken": "story.",
+     "key": "story",
+     "spokenKey": "story",
+     "s": 54.294,
+     "e": 54.66
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "His answer? Nope. He won't win on someone else's strength, or shoot that arrow twice.",
+   "shown": "His answer? Nope. He won't win on someone else's strength, or shoot that arrow twice.",
+   "s": 54.87,
+   "e": 60.18,
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 54.87,
+     "e": 55.106
+    },
+    {
+     "shown": "answer?",
+     "spoken": "answer?",
+     "key": "answer",
+     "spokenKey": "answer",
+     "s": 55.106,
+     "e": 55.52
+    },
+    {
+     "shown": "Nope.",
+     "spoken": "Nope.",
+     "key": "nope",
+     "spokenKey": "nope",
+     "s": 55.74,
+     "e": 55.97
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 56.39,
+     "e": 56.543
+    },
+    {
+     "shown": "won't",
+     "spoken": "won't",
+     "key": "won't",
+     "spokenKey": "won't",
+     "s": 56.543,
+     "e": 56.849
+    },
+    {
+     "shown": "win",
+     "spoken": "win",
+     "key": "win",
+     "spokenKey": "win",
+     "s": 56.849,
+     "e": 57.053
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "key": "on",
+     "spokenKey": "on",
+     "s": 57.053,
+     "e": 57.206
+    },
+    {
+     "shown": "someone",
+     "spoken": "someone",
+     "key": "someone",
+     "spokenKey": "someone",
+     "s": 57.206,
+     "e": 57.664
+    },
+    {
+     "shown": "else's",
+     "spoken": "else's",
+     "key": "else's",
+     "spokenKey": "else's",
+     "s": 57.664,
+     "e": 58.021
+    },
+    {
+     "shown": "strength,",
+     "spoken": "strength,",
+     "key": "strength",
+     "spokenKey": "strength",
+     "s": 58.021,
+     "e": 58.48
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "key": "or",
+     "spokenKey": "or",
+     "s": 58.86,
+     "e": 59.012
+    },
+    {
+     "shown": "shoot",
+     "spoken": "shoot",
+     "key": "shoot",
+     "spokenKey": "shoot",
+     "s": 59.012,
+     "e": 59.266
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 59.266,
+     "e": 59.52
+    },
+    {
+     "shown": "arrow",
+     "spoken": "arrow",
+     "key": "arrow",
+     "spokenKey": "arrow",
+     "s": 59.52,
+     "e": 59.825
+    },
+    {
+     "shown": "twice.",
+     "spoken": "twice.",
+     "key": "twice",
+     "spokenKey": "twice",
+     "s": 59.825,
+     "e": 60.18
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "So Ashwasen attacks alone. Six arrows from Arjun, and he falls.",
+   "shown": "So Ashwasen attacks alone. Six arrows from Arjun, and he falls.",
+   "s": 60.39,
+   "e": 64.94,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 60.39,
+     "e": 60.645
+    },
+    {
+     "shown": "Ashwasen",
+     "spoken": "Ashwasen",
+     "key": "ashwasen",
+     "spokenKey": "ashwasen",
+     "s": 60.645,
+     "e": 61.282
+    },
+    {
+     "shown": "attacks",
+     "spoken": "attacks",
+     "key": "attacks",
+     "spokenKey": "attacks",
+     "s": 61.282,
+     "e": 61.728
+    },
+    {
+     "shown": "alone.",
+     "spoken": "alone.",
+     "key": "alone",
+     "spokenKey": "alone",
+     "s": 61.728,
+     "e": 62.11
+    },
+    {
+     "shown": "Six",
+     "spoken": "Six",
+     "key": "six",
+     "spokenKey": "six",
+     "s": 62.59,
+     "e": 62.905
+    },
+    {
+     "shown": "arrows",
+     "spoken": "arrows",
+     "key": "arrows",
+     "spokenKey": "arrows",
+     "s": 62.905,
+     "e": 63.347
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "key": "from",
+     "spokenKey": "from",
+     "s": 63.347,
+     "e": 63.662
+    },
+    {
+     "shown": "Arjun,",
+     "spoken": "Arjun,",
+     "key": "arjun",
+     "spokenKey": "arjun",
+     "s": 63.662,
+     "e": 64.04
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 64.24,
+     "e": 64.473
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 64.473,
+     "e": 64.648
+    },
+    {
+     "shown": "falls.",
+     "spoken": "falls.",
+     "key": "falls",
+     "spokenKey": "falls",
+     "s": 64.648,
+     "e": 64.94
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Karna refused his help, and that's how you learn that...",
+   "shown": "Karna refused his help, and that's how you learn that...",
+   "s": 65.15,
+   "e": 68.46,
+   "words": [
+    {
+     "shown": "Karna",
+     "spoken": "Karna",
+     "key": "karna",
+     "spokenKey": "karna",
+     "s": 65.15,
+     "e": 65.443
+    },
+    {
+     "shown": "refused",
+     "spoken": "refused",
+     "key": "refused",
+     "spokenKey": "refused",
+     "s": 65.443,
+     "e": 65.882
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 65.882,
+     "e": 66.077
+    },
+    {
+     "shown": "help,",
+     "spoken": "help,",
+     "key": "help",
+     "spokenKey": "help",
+     "s": 66.077,
+     "e": 66.37
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 66.75,
+     "e": 66.978
+    },
+    {
+     "shown": "that's",
+     "spoken": "that's",
+     "key": "that's",
+     "spokenKey": "that's",
+     "s": 66.978,
+     "e": 67.377
+    },
+    {
+     "shown": "how",
+     "spoken": "how",
+     "key": "how",
+     "spokenKey": "how",
+     "s": 67.377,
+     "e": 67.662
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 67.662,
+     "e": 67.89
+    },
+    {
+     "shown": "learn",
+     "spoken": "learn",
+     "key": "learn",
+     "spokenKey": "learn",
+     "s": 67.89,
+     "e": 68.175
+    },
+    {
+     "shown": "that...",
+     "spoken": "that...",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 68.175,
+     "e": 68.46
+    }
+   ]
+  }
+ ]
+}

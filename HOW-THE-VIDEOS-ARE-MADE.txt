@@ -4,6 +4,10 @@ tech-shorts turns a script (src/scripts.json) into a 1080x1920, 60 fps YouTube S
 in code: the "box world" look. There is no stock footage, AI imagery or emoji. Every picture is built
 from chunky outlined boxes, flat colours and hard shadows in React (Remotion).
 
+STORY LOOKS: Indian-mythology episodes use one of three illustrated looks (papercut, puppet,
+pattachitra) instead of the box world. If you are given a look, read STORY-LOOKS.txt too; it says
+which parts of this file it replaces.
+
 PART A: RULES (read these first, every time)
 --------------------------------------------
 A1. Never change the script's words. They are already fact-checked. If the voice says a word wrong,

@@ -1,0 +1,1366 @@
+{
+ "episode": "e18",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 63.32,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You think a mongoose just fights snakes? This one judged an emperor. How?",
+   "shown": "You think a mongoose just fights snakes? This one judged an emperor. How?",
+   "s": 0.11,
+   "e": 4.73,
+   "words": [
+    {
+     "shown": "You",
+     "spoken": "You",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 0.11,
+     "e": 0.249
+    },
+    {
+     "shown": "think",
+     "spoken": "think",
+     "key": "think",
+     "spokenKey": "think",
+     "s": 0.249,
+     "e": 0.459
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 0.459,
+     "e": 0.528
+    },
+    {
+     "shown": "mongoose",
+     "spoken": "mongoose",
+     "key": "mongoose",
+     "spokenKey": "mongoose",
+     "s": 0.528,
+     "e": 0.807
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "key": "just",
+     "spokenKey": "just",
+     "s": 0.807,
+     "e": 0.982
+    },
+    {
+     "shown": "fights",
+     "spoken": "fights",
+     "key": "fights",
+     "spokenKey": "fights",
+     "s": 0.982,
+     "e": 1.226
+    },
+    {
+     "shown": "snakes?",
+     "spoken": "snakes?",
+     "key": "snakes",
+     "spokenKey": "snakes",
+     "s": 1.226,
+     "e": 1.47
+    },
+    {
+     "shown": "This",
+     "spoken": "This",
+     "key": "this",
+     "spokenKey": "this",
+     "s": 1.72,
+     "e": 2.096
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 2.096,
+     "e": 2.472
+    },
+    {
+     "shown": "judged",
+     "spoken": "judged",
+     "key": "judged",
+     "spokenKey": "judged",
+     "s": 2.472,
+     "e": 2.943
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "key": "an",
+     "spokenKey": "an",
+     "s": 2.943,
+     "e": 3.319
+    },
+    {
+     "shown": "emperor.",
+     "spoken": "emperor.",
+     "key": "emperor",
+     "spokenKey": "emperor",
+     "s": 3.319,
+     "e": 4.26
+    },
+    {
+     "shown": "How?",
+     "spoken": "How?",
+     "key": "how",
+     "spokenKey": "how",
+     "s": 4.26,
+     "e": 4.73
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Picture Yudhishthir's giant Ashwamedh yagya. Gifts everywhere. Then a half-golden mongoose appears.",
+   "shown": "Picture Yudhishthir's giant Ashwamedh yagya. Gifts everywhere. Then a half-golden mongoose appears.",
+   "s": 4.94,
+   "e": 11.55,
+   "words": [
+    {
+     "shown": "Picture",
+     "spoken": "Picture",
+     "key": "picture",
+     "spokenKey": "picture",
+     "s": 4.94,
+     "e": 5.37
+    },
+    {
+     "shown": "Yudhishthir's",
+     "spoken": "Yudhishthir's",
+     "key": "yudhishthir's",
+     "spokenKey": "yudhishthir's",
+     "s": 5.37,
+     "e": 6.167
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "key": "giant",
+     "spokenKey": "giant",
+     "s": 6.167,
+     "e": 6.658
+    },
+    {
+     "shown": "Ashwamedh",
+     "spoken": "Ashwamedh",
+     "key": "ashwamedh",
+     "spokenKey": "ashwamedh",
+     "s": 6.658,
+     "e": 7.333
+    },
+    {
+     "shown": "yagya.",
+     "spoken": "yagya.",
+     "key": "yagya",
+     "spokenKey": "yagya",
+     "s": 7.333,
+     "e": 7.64
+    },
+    {
+     "shown": "Gifts",
+     "spoken": "Gifts",
+     "key": "gifts",
+     "spokenKey": "gifts",
+     "s": 8,
+     "e": 8.267
+    },
+    {
+     "shown": "everywhere.",
+     "spoken": "everywhere.",
+     "key": "everywhere",
+     "spokenKey": "everywhere",
+     "s": 8.267,
+     "e": 8.98
+    },
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "key": "then",
+     "spokenKey": "then",
+     "s": 9.38,
+     "e": 9.673
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 9.673,
+     "e": 9.791
+    },
+    {
+     "shown": "half-golden",
+     "spoken": "half-golden",
+     "key": "half-golden",
+     "spokenKey": "half-golden",
+     "s": 9.791,
+     "e": 10.553
+    },
+    {
+     "shown": "mongoose",
+     "spoken": "mongoose",
+     "key": "mongoose",
+     "spokenKey": "mongoose",
+     "s": 10.553,
+     "e": 11.022
+    },
+    {
+     "shown": "appears.",
+     "spoken": "appears.",
+     "key": "appears",
+     "spokenKey": "appears",
+     "s": 11.022,
+     "e": 11.55
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "He thunders, \"Yeh yagya thode sattu-daan jitna nahi!\"",
+   "shown": "He thunders, \"Yeh yagya thode sattu-daan jitna nahi!\"",
+   "s": 11.76,
+   "e": 14.97,
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 11.76,
+     "e": 11.922
+    },
+    {
+     "shown": "thunders,",
+     "spoken": "thunders,",
+     "key": "thunders",
+     "spokenKey": "thunders",
+     "s": 11.922,
+     "e": 12.41
+    },
+    {
+     "shown": "\"Yeh",
+     "spoken": "\"Yeh",
+     "key": "yeh",
+     "spokenKey": "yeh",
+     "s": 12.72,
+     "e": 12.925
+    },
+    {
+     "shown": "yagya",
+     "spoken": "yagya",
+     "key": "yagya",
+     "spokenKey": "yagya",
+     "s": 12.925,
+     "e": 13.18
+    },
+    {
+     "shown": "thode",
+     "spoken": "thode",
+     "key": "thode",
+     "spokenKey": "thode",
+     "s": 13.18,
+     "e": 13.64
+    },
+    {
+     "shown": "sattu-daan",
+     "spoken": "sattu-daan",
+     "key": "sattu-daan",
+     "spokenKey": "sattu-daan",
+     "s": 13.64,
+     "e": 14.254
+    },
+    {
+     "shown": "jitna",
+     "spoken": "jitna",
+     "key": "jitna",
+     "spokenKey": "jitna",
+     "s": 14.254,
+     "e": 14.663
+    },
+    {
+     "shown": "nahi!\"",
+     "spoken": "nahi!\"",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 14.663,
+     "e": 14.97
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Flashback. Famine. A poor Brahmin, his wife, son and daughter-in-law are starving.",
+   "shown": "Flashback. Famine. A poor Brahmin, his wife, son and daughter-in-law are starving.",
+   "s": 15.18,
+   "e": 20.32,
+   "words": [
+    {
+     "shown": "Flashback.",
+     "spoken": "Flashback.",
+     "key": "flashback",
+     "spokenKey": "flashback",
+     "s": 15.18,
+     "e": 15.63
+    },
+    {
+     "shown": "Famine.",
+     "spoken": "Famine.",
+     "key": "famine",
+     "spokenKey": "famine",
+     "s": 15.86,
+     "e": 16.2
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 16.5,
+     "e": 16.604
+    },
+    {
+     "shown": "poor",
+     "spoken": "poor",
+     "key": "poor",
+     "spokenKey": "poor",
+     "s": 16.604,
+     "e": 16.863
+    },
+    {
+     "shown": "Brahmin,",
+     "spoken": "Brahmin,",
+     "key": "brahmin",
+     "spokenKey": "brahmin",
+     "s": 16.863,
+     "e": 17.33
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 17.6,
+     "e": 17.78
+    },
+    {
+     "shown": "wife,",
+     "spoken": "wife,",
+     "key": "wife",
+     "spokenKey": "wife",
+     "s": 17.78,
+     "e": 18.05
+    },
+    {
+     "shown": "son",
+     "spoken": "son",
+     "key": "son",
+     "spokenKey": "son",
+     "s": 18.38,
+     "e": 18.615
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 18.615,
+     "e": 18.85
+    },
+    {
+     "shown": "daughter-in-law",
+     "spoken": "daughter-in-law",
+     "key": "daughter-in-law",
+     "spokenKey": "daughter-in-law",
+     "s": 18.85,
+     "e": 19.497
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "key": "are",
+     "spokenKey": "are",
+     "s": 19.497,
+     "e": 19.732
+    },
+    {
+     "shown": "starving.",
+     "spoken": "starving.",
+     "key": "starving",
+     "spokenKey": "starving",
+     "s": 19.732,
+     "e": 20.32
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "They finally get some barley, make sattu, and split it four ways.",
+   "shown": "They finally get some barley, make sattu, and split it four ways.",
+   "s": 20.53,
+   "e": 24.72,
+   "words": [
+    {
+     "shown": "They",
+     "spoken": "They",
+     "key": "they",
+     "spokenKey": "they",
+     "s": 20.53,
+     "e": 20.763
+    },
+    {
+     "shown": "finally",
+     "spoken": "finally",
+     "key": "finally",
+     "spokenKey": "finally",
+     "s": 20.763,
+     "e": 21.229
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "key": "get",
+     "spokenKey": "get",
+     "s": 21.229,
+     "e": 21.52
+    },
+    {
+     "shown": "some",
+     "spoken": "some",
+     "key": "some",
+     "spokenKey": "some",
+     "s": 21.52,
+     "e": 21.753
+    },
+    {
+     "shown": "barley,",
+     "spoken": "barley,",
+     "key": "barley",
+     "spokenKey": "barley",
+     "s": 21.753,
+     "e": 22.16
+    },
+    {
+     "shown": "make",
+     "spoken": "make",
+     "key": "make",
+     "spokenKey": "make",
+     "s": 22.47,
+     "e": 22.753
+    },
+    {
+     "shown": "sattu,",
+     "spoken": "sattu,",
+     "key": "sattu",
+     "spokenKey": "sattu",
+     "s": 22.753,
+     "e": 23.15
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 23.42,
+     "e": 23.646
+    },
+    {
+     "shown": "split",
+     "spoken": "split",
+     "key": "split",
+     "spokenKey": "split",
+     "s": 23.646,
+     "e": 23.985
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 23.985,
+     "e": 24.155
+    },
+    {
+     "shown": "four",
+     "spoken": "four",
+     "key": "four",
+     "spokenKey": "four",
+     "s": 24.155,
+     "e": 24.437
+    },
+    {
+     "shown": "ways.",
+     "spoken": "ways.",
+     "key": "ways",
+     "spokenKey": "ways",
+     "s": 24.437,
+     "e": 24.72
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Knock, knock. A hungry guest.",
+   "shown": "Knock, knock. A hungry guest.",
+   "s": 24.93,
+   "e": 26.51,
+   "words": [
+    {
+     "shown": "Knock,",
+     "spoken": "Knock,",
+     "key": "knock",
+     "spokenKey": "knock",
+     "s": 24.93,
+     "e": 25.21
+    },
+    {
+     "shown": "knock.",
+     "spoken": "knock.",
+     "key": "knock",
+     "spokenKey": "knock",
+     "s": 25.21,
+     "e": 25.49
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 25.67,
+     "e": 25.782
+    },
+    {
+     "shown": "hungry",
+     "spoken": "hungry",
+     "key": "hungry",
+     "spokenKey": "hungry",
+     "s": 25.782,
+     "e": 26.174
+    },
+    {
+     "shown": "guest.",
+     "spoken": "guest.",
+     "key": "guest",
+     "spokenKey": "guest",
+     "s": 26.174,
+     "e": 26.51
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "The Brahmin gives away his share. The guest is still hungry.",
+   "shown": "The Brahmin gives away his share. The guest is still hungry.",
+   "s": 26.72,
+   "e": 30.3,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 26.72,
+     "e": 26.895
+    },
+    {
+     "shown": "Brahmin",
+     "spoken": "Brahmin",
+     "key": "brahmin",
+     "spokenKey": "brahmin",
+     "s": 26.895,
+     "e": 27.422
+    },
+    {
+     "shown": "gives",
+     "spoken": "gives",
+     "key": "gives",
+     "spokenKey": "gives",
+     "s": 27.422,
+     "e": 27.714
+    },
+    {
+     "shown": "away",
+     "spoken": "away",
+     "key": "away",
+     "spokenKey": "away",
+     "s": 27.714,
+     "e": 28.007
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 28.007,
+     "e": 28.241
+    },
+    {
+     "shown": "share.",
+     "spoken": "share.",
+     "key": "share",
+     "spokenKey": "share",
+     "s": 28.241,
+     "e": 28.65
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 29.02,
+     "e": 29.18
+    },
+    {
+     "shown": "guest",
+     "spoken": "guest",
+     "key": "guest",
+     "spokenKey": "guest",
+     "s": 29.18,
+     "e": 29.5
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 29.5,
+     "e": 29.66
+    },
+    {
+     "shown": "still",
+     "spoken": "still",
+     "key": "still",
+     "spokenKey": "still",
+     "s": 29.66,
+     "e": 29.927
+    },
+    {
+     "shown": "hungry.",
+     "spoken": "hungry.",
+     "key": "hungry",
+     "spokenKey": "hungry",
+     "s": 29.927,
+     "e": 30.3
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "His wife gives hers. Son too. Daughter-in-law too. Nothing left.",
+   "shown": "His wife gives hers. Son too. Daughter-in-law too. Nothing left.",
+   "s": 30.51,
+   "e": 34.31,
+   "words": [
+    {
+     "shown": "His",
+     "spoken": "His",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 30.51,
+     "e": 30.602
+    },
+    {
+     "shown": "wife",
+     "spoken": "wife",
+     "key": "wife",
+     "spokenKey": "wife",
+     "s": 30.602,
+     "e": 30.74
+    },
+    {
+     "shown": "gives",
+     "spoken": "gives",
+     "key": "gives",
+     "spokenKey": "gives",
+     "s": 30.74,
+     "e": 30.855
+    },
+    {
+     "shown": "hers.",
+     "spoken": "hers.",
+     "key": "hers",
+     "spokenKey": "hers",
+     "s": 30.855,
+     "e": 30.97
+    },
+    {
+     "shown": "Son",
+     "spoken": "Son",
+     "key": "son",
+     "spokenKey": "son",
+     "s": 31.08,
+     "e": 31.315
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "key": "too",
+     "spokenKey": "too",
+     "s": 31.315,
+     "e": 31.55
+    },
+    {
+     "shown": "Daughter-in-law",
+     "spoken": "Daughter-in-law",
+     "key": "daughter-in-law",
+     "spokenKey": "daughter-in-law",
+     "s": 31.94,
+     "e": 32.336
+    },
+    {
+     "shown": "too.",
+     "spoken": "too.",
+     "key": "too",
+     "spokenKey": "too",
+     "s": 32.336,
+     "e": 32.48
+    },
+    {
+     "shown": "Nothing",
+     "spoken": "Nothing",
+     "key": "nothing",
+     "spokenKey": "nothing",
+     "s": 32.77,
+     "e": 33.65
+    },
+    {
+     "shown": "left.",
+     "spoken": "left.",
+     "key": "left",
+     "spokenKey": "left",
+     "s": 33.65,
+     "e": 34.31
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "The guest reveals himself: Dharma. And the family earns heaven.",
+   "shown": "The guest reveals himself: Dharma. And the family earns heaven.",
+   "s": 34.52,
+   "e": 38.58,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 34.52,
+     "e": 34.658
+    },
+    {
+     "shown": "guest",
+     "spoken": "guest",
+     "key": "guest",
+     "spokenKey": "guest",
+     "s": 34.658,
+     "e": 34.935
+    },
+    {
+     "shown": "reveals",
+     "spoken": "reveals",
+     "key": "reveals",
+     "spokenKey": "reveals",
+     "s": 34.935,
+     "e": 35.303
+    },
+    {
+     "shown": "himself:",
+     "spoken": "himself:",
+     "key": "himself",
+     "spokenKey": "himself",
+     "s": 35.303,
+     "e": 35.764
+    },
+    {
+     "shown": "Dharma.",
+     "spoken": "Dharma.",
+     "key": "dharma",
+     "spokenKey": "dharma",
+     "s": 35.764,
+     "e": 36.04
+    },
+    {
+     "shown": "And",
+     "spoken": "And",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 36.44,
+     "e": 36.746
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 36.746,
+     "e": 36.975
+    },
+    {
+     "shown": "family",
+     "spoken": "family",
+     "key": "family",
+     "spokenKey": "family",
+     "s": 36.975,
+     "e": 37.663
+    },
+    {
+     "shown": "earns",
+     "spoken": "earns",
+     "key": "earns",
+     "spokenKey": "earns",
+     "s": 37.663,
+     "e": 38.045
+    },
+    {
+     "shown": "heaven.",
+     "spoken": "heaven.",
+     "key": "heaven",
+     "spokenKey": "heaven",
+     "s": 38.045,
+     "e": 38.58
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "The mongoose rolls in the leftover traces. Ting! Half his body turns gold.",
+   "shown": "The mongoose rolls in the leftover traces. Ting! Half his body turns gold.",
+   "s": 38.79,
+   "e": 43.91,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 38.79,
+     "e": 38.952
+    },
+    {
+     "shown": "mongoose",
+     "spoken": "mongoose",
+     "key": "mongoose",
+     "spokenKey": "mongoose",
+     "s": 38.952,
+     "e": 39.384
+    },
+    {
+     "shown": "rolls",
+     "spoken": "rolls",
+     "key": "rolls",
+     "spokenKey": "rolls",
+     "s": 39.384,
+     "e": 39.708
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 39.708,
+     "e": 39.87
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 39.87,
+     "e": 40.032
+    },
+    {
+     "shown": "leftover",
+     "spoken": "leftover",
+     "key": "leftover",
+     "spokenKey": "leftover",
+     "s": 40.032,
+     "e": 40.734
+    },
+    {
+     "shown": "traces.",
+     "spoken": "traces.",
+     "key": "traces",
+     "spokenKey": "traces",
+     "s": 40.734,
+     "e": 41.22
+    },
+    {
+     "shown": "Ting!",
+     "spoken": "Ting!",
+     "key": "ting",
+     "spokenKey": "ting",
+     "s": 41.22,
+     "e": 41.49
+    },
+    {
+     "shown": "Half",
+     "spoken": "Half",
+     "key": "half",
+     "spokenKey": "half",
+     "s": 41.96,
+     "e": 42.335
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 42.335,
+     "e": 42.635
+    },
+    {
+     "shown": "body",
+     "spoken": "body",
+     "key": "body",
+     "spokenKey": "body",
+     "s": 42.635,
+     "e": 43.01
+    },
+    {
+     "shown": "turns",
+     "spoken": "turns",
+     "key": "turns",
+     "spokenKey": "turns",
+     "s": 43.01,
+     "e": 43.46
+    },
+    {
+     "shown": "gold.",
+     "spoken": "gold.",
+     "key": "gold",
+     "spokenKey": "gold",
+     "s": 43.46,
+     "e": 43.91
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "So why not the other half? He came to this royal yagya hoping. Nope.",
+   "shown": "So why not the other half? He came to this royal yagya hoping. Nope.",
+   "s": 44.12,
+   "e": 48.37,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 44.12,
+     "e": 44.224
+    },
+    {
+     "shown": "why",
+     "spoken": "why",
+     "key": "why",
+     "spokenKey": "why",
+     "s": 44.224,
+     "e": 44.379
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "key": "not",
+     "spokenKey": "not",
+     "s": 44.379,
+     "e": 44.483
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 44.483,
+     "e": 44.561
+    },
+    {
+     "shown": "other",
+     "spoken": "other",
+     "key": "other",
+     "spokenKey": "other",
+     "s": 44.561,
+     "e": 44.69
+    },
+    {
+     "shown": "half?",
+     "spoken": "half?",
+     "key": "half",
+     "spokenKey": "half",
+     "s": 44.69,
+     "e": 44.82
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 44.95,
+     "e": 45.207
+    },
+    {
+     "shown": "came",
+     "spoken": "came",
+     "key": "came",
+     "spokenKey": "came",
+     "s": 45.207,
+     "e": 45.634
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 45.634,
+     "e": 45.976
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "key": "this",
+     "spokenKey": "this",
+     "s": 45.976,
+     "e": 46.318
+    },
+    {
+     "shown": "royal",
+     "spoken": "royal",
+     "key": "royal",
+     "spokenKey": "royal",
+     "s": 46.318,
+     "e": 46.831
+    },
+    {
+     "shown": "yagya",
+     "spoken": "yagya",
+     "key": "yagya",
+     "spokenKey": "yagya",
+     "s": 46.831,
+     "e": 47.259
+    },
+    {
+     "shown": "hoping.",
+     "spoken": "hoping.",
+     "key": "hoping",
+     "spokenKey": "hoping",
+     "s": 47.259,
+     "e": 47.943
+    },
+    {
+     "shown": "Nope.",
+     "spoken": "Nope.",
+     "key": "nope",
+     "spokenKey": "nope",
+     "s": 47.943,
+     "e": 48.37
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "But here's the part everybody gets wrong. Bigger daan isn't automatically bigger punya.",
+   "shown": "But here's the part everybody gets wrong. Bigger daan isn't automatically bigger punya.",
+   "s": 48.58,
+   "e": 54.4,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 48.58,
+     "e": 48.817
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 48.817,
+     "e": 49.232
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 49.232,
+     "e": 49.41
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 49.41,
+     "e": 49.766
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "key": "everybody",
+     "spokenKey": "everybody",
+     "s": 49.766,
+     "e": 50.478
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 50.478,
+     "e": 50.833
+    },
+    {
+     "shown": "wrong.",
+     "spoken": "wrong.",
+     "key": "wrong",
+     "spokenKey": "wrong",
+     "s": 50.833,
+     "e": 51.13
+    },
+    {
+     "shown": "Bigger",
+     "spoken": "Bigger",
+     "key": "bigger",
+     "spokenKey": "bigger",
+     "s": 51.56,
+     "e": 51.956
+    },
+    {
+     "shown": "daan",
+     "spoken": "daan",
+     "key": "daan",
+     "spokenKey": "daan",
+     "s": 51.956,
+     "e": 52.287
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "key": "isn't",
+     "spokenKey": "isn't",
+     "s": 52.287,
+     "e": 52.683
+    },
+    {
+     "shown": "automatically",
+     "spoken": "automatically",
+     "key": "automatically",
+     "spokenKey": "automatically",
+     "s": 52.683,
+     "e": 53.607
+    },
+    {
+     "shown": "bigger",
+     "spoken": "bigger",
+     "key": "bigger",
+     "spokenKey": "bigger",
+     "s": 53.607,
+     "e": 54.004
+    },
+    {
+     "shown": "punya.",
+     "spoken": "punya.",
+     "key": "punya",
+     "spokenKey": "punya",
+     "s": 54.004,
+     "e": 54.4
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "An emperor gave from plenty. That family gave their only food.",
+   "shown": "An emperor gave from plenty. That family gave their only food.",
+   "s": 54.61,
+   "e": 58.96,
+   "words": [
+    {
+     "shown": "An",
+     "spoken": "An",
+     "key": "an",
+     "spokenKey": "an",
+     "s": 54.61,
+     "e": 54.843
+    },
+    {
+     "shown": "emperor",
+     "spoken": "emperor",
+     "key": "emperor",
+     "spokenKey": "emperor",
+     "s": 54.843,
+     "e": 55.424
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "key": "gave",
+     "spokenKey": "gave",
+     "s": 55.424,
+     "e": 55.714
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "key": "from",
+     "spokenKey": "from",
+     "s": 55.714,
+     "e": 56.005
+    },
+    {
+     "shown": "plenty.",
+     "spoken": "plenty.",
+     "key": "plenty",
+     "spokenKey": "plenty",
+     "s": 56.005,
+     "e": 56.47
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 56.87,
+     "e": 57.152
+    },
+    {
+     "shown": "family",
+     "spoken": "family",
+     "key": "family",
+     "spokenKey": "family",
+     "s": 57.152,
+     "e": 57.661
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "key": "gave",
+     "spokenKey": "gave",
+     "s": 57.661,
+     "e": 57.943
+    },
+    {
+     "shown": "their",
+     "spoken": "their",
+     "key": "their",
+     "spokenKey": "their",
+     "s": 57.943,
+     "e": 58.339
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "key": "only",
+     "spokenKey": "only",
+     "s": 58.339,
+     "e": 58.678
+    },
+    {
+     "shown": "food.",
+     "spoken": "food.",
+     "key": "food",
+     "spokenKey": "food",
+     "s": 58.678,
+     "e": 58.96
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "So if your small daan feels worthless, remember, even if",
+   "shown": "So if your small daan feels worthless, remember, even if",
+   "s": 59.17,
+   "e": 62.96,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 59.17,
+     "e": 59.39
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "key": "if",
+     "spokenKey": "if",
+     "s": 59.39,
+     "e": 59.555
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 59.555,
+     "e": 59.83
+    },
+    {
+     "shown": "small",
+     "spoken": "small",
+     "key": "small",
+     "spokenKey": "small",
+     "s": 59.83,
+     "e": 60.105
+    },
+    {
+     "shown": "daan",
+     "spoken": "daan",
+     "key": "daan",
+     "spokenKey": "daan",
+     "s": 60.105,
+     "e": 60.38
+    },
+    {
+     "shown": "feels",
+     "spoken": "feels",
+     "key": "feels",
+     "spokenKey": "feels",
+     "s": 60.38,
+     "e": 60.71
+    },
+    {
+     "shown": "worthless,",
+     "spoken": "worthless,",
+     "key": "worthless",
+     "spokenKey": "worthless",
+     "s": 60.71,
+     "e": 61.37
+    },
+    {
+     "shown": "remember,",
+     "spoken": "remember,",
+     "key": "remember",
+     "spokenKey": "remember",
+     "s": 61.79,
+     "e": 62.36
+    },
+    {
+     "shown": "even",
+     "spoken": "even",
+     "key": "even",
+     "spokenKey": "even",
+     "s": 62.51,
+     "e": 62.81
+    },
+    {
+     "shown": "if",
+     "spoken": "if",
+     "key": "if",
+     "spokenKey": "if",
+     "s": 62.81,
+     "e": 62.96
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,8 @@ import { appear, easeOut, progress } from "./lib/anim";
 import { makeAt, SceneCtx } from "./lib/scene";
 import { ART_BOTTOM, boxStyle, FONT, ThemeProvider, useColor, useTheme } from "./lib/theme";
 import type { EpisodeDef, Line } from "./lib/types";
+import { LookCtx, LookDefs, LOOKS, type Look } from "./story/looks";
+import { LookFrame } from "./story/settings";
 
 export const FPS = 60;
 export const MUSIC_VOLUME = 0.12;
@@ -62,6 +64,42 @@ const ChapterChip: React.FC<{ title: string; since: number; color: string }> = (
   );
 };
 
+// ---------------- captions, progress bar and chapter chip for the story looks
+const LookCaptions: React.FC<{ line: Line; time: number; look: Look }> = ({ line, time, look }) => {
+  let active = -1;
+  line.words.forEach((w, k) => { if (w.s <= time + 0.02) active = k; });
+  const size = line.words.length > 13 ? 56 : 66, side = look.id === "pattachitra" ? 90 : 50;
+  return (
+    <div style={{ position: "absolute", left: side, right: side, top: ART_BOTTOM + 50, height: 400, display: "flex", flexWrap: "wrap", justifyContent: "center", alignContent: "flex-start", gap: "6px 12px" }}>
+      {line.words.map((w, k) => {
+        const on = k === active;
+        return (
+          <span key={k} style={{ fontFamily: look.font, fontWeight: 700, fontSize: size, lineHeight: 1.2, padding: "0 12px", borderRadius: 14,
+            color: on ? look.caption.hiText : look.caption.color, background: on ? look.caption.hi : "transparent",
+            opacity: k <= active ? 1 : 0.5, transform: on ? "scale(1.06)" : undefined, textShadow: on ? undefined : look.caption.shadow }}>{w.shown}</span>
+        );
+      })}
+    </div>
+  );
+};
+
+const LookProgress: React.FC<{ p: number; look: Look }> = ({ p, look }) => {
+  const inset = look.id === "pattachitra" ? 68 : 0;
+  return (
+    <div style={{ position: "absolute", left: inset, right: inset, top: inset, height: 14, background: "rgba(0,0,0,0.28)" }}>
+      <div style={{ width: `${p * 100}%`, height: "100%", background: look.id === "pattachitra" ? "#150a06" : look.accent }} />
+    </div>
+  );
+};
+
+const LookChip: React.FC<{ title: string; since: number; look: Look }> = ({ title, since, look }) => {
+  const s = appear(since, 0, 0.35), top = look.id === "papercut" ? 70 : look.id === "puppet" ? 120 : 100;
+  return (
+    <div style={{ position: "absolute", left: look.id === "pattachitra" ? 92 : 50, top, transformOrigin: "left center", transform: `scale(${s})`, padding: "8px 30px", borderRadius: 18,
+      fontFamily: look.font, fontWeight: 700, fontSize: 42, background: look.chip.bg, color: look.chip.color, border: look.chip.border, boxShadow: "0 6px 0 rgba(0,0,0,0.22)" }}>{title}</div>
+  );
+};
+
 const Review: React.FC<{ line: Line; time: number }> = ({ line, time }) => (
   <AbsoluteFill>
     <div style={{ position: "absolute", left: 0, right: 0, top: ART_BOTTOM, borderTop: "6px dashed #FF2D55" }} />
@@ -81,12 +119,15 @@ export const EpisodeView: React.FC<{ id: string; review?: boolean }> = ({ id, re
   let cur = 0;
   starts.forEach((s, i) => { if (time >= s) cur = i; });
   const accent = def.accent ?? "blue";
+  const look = def.look ? LOOKS[def.look] : null;
+  if (def.look && !look) throw new Error(`${id}: unknown look "${def.look}" (use ${Object.keys(LOOKS).join(", ")})`);
   const chapter = flags.chapters && def.chapters?.length ? [...def.chapters].reverse().find((c) => c.line <= cur) : undefined;
 
   return (
     <ThemeProvider neon={flags.neon}>
+    <LookCtx.Provider value={look ?? LOOKS.papercut}>
       <AbsoluteFill style={{ overflow: "hidden" }}>
-        <Stage />
+        {look ? <><AbsoluteFill style={{ background: "#2a1a2e" }} /><LookDefs look={look} /></> : <Stage />}
         {scenes.map((SceneComp, i) => {
           const from = Math.round(starts[i] * fps), to = i + 1 < starts.length ? Math.round(starts[i + 1] * fps) : durationInFrames;
           return (
@@ -95,13 +136,15 @@ export const EpisodeView: React.FC<{ id: string; review?: boolean }> = ({ id, re
             </Sequence>
           );
         })}
-        <Captions line={lines[cur]} time={time} />
-        {flags.progress && <ProgressBar p={frame / Math.max(1, durationInFrames - 1)} color={accent} />}
-        {chapter && <ChapterChip title={chapter.title} since={time - starts[chapter.line]} color={accent} />}
+        {look && <LookFrame look={look} />}
+        {look ? <LookCaptions line={lines[cur]} time={time} look={look} /> : <Captions line={lines[cur]} time={time} />}
+        {flags.progress && (look ? <LookProgress p={frame / Math.max(1, durationInFrames - 1)} look={look} /> : <ProgressBar p={frame / Math.max(1, durationInFrames - 1)} color={accent} />)}
+        {chapter && (look ? <LookChip title={chapter.title} since={time - starts[chapter.line]} look={look} /> : <ChapterChip title={chapter.title} since={time - starts[chapter.line]} color={accent} />)}
         <Audio src={staticFile(`voice/${id}.wav`)} />
         <Audio src={staticFile(`music/${id}.wav`)} volume={MUSIC_VOLUME} />
         {review && <Review line={lines[cur]} time={time} />}
       </AbsoluteFill>
+    </LookCtx.Provider>
     </ThemeProvider>
   );
 };
