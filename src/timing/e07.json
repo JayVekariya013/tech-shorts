@@ -2,7 +2,7 @@
  "episode": "e07",
  "voice": "hm_omega",
  "speed": 1.08,
- "duration": 56.57,
+ "duration": 56.55,
  "lines": [
   {
    "i": 0,
@@ -526,7 +526,7 @@
    "text": "Devi bolti hain, \"Theek hai. Par tumhari neend koi aur soyega.\"",
    "shown": "Devi bolti hain, \"Theek hai. Par tumhari neend koi aur soyega.\"",
    "s": 22.14,
-   "e": 26.03,
+   "e": 26.02,
    "words": [
     {
      "shown": "Devi",
@@ -574,47 +574,47 @@
      "key": "par",
      "spokenKey": "par",
      "s": 23.59,
-     "e": 23.869
+     "e": 23.868
     },
     {
      "shown": "tumhari",
      "spoken": "tumhari",
      "key": "tumhari",
      "spokenKey": "tumhari",
-     "s": 23.869,
-     "e": 24.496
+     "s": 23.868,
+     "e": 24.493
     },
     {
      "shown": "neend",
      "spoken": "neend",
      "key": "neend",
      "spokenKey": "neend",
-     "s": 24.496,
-     "e": 24.845
+     "s": 24.493,
+     "e": 24.84
     },
     {
      "shown": "koi",
      "spoken": "koi",
      "key": "koi",
      "spokenKey": "koi",
-     "s": 24.845,
-     "e": 25.193
+     "s": 24.84,
+     "e": 25.187
     },
     {
      "shown": "aur",
      "spoken": "aur",
      "key": "aur",
      "spokenKey": "aur",
-     "s": 25.193,
-     "e": 25.403
+     "s": 25.187,
+     "e": 25.395
     },
     {
      "shown": "soyega.\"",
      "spoken": "soyega.\"",
      "key": "soyega",
      "spokenKey": "soyega",
-     "s": 25.403,
-     "e": 26.03
+     "s": 25.395,
+     "e": 26.02
     }
    ]
   },
@@ -622,56 +622,56 @@
    "i": 6,
    "text": "Ayodhya mein Urmila ye sunti hai.",
    "shown": "Ayodhya mein Urmila ye sunti hai.",
-   "s": 26.24,
-   "e": 28.25,
+   "s": 26.23,
+   "e": 28.23,
    "words": [
     {
      "shown": "Ayodhya",
      "spoken": "Ayodhya",
      "key": "ayodhya",
      "spokenKey": "ayodhya",
-     "s": 26.24,
-     "e": 26.783
+     "s": 26.23,
+     "e": 26.771
     },
     {
      "shown": "mein",
      "spoken": "mein",
      "key": "mein",
      "spokenKey": "mein",
-     "s": 26.783,
-     "e": 27.055
+     "s": 26.771,
+     "e": 27.041
     },
     {
      "shown": "Urmila",
      "spoken": "Urmila",
      "key": "urmila",
      "spokenKey": "urmila",
-     "s": 27.055,
-     "e": 27.544
+     "s": 27.041,
+     "e": 27.527
     },
     {
      "shown": "ye",
      "spoken": "ye",
      "key": "ye",
      "spokenKey": "ye",
-     "s": 27.544,
-     "e": 27.707
+     "s": 27.527,
+     "e": 27.689
     },
     {
      "shown": "sunti",
      "spoken": "sunti",
      "key": "sunti",
      "spokenKey": "sunti",
-     "s": 27.707,
-     "e": 28.087
+     "s": 27.689,
+     "e": 28.068
     },
     {
      "shown": "hai.",
      "spoken": "hai.",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 28.087,
-     "e": 28.25
+     "s": 28.068,
+     "e": 28.23
     }
    ]
   },
@@ -679,72 +679,72 @@
    "i": 7,
    "text": "Wo kehti hai, \"Uski neend mujhe de do.\"",
    "shown": "Wo kehti hai, \"Uski neend mujhe de do.\"",
-   "s": 28.46,
-   "e": 30.96,
+   "s": 28.44,
+   "e": 30.94,
    "words": [
     {
      "shown": "Wo",
      "spoken": "Wo",
      "key": "wo",
      "spokenKey": "wo",
-     "s": 28.46,
-     "e": 28.634
+     "s": 28.44,
+     "e": 28.614
     },
     {
      "shown": "kehti",
      "spoken": "kehti",
      "key": "kehti",
      "spokenKey": "kehti",
-     "s": 28.634,
-     "e": 29.096
+     "s": 28.614,
+     "e": 29.076
     },
     {
      "shown": "hai,",
      "spoken": "hai,",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 29.096,
-     "e": 29.27
+     "s": 29.076,
+     "e": 29.25
     },
     {
      "shown": "\"Uski",
      "spoken": "\"Uski",
      "key": "uski",
      "spokenKey": "uski",
-     "s": 29.55,
-     "e": 29.875
+     "s": 29.53,
+     "e": 29.855
     },
     {
      "shown": "neend",
      "spoken": "neend",
      "key": "neend",
      "spokenKey": "neend",
-     "s": 29.875,
-     "e": 30.147
+     "s": 29.855,
+     "e": 30.127
     },
     {
      "shown": "mujhe",
      "spoken": "mujhe",
      "key": "mujhe",
      "spokenKey": "mujhe",
-     "s": 30.147,
-     "e": 30.526
+     "s": 30.127,
+     "e": 30.506
     },
     {
      "shown": "de",
      "spoken": "de",
      "key": "de",
      "spokenKey": "de",
-     "s": 30.526,
-     "e": 30.743
+     "s": 30.506,
+     "e": 30.723
     },
     {
      "shown": "do.\"",
      "spoken": "do.\"",
      "key": "do",
      "spokenKey": "do",
-     "s": 30.743,
-     "e": 30.96
+     "s": 30.723,
+     "e": 30.94
     }
    ]
   },
@@ -752,72 +752,72 @@
    "i": 8,
    "text": "Aur Urmila so jaati hai. Poore chaudah saal.",
    "shown": "Aur Urmila so jaati hai. Poore 14 saal.",
-   "s": 31.17,
-   "e": 33.89,
+   "s": 31.15,
+   "e": 33.87,
    "words": [
     {
      "shown": "Aur",
      "spoken": "Aur",
      "key": "aur",
      "spokenKey": "aur",
-     "s": 31.17,
-     "e": 31.348
+     "s": 31.15,
+     "e": 31.328
     },
     {
      "shown": "Urmila",
      "spoken": "Urmila",
      "key": "urmila",
      "spokenKey": "urmila",
-     "s": 31.348,
-     "e": 31.88
+     "s": 31.328,
+     "e": 31.86
     },
     {
      "shown": "so",
      "spoken": "so",
      "key": "so",
      "spokenKey": "so",
-     "s": 31.88,
-     "e": 32.117
+     "s": 31.86,
+     "e": 32.097
     },
     {
      "shown": "jaati",
      "spoken": "jaati",
      "key": "jaati",
      "spokenKey": "jaati",
-     "s": 32.117,
-     "e": 32.472
+     "s": 32.097,
+     "e": 32.452
     },
     {
      "shown": "hai.",
      "spoken": "hai.",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 32.472,
-     "e": 32.65
+     "s": 32.452,
+     "e": 32.63
     },
     {
      "shown": "Poore",
      "spoken": "Poore",
      "key": "poore",
      "spokenKey": "poore",
-     "s": 32.95,
-     "e": 33.296
+     "s": 32.93,
+     "e": 33.276
     },
     {
      "shown": "14",
      "spoken": "chaudah",
      "key": "14",
      "spokenKey": "chaudah",
-     "s": 33.296,
-     "e": 33.643
+     "s": 33.276,
+     "e": 33.623
     },
     {
      "shown": "saal.",
      "spoken": "saal.",
      "key": "saal",
      "spokenKey": "saal",
-     "s": 33.643,
-     "e": 33.89
+     "s": 33.623,
+     "e": 33.87
     }
    ]
   },
@@ -825,64 +825,64 @@
    "i": 9,
    "text": "Par yahan sab log galat sochte hain.",
    "shown": "Par yahan sab log galat sochte hain.",
-   "s": 34.1,
-   "e": 36.2,
+   "s": 34.08,
+   "e": 36.18,
    "words": [
     {
      "shown": "Par",
      "spoken": "Par",
      "key": "par",
      "spokenKey": "par",
-     "s": 34.1,
-     "e": 34.327
+     "s": 34.08,
+     "e": 34.307
     },
     {
      "shown": "yahan",
      "spoken": "yahan",
      "key": "yahan",
      "spokenKey": "yahan",
-     "s": 34.327,
-     "e": 34.668
+     "s": 34.307,
+     "e": 34.648
     },
     {
      "shown": "sab",
      "spoken": "sab",
      "key": "sab",
      "spokenKey": "sab",
-     "s": 34.668,
-     "e": 34.895
+     "s": 34.648,
+     "e": 34.875
     },
     {
      "shown": "log",
      "spoken": "log",
      "key": "log",
      "spokenKey": "log",
-     "s": 34.895,
-     "e": 35.178
+     "s": 34.875,
+     "e": 35.158
     },
     {
      "shown": "galat",
      "spoken": "galat",
      "key": "galat",
      "spokenKey": "galat",
-     "s": 35.178,
-     "e": 35.519
+     "s": 35.158,
+     "e": 35.499
     },
     {
      "shown": "sochte",
      "spoken": "sochte",
      "key": "sochte",
      "spokenKey": "sochte",
-     "s": 35.519,
-     "e": 36.03
+     "s": 35.499,
+     "e": 36.01
     },
     {
      "shown": "hain.",
      "spoken": "hain.",
      "key": "hain",
      "spokenKey": "hain",
-     "s": 36.03,
-     "e": 36.2
+     "s": 36.01,
+     "e": 36.18
     }
    ]
   },
@@ -890,80 +890,80 @@
    "i": 10,
    "text": "Urmila ko bas udaas, intezaar karti biwi samajhte hain.",
    "shown": "Urmila ko bas udaas, intezaar karti biwi samajhte hain.",
-   "s": 36.41,
-   "e": 40.14,
+   "s": 36.39,
+   "e": 40.12,
    "words": [
     {
      "shown": "Urmila",
      "spoken": "Urmila",
      "key": "urmila",
      "spokenKey": "urmila",
-     "s": 36.41,
-     "e": 37.003
+     "s": 36.39,
+     "e": 36.983
     },
     {
      "shown": "ko",
      "spoken": "ko",
      "key": "ko",
      "spokenKey": "ko",
-     "s": 37.003,
-     "e": 37.201
+     "s": 36.983,
+     "e": 37.181
     },
     {
      "shown": "bas",
      "spoken": "bas",
      "key": "bas",
      "spokenKey": "bas",
-     "s": 37.201,
-     "e": 37.465
+     "s": 37.181,
+     "e": 37.445
     },
     {
      "shown": "udaas,",
      "spoken": "udaas,",
      "key": "udaas",
      "spokenKey": "udaas",
-     "s": 37.465,
-     "e": 37.86
+     "s": 37.445,
+     "e": 37.84
     },
     {
      "shown": "intezaar",
      "spoken": "intezaar",
      "key": "intezaar",
      "spokenKey": "intezaar",
-     "s": 38.27,
-     "e": 38.751
+     "s": 38.25,
+     "e": 38.731
     },
     {
      "shown": "karti",
      "spoken": "karti",
      "key": "karti",
      "spokenKey": "karti",
-     "s": 38.751,
-     "e": 39.125
+     "s": 38.731,
+     "e": 39.105
     },
     {
      "shown": "biwi",
      "spoken": "biwi",
      "key": "biwi",
      "spokenKey": "biwi",
-     "s": 39.125,
-     "e": 39.445
+     "s": 39.105,
+     "e": 39.425
     },
     {
      "shown": "samajhte",
      "spoken": "samajhte",
      "key": "samajhte",
      "spokenKey": "samajhte",
-     "s": 39.445,
-     "e": 39.98
+     "s": 39.425,
+     "e": 39.96
     },
     {
      "shown": "hain.",
      "spoken": "hain.",
      "key": "hain",
      "spokenKey": "hain",
-     "s": 39.98,
-     "e": 40.14
+     "s": 39.96,
+     "e": 40.12
     }
    ]
   },
@@ -971,104 +971,104 @@
    "i": 11,
    "text": "Is kahani mein wo neend uthati hai, taaki Lakshman pehra de sake.",
    "shown": "Is kahani mein wo neend uthati hai, taaki Lakshman pehra de sake.",
-   "s": 40.35,
-   "e": 44.45,
+   "s": 40.33,
+   "e": 44.43,
    "words": [
     {
      "shown": "Is",
      "spoken": "Is",
      "key": "is",
      "spokenKey": "is",
-     "s": 40.35,
-     "e": 40.536
+     "s": 40.33,
+     "e": 40.515
     },
     {
      "shown": "kahani",
      "spoken": "kahani",
      "key": "kahani",
      "spokenKey": "kahani",
-     "s": 40.536,
-     "e": 41.032
+     "s": 40.515,
+     "e": 41.009
     },
     {
      "shown": "mein",
      "spoken": "mein",
      "key": "mein",
      "spokenKey": "mein",
-     "s": 41.032,
-     "e": 41.342
+     "s": 41.009,
+     "e": 41.317
     },
     {
      "shown": "wo",
      "spoken": "wo",
      "key": "wo",
      "spokenKey": "wo",
-     "s": 41.342,
-     "e": 41.528
+     "s": 41.317,
+     "e": 41.503
     },
     {
      "shown": "neend",
      "spoken": "neend",
      "key": "neend",
      "spokenKey": "neend",
-     "s": 41.528,
-     "e": 41.838
+     "s": 41.503,
+     "e": 41.811
     },
     {
      "shown": "uthati",
      "spoken": "uthati",
      "key": "uthati",
      "spokenKey": "uthati",
-     "s": 41.838,
-     "e": 42.334
+     "s": 41.811,
+     "e": 42.305
     },
     {
      "shown": "hai,",
      "spoken": "hai,",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 42.334,
-     "e": 42.52
+     "s": 42.305,
+     "e": 42.49
     },
     {
      "shown": "taaki",
      "spoken": "taaki",
      "key": "taaki",
      "spokenKey": "taaki",
-     "s": 42.89,
-     "e": 43.174
+     "s": 42.87,
+     "e": 43.154
     },
     {
      "shown": "Lakshman",
      "spoken": "Lakshman",
      "key": "lakshman",
      "spokenKey": "lakshman",
-     "s": 43.174,
-     "e": 43.552
+     "s": 43.154,
+     "e": 43.532
     },
     {
      "shown": "pehra",
      "spoken": "pehra",
      "key": "pehra",
      "spokenKey": "pehra",
-     "s": 43.552,
-     "e": 43.977
+     "s": 43.532,
+     "e": 43.957
     },
     {
      "shown": "de",
      "spoken": "de",
      "key": "de",
      "spokenKey": "de",
-     "s": 43.977,
-     "e": 44.166
+     "s": 43.957,
+     "e": 44.146
     },
     {
      "shown": "sake.",
      "spoken": "sake.",
      "key": "sake",
      "spokenKey": "sake",
-     "s": 44.166,
-     "e": 44.45
+     "s": 44.146,
+     "e": 44.43
     }
    ]
   },
@@ -1076,72 +1076,72 @@
    "i": 12,
    "text": "Ram ka rajyabhishek hua, tabhi wo neend tooti.",
    "shown": "Ram ka rajyabhishek hua, tabhi wo neend tooti.",
-   "s": 44.66,
-   "e": 47.71,
+   "s": 44.64,
+   "e": 47.69,
    "words": [
     {
      "shown": "Ram",
      "spoken": "Ram",
      "key": "ram",
      "spokenKey": "ram",
-     "s": 44.66,
-     "e": 44.941
+     "s": 44.64,
+     "e": 44.921
     },
     {
      "shown": "ka",
      "spoken": "ka",
      "key": "ka",
      "spokenKey": "ka",
-     "s": 44.941,
-     "e": 45.11
+     "s": 44.921,
+     "e": 45.09
     },
     {
      "shown": "rajyabhishek",
      "spoken": "rajyabhishek",
      "key": "rajyabhishek",
      "spokenKey": "rajyabhishek",
-     "s": 45.11,
-     "e": 46.009
+     "s": 45.09,
+     "e": 45.989
     },
     {
      "shown": "hua,",
      "spoken": "hua,",
      "key": "hua",
      "spokenKey": "hua",
-     "s": 46.009,
-     "e": 46.29
+     "s": 45.989,
+     "e": 46.27
     },
     {
      "shown": "tabhi",
      "spoken": "tabhi",
      "key": "tabhi",
      "spokenKey": "tabhi",
-     "s": 46.59,
-     "e": 46.926
+     "s": 46.57,
+     "e": 46.906
     },
     {
      "shown": "wo",
      "spoken": "wo",
      "key": "wo",
      "spokenKey": "wo",
-     "s": 46.926,
-     "e": 47.094
+     "s": 46.906,
+     "e": 47.074
     },
     {
      "shown": "neend",
      "spoken": "neend",
      "key": "neend",
      "spokenKey": "neend",
-     "s": 47.094,
-     "e": 47.374
+     "s": 47.074,
+     "e": 47.354
     },
     {
      "shown": "tooti.",
      "spoken": "tooti.",
      "key": "tooti",
      "spokenKey": "tooti",
-     "s": 47.374,
-     "e": 47.71
+     "s": 47.354,
+     "e": 47.69
     }
    ]
   },
@@ -1149,80 +1149,80 @@
    "i": 13,
    "text": "Valmiki Ramayan mein Urmila ka zikr bahut kam hai.",
    "shown": "Valmiki Ramayan mein Urmila ka zikr bahut kam hai.",
-   "s": 47.92,
-   "e": 51.35,
+   "s": 47.9,
+   "e": 51.33,
    "words": [
     {
      "shown": "Valmiki",
      "spoken": "Valmiki",
      "key": "valmiki",
      "spokenKey": "valmiki",
-     "s": 47.92,
-     "e": 48.532
+     "s": 47.9,
+     "e": 48.512
     },
     {
      "shown": "Ramayan",
      "spoken": "Ramayan",
      "key": "ramayan",
      "spokenKey": "ramayan",
-     "s": 48.532,
-     "e": 49.145
+     "s": 48.512,
+     "e": 49.125
     },
     {
      "shown": "mein",
      "spoken": "mein",
      "key": "mein",
      "spokenKey": "mein",
-     "s": 49.145,
-     "e": 49.451
+     "s": 49.125,
+     "e": 49.431
     },
     {
      "shown": "Urmila",
      "spoken": "Urmila",
      "key": "urmila",
      "spokenKey": "urmila",
-     "s": 49.451,
-     "e": 50.003
+     "s": 49.431,
+     "e": 49.983
     },
     {
      "shown": "ka",
      "spoken": "ka",
      "key": "ka",
      "spokenKey": "ka",
-     "s": 50.003,
-     "e": 50.186
+     "s": 49.983,
+     "e": 50.166
     },
     {
      "shown": "zikr",
      "spoken": "zikr",
      "key": "zikr",
      "spokenKey": "zikr",
-     "s": 50.186,
-     "e": 50.554
+     "s": 50.166,
+     "e": 50.534
     },
     {
      "shown": "bahut",
      "spoken": "bahut",
      "key": "bahut",
      "spokenKey": "bahut",
-     "s": 50.554,
-     "e": 50.921
+     "s": 50.534,
+     "e": 50.901
     },
     {
      "shown": "kam",
      "spoken": "kam",
      "key": "kam",
      "spokenKey": "kam",
-     "s": 50.921,
-     "e": 51.166
+     "s": 50.901,
+     "e": 51.146
     },
     {
      "shown": "hai.",
      "spoken": "hai.",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 51.166,
-     "e": 51.35
+     "s": 51.146,
+     "e": 51.33
     }
    ]
   },
@@ -1230,104 +1230,104 @@
    "i": 14,
    "text": "Ye regional lok-parampara hai, scripture nahi. Aur ye kahani kehti hai ki...",
    "shown": "Ye regional lok-parampara hai, scripture nahi. Aur ye kahani kehti hai ki...",
-   "s": 51.56,
-   "e": 56.21,
+   "s": 51.54,
+   "e": 56.19,
    "words": [
     {
      "shown": "Ye",
      "spoken": "Ye",
      "key": "ye",
      "spokenKey": "ye",
-     "s": 51.56,
-     "e": 51.716
+     "s": 51.54,
+     "e": 51.696
     },
     {
      "shown": "regional",
      "spoken": "regional",
      "key": "regional",
      "spokenKey": "regional",
-     "s": 51.716,
-     "e": 52.237
+     "s": 51.696,
+     "e": 52.217
     },
     {
      "shown": "lok-parampara",
      "spoken": "lok-parampara",
      "key": "lok-parampara",
      "spokenKey": "lok-parampara",
-     "s": 52.237,
-     "e": 53.174
+     "s": 52.217,
+     "e": 53.154
     },
     {
      "shown": "hai,",
      "spoken": "hai,",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 53.174,
-     "e": 53.33
+     "s": 53.154,
+     "e": 53.31
     },
     {
      "shown": "scripture",
      "spoken": "scripture",
      "key": "scripture",
      "spokenKey": "scripture",
-     "s": 53.67,
-     "e": 54.126
+     "s": 53.65,
+     "e": 54.106
     },
     {
      "shown": "nahi.",
      "spoken": "nahi.",
      "key": "nahi",
      "spokenKey": "nahi",
-     "s": 54.126,
-     "e": 54.43
+     "s": 54.106,
+     "e": 54.41
     },
     {
      "shown": "Aur",
      "spoken": "Aur",
      "key": "aur",
      "spokenKey": "aur",
-     "s": 54.77,
-     "e": 54.924
+     "s": 54.75,
+     "e": 54.904
     },
     {
      "shown": "ye",
      "spoken": "ye",
      "key": "ye",
      "spokenKey": "ye",
-     "s": 54.924,
-     "e": 55.079
+     "s": 54.904,
+     "e": 55.059
     },
     {
      "shown": "kahani",
      "spoken": "kahani",
      "key": "kahani",
      "spokenKey": "kahani",
-     "s": 55.079,
-     "e": 55.49
+     "s": 55.059,
+     "e": 55.47
     },
     {
      "shown": "kehti",
      "spoken": "kehti",
      "key": "kehti",
      "spokenKey": "kehti",
-     "s": 55.49,
-     "e": 55.901
+     "s": 55.47,
+     "e": 55.881
     },
     {
      "shown": "hai",
      "spoken": "hai",
      "key": "hai",
      "spokenKey": "hai",
-     "s": 55.901,
-     "e": 56.056
+     "s": 55.881,
+     "e": 56.036
     },
     {
      "shown": "ki...",
      "spoken": "ki...",
      "key": "ki",
      "spokenKey": "ki",
-     "s": 56.056,
-     "e": 56.21
+     "s": 56.036,
+     "e": 56.19
     }
    ]
   }

@@ -1,0 +1,1214 @@
+{
+ "episode": "e16",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 56.84,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Jhansi ki Rani wasn't the first queen to fight the British. One number shows it: seventy-seven. Who was?",
+   "shown": "Jhansi ki Rani wasn't the first queen to fight the British. One number shows it: 77. Who was?",
+   "s": 0.11,
+   "e": 6.99,
+   "words": [
+    {
+     "shown": "Jhansi",
+     "spoken": "Jhansi",
+     "key": "jhansi",
+     "spokenKey": "jhansi",
+     "s": 0.11,
+     "e": 0.532
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 0.532,
+     "e": 0.653
+    },
+    {
+     "shown": "Rani",
+     "spoken": "Rani",
+     "key": "rani",
+     "spokenKey": "rani",
+     "s": 0.653,
+     "e": 1.015
+    },
+    {
+     "shown": "wasn't",
+     "spoken": "wasn't",
+     "key": "wasn't",
+     "spokenKey": "wasn't",
+     "s": 1.015,
+     "e": 1.437
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 1.437,
+     "e": 1.618
+    },
+    {
+     "shown": "first",
+     "spoken": "first",
+     "key": "first",
+     "spokenKey": "first",
+     "s": 1.618,
+     "e": 2.041
+    },
+    {
+     "shown": "queen",
+     "spoken": "queen",
+     "key": "queen",
+     "spokenKey": "queen",
+     "s": 2.041,
+     "e": 2.403
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 2.403,
+     "e": 2.644
+    },
+    {
+     "shown": "fight",
+     "spoken": "fight",
+     "key": "fight",
+     "spokenKey": "fight",
+     "s": 2.644,
+     "e": 3.067
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 3.067,
+     "e": 3.248
+    },
+    {
+     "shown": "British.",
+     "spoken": "British.",
+     "key": "british",
+     "spokenKey": "british",
+     "s": 3.248,
+     "e": 3.67
+    },
+    {
+     "shown": "One",
+     "spoken": "One",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 4.15,
+     "e": 4.265
+    },
+    {
+     "shown": "number",
+     "spoken": "number",
+     "key": "number",
+     "spokenKey": "number",
+     "s": 4.265,
+     "e": 4.465
+    },
+    {
+     "shown": "shows",
+     "spoken": "shows",
+     "key": "shows",
+     "spokenKey": "shows",
+     "s": 4.465,
+     "e": 4.608
+    },
+    {
+     "shown": "it:",
+     "spoken": "it:",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 4.608,
+     "e": 4.694
+    },
+    {
+     "shown": "77.",
+     "spoken": "seventy-seven.",
+     "key": "77",
+     "spokenKey": "seventy-seven",
+     "s": 4.694,
+     "e": 5.21
+    },
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "key": "who",
+     "spokenKey": "who",
+     "s": 5.72,
+     "e": 6.355
+    },
+    {
+     "shown": "was?",
+     "spoken": "was?",
+     "key": "was",
+     "spokenKey": "was",
+     "s": 6.355,
+     "e": 6.99
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Picture 1772. Your husband, the king, lies dead.",
+   "shown": "Picture 1772. Your husband, the king, lies dead.",
+   "s": 7.2,
+   "e": 11.11,
+   "words": [
+    {
+     "shown": "Picture",
+     "spoken": "Picture",
+     "key": "picture",
+     "spokenKey": "picture",
+     "s": 7.2,
+     "e": 7.453
+    },
+    {
+     "shown": "1772.",
+     "spoken": "1772.",
+     "key": "1772",
+     "spokenKey": "1772",
+     "s": 7.453,
+     "e": 8.25
+    },
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 8.37,
+     "e": 8.816
+    },
+    {
+     "shown": "husband,",
+     "spoken": "husband,",
+     "key": "husband",
+     "spokenKey": "husband",
+     "s": 8.816,
+     "e": 9.62
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 9.93,
+     "e": 10.116
+    },
+    {
+     "shown": "king,",
+     "spoken": "king,",
+     "key": "king",
+     "spokenKey": "king",
+     "s": 10.116,
+     "e": 10.427
+    },
+    {
+     "shown": "lies",
+     "spoken": "lies",
+     "key": "lies",
+     "spokenKey": "lies",
+     "s": 10.427,
+     "e": 10.799
+    },
+    {
+     "shown": "dead.",
+     "spoken": "dead.",
+     "key": "dead",
+     "spokenKey": "dead",
+     "s": 10.799,
+     "e": 11.11
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Soldiers surround your palace in Sivaganga. You grab your daughter and run.",
+   "shown": "Soldiers surround your palace in Sivaganga. You grab your daughter and run.",
+   "s": 11.32,
+   "e": 16.15,
+   "words": [
+    {
+     "shown": "Soldiers",
+     "spoken": "Soldiers",
+     "key": "soldiers",
+     "spokenKey": "soldiers",
+     "s": 11.32,
+     "e": 11.839
+    },
+    {
+     "shown": "surround",
+     "spoken": "surround",
+     "key": "surround",
+     "spokenKey": "surround",
+     "s": 11.839,
+     "e": 12.416
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 12.416,
+     "e": 12.704
+    },
+    {
+     "shown": "palace",
+     "spoken": "palace",
+     "key": "palace",
+     "spokenKey": "palace",
+     "s": 12.704,
+     "e": 13.165
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 13.165,
+     "e": 13.338
+    },
+    {
+     "shown": "Sivaganga.",
+     "spoken": "Sivaganga.",
+     "key": "sivaganga",
+     "spokenKey": "sivaganga",
+     "s": 13.338,
+     "e": 14.03
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 14.46,
+     "e": 14.685
+    },
+    {
+     "shown": "grab",
+     "spoken": "grab",
+     "key": "grab",
+     "spokenKey": "grab",
+     "s": 14.685,
+     "e": 15.023
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 15.023,
+     "e": 15.305
+    },
+    {
+     "shown": "daughter",
+     "spoken": "daughter",
+     "key": "daughter",
+     "spokenKey": "daughter",
+     "s": 15.305,
+     "e": 15.643
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 15.643,
+     "e": 15.925
+    },
+    {
+     "shown": "run.",
+     "spoken": "run.",
+     "key": "run",
+     "spokenKey": "run",
+     "s": 15.925,
+     "e": 16.15
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Nope. No army. No throne.",
+   "shown": "Nope. No army. No throne.",
+   "s": 16.36,
+   "e": 18.14,
+   "words": [
+    {
+     "shown": "Nope.",
+     "spoken": "Nope.",
+     "key": "nope",
+     "spokenKey": "nope",
+     "s": 16.36,
+     "e": 16.64
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "key": "no",
+     "spokenKey": "no",
+     "s": 16.76,
+     "e": 17.036
+    },
+    {
+     "shown": "army.",
+     "spoken": "army.",
+     "key": "army",
+     "spokenKey": "army",
+     "s": 17.036,
+     "e": 17.45
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "key": "no",
+     "spokenKey": "no",
+     "s": 17.57,
+     "e": 17.777
+    },
+    {
+     "shown": "throne.",
+     "spoken": "throne.",
+     "key": "throne",
+     "spokenKey": "throne",
+     "s": 17.777,
+     "e": 18.14
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Her name: Rani Velu Nachiyar.",
+   "shown": "Her name: Rani Velu Nachiyar.",
+   "s": 18.35,
+   "e": 20.31,
+   "words": [
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "key": "her",
+     "spokenKey": "her",
+     "s": 18.35,
+     "e": 18.568
+    },
+    {
+     "shown": "name:",
+     "spoken": "name:",
+     "key": "name",
+     "spokenKey": "name",
+     "s": 18.568,
+     "e": 18.84
+    },
+    {
+     "shown": "Rani",
+     "spoken": "Rani",
+     "key": "rani",
+     "spokenKey": "rani",
+     "s": 19.01,
+     "e": 19.349
+    },
+    {
+     "shown": "Velu",
+     "spoken": "Velu",
+     "key": "velu",
+     "spokenKey": "velu",
+     "s": 19.349,
+     "e": 19.688
+    },
+    {
+     "shown": "Nachiyar.",
+     "spoken": "Nachiyar.",
+     "key": "nachiyar",
+     "spokenKey": "nachiyar",
+     "s": 19.688,
+     "e": 20.31
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "She hides for eight years in the forests near Dindigul.",
+   "shown": "She hides for 8 years in the forests near Dindigul.",
+   "s": 20.52,
+   "e": 24.14,
+   "words": [
+    {
+     "shown": "She",
+     "spoken": "She",
+     "key": "she",
+     "spokenKey": "she",
+     "s": 20.52,
+     "e": 20.707
+    },
+    {
+     "shown": "hides",
+     "spoken": "hides",
+     "key": "hides",
+     "spokenKey": "hides",
+     "s": 20.707,
+     "e": 21.144
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "key": "for",
+     "spokenKey": "for",
+     "s": 21.144,
+     "e": 21.456
+    },
+    {
+     "shown": "8",
+     "spoken": "eight",
+     "key": "8",
+     "spokenKey": "eight",
+     "s": 21.456,
+     "e": 21.768
+    },
+    {
+     "shown": "years",
+     "spoken": "years",
+     "key": "years",
+     "spokenKey": "years",
+     "s": 21.768,
+     "e": 22.143
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 22.143,
+     "e": 22.33
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 22.33,
+     "e": 22.517
+    },
+    {
+     "shown": "forests",
+     "spoken": "forests",
+     "key": "forests",
+     "spokenKey": "forests",
+     "s": 22.517,
+     "e": 23.141
+    },
+    {
+     "shown": "near",
+     "spoken": "near",
+     "key": "near",
+     "spokenKey": "near",
+     "s": 23.141,
+     "e": 23.516
+    },
+    {
+     "shown": "Dindigul.",
+     "spoken": "Dindigul.",
+     "key": "dindigul",
+     "spokenKey": "dindigul",
+     "s": 23.516,
+     "e": 24.14
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Then she asks Hyder Ali of Mysore for help.",
+   "shown": "Then she asks Hyder Ali of Mysore for help.",
+   "s": 24.35,
+   "e": 27.44,
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "key": "then",
+     "spokenKey": "then",
+     "s": 24.35,
+     "e": 24.672
+    },
+    {
+     "shown": "she",
+     "spoken": "she",
+     "key": "she",
+     "spokenKey": "she",
+     "s": 24.672,
+     "e": 24.865
+    },
+    {
+     "shown": "asks",
+     "spoken": "asks",
+     "key": "asks",
+     "spokenKey": "asks",
+     "s": 24.865,
+     "e": 25.251
+    },
+    {
+     "shown": "Hyder",
+     "spoken": "Hyder",
+     "key": "hyder",
+     "spokenKey": "hyder",
+     "s": 25.251,
+     "e": 25.702
+    },
+    {
+     "shown": "Ali",
+     "spoken": "Ali",
+     "key": "ali",
+     "spokenKey": "ali",
+     "s": 25.702,
+     "e": 25.959
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 25.959,
+     "e": 26.217
+    },
+    {
+     "shown": "Mysore",
+     "spoken": "Mysore",
+     "key": "mysore",
+     "spokenKey": "mysore",
+     "s": 26.217,
+     "e": 26.732
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "key": "for",
+     "spokenKey": "for",
+     "s": 26.732,
+     "e": 27.054
+    },
+    {
+     "shown": "help.",
+     "spoken": "help.",
+     "key": "help",
+     "spokenKey": "help",
+     "s": 27.054,
+     "e": 27.44
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "He sends troops and guns. Clunk. Her army is real.",
+   "shown": "He sends troops and guns. Clunk. Her army is real.",
+   "s": 27.65,
+   "e": 31.16,
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 27.65,
+     "e": 27.802
+    },
+    {
+     "shown": "sends",
+     "spoken": "sends",
+     "key": "sends",
+     "spokenKey": "sends",
+     "s": 27.802,
+     "e": 28.157
+    },
+    {
+     "shown": "troops",
+     "spoken": "troops",
+     "key": "troops",
+     "spokenKey": "troops",
+     "s": 28.157,
+     "e": 28.513
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 28.513,
+     "e": 28.766
+    },
+    {
+     "shown": "guns.",
+     "spoken": "guns.",
+     "key": "guns",
+     "spokenKey": "guns",
+     "s": 28.766,
+     "e": 29.02
+    },
+    {
+     "shown": "Clunk.",
+     "spoken": "Clunk.",
+     "key": "clunk",
+     "spokenKey": "clunk",
+     "s": 29.43,
+     "e": 29.67
+    },
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "key": "her",
+     "spokenKey": "her",
+     "s": 30.02,
+     "e": 30.26
+    },
+    {
+     "shown": "army",
+     "spoken": "army",
+     "key": "army",
+     "spokenKey": "army",
+     "s": 30.26,
+     "e": 30.62
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 30.62,
+     "e": 30.8
+    },
+    {
+     "shown": "real.",
+     "spoken": "real.",
+     "key": "real",
+     "spokenKey": "real",
+     "s": 30.8,
+     "e": 31.16
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Her women's commander: Kuyili.",
+   "shown": "Her women's commander: Kuyili.",
+   "s": 31.37,
+   "e": 33.08,
+   "words": [
+    {
+     "shown": "Her",
+     "spoken": "Her",
+     "key": "her",
+     "spokenKey": "her",
+     "s": 31.37,
+     "e": 31.604
+    },
+    {
+     "shown": "women's",
+     "spoken": "women's",
+     "key": "women's",
+     "spokenKey": "women's",
+     "s": 31.604,
+     "e": 32.073
+    },
+    {
+     "shown": "commander:",
+     "spoken": "commander:",
+     "key": "commander",
+     "spokenKey": "commander",
+     "s": 32.073,
+     "e": 32.6
+    },
+    {
+     "shown": "Kuyili.",
+     "spoken": "Kuyili.",
+     "key": "kuyili",
+     "spokenKey": "kuyili",
+     "s": 32.78,
+     "e": 33.08
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "But here's the part everybody gets wrong.",
+   "shown": "But here's the part everybody gets wrong.",
+   "s": 33.29,
+   "e": 35.94,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 33.29,
+     "e": 33.537
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 33.537,
+     "e": 33.968
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 33.968,
+     "e": 34.153
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 34.153,
+     "e": 34.523
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "key": "everybody",
+     "spokenKey": "everybody",
+     "s": 34.523,
+     "e": 35.262
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 35.262,
+     "e": 35.632
+    },
+    {
+     "shown": "wrong.",
+     "spoken": "wrong.",
+     "key": "wrong",
+     "spokenKey": "wrong",
+     "s": 35.632,
+     "e": 35.94
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "In seventeen eighty, she retook Sivaganga. That's seventy-seven years before eighteen fifty-seven.",
+   "shown": "In 1780, she retook Sivaganga. That's 77 years before 1857.",
+   "s": 36.15,
+   "e": 42.19,
+   "words": [
+    {
+     "shown": "In",
+     "spoken": "In",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 36.15,
+     "e": 36.307
+    },
+    {
+     "shown": "1780,",
+     "spoken": "seventeen eighty,",
+     "key": "1780",
+     "spokenKey": "seventeeneighty",
+     "s": 36.307,
+     "e": 37.25
+    },
+    {
+     "shown": "she",
+     "spoken": "she",
+     "key": "she",
+     "spokenKey": "she",
+     "s": 37.56,
+     "e": 37.725
+    },
+    {
+     "shown": "retook",
+     "spoken": "retook",
+     "key": "retook",
+     "spokenKey": "retook",
+     "s": 37.725,
+     "e": 38.11
+    },
+    {
+     "shown": "Sivaganga.",
+     "spoken": "Sivaganga.",
+     "key": "sivaganga",
+     "spokenKey": "sivaganga",
+     "s": 38.11,
+     "e": 38.77
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "key": "that's",
+     "spokenKey": "that's",
+     "s": 39.14,
+     "e": 39.485
+    },
+    {
+     "shown": "77",
+     "spoken": "seventy-seven",
+     "key": "77",
+     "spokenKey": "seventy-seven",
+     "s": 39.485,
+     "e": 40.003
+    },
+    {
+     "shown": "years",
+     "spoken": "years",
+     "key": "years",
+     "spokenKey": "years",
+     "s": 40.003,
+     "e": 40.348
+    },
+    {
+     "shown": "before",
+     "spoken": "before",
+     "key": "before",
+     "spokenKey": "before",
+     "s": 40.348,
+     "e": 40.809
+    },
+    {
+     "shown": "1857.",
+     "spoken": "eighteen fifty-seven.",
+     "key": "1857",
+     "spokenKey": "eighteenfifty-seven",
+     "s": 40.809,
+     "e": 42.19
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "The Kuyili armoury attack comes from Tamil folk ballads and oral tradition, not a British record.",
+   "shown": "The Kuyili armoury attack comes from Tamil folk ballads and oral tradition, not a British record.",
+   "s": 42.4,
+   "e": 48.95,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 42.4,
+     "e": 42.588
+    },
+    {
+     "shown": "Kuyili",
+     "spoken": "Kuyili",
+     "key": "kuyili",
+     "spokenKey": "kuyili",
+     "s": 42.588,
+     "e": 43.088
+    },
+    {
+     "shown": "armoury",
+     "spoken": "armoury",
+     "key": "armoury",
+     "spokenKey": "armoury",
+     "s": 43.088,
+     "e": 43.651
+    },
+    {
+     "shown": "attack",
+     "spoken": "attack",
+     "key": "attack",
+     "spokenKey": "attack",
+     "s": 43.651,
+     "e": 44.026
+    },
+    {
+     "shown": "comes",
+     "spoken": "comes",
+     "key": "comes",
+     "spokenKey": "comes",
+     "s": 44.026,
+     "e": 44.338
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "key": "from",
+     "spokenKey": "from",
+     "s": 44.338,
+     "e": 44.714
+    },
+    {
+     "shown": "Tamil",
+     "spoken": "Tamil",
+     "key": "tamil",
+     "spokenKey": "tamil",
+     "s": 44.714,
+     "e": 45.089
+    },
+    {
+     "shown": "folk",
+     "spoken": "folk",
+     "key": "folk",
+     "spokenKey": "folk",
+     "s": 45.089,
+     "e": 45.464
+    },
+    {
+     "shown": "ballads",
+     "spoken": "ballads",
+     "key": "ballads",
+     "spokenKey": "ballads",
+     "s": 45.464,
+     "e": 45.964
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 45.964,
+     "e": 46.277
+    },
+    {
+     "shown": "oral",
+     "spoken": "oral",
+     "key": "oral",
+     "spokenKey": "oral",
+     "s": 46.277,
+     "e": 46.652
+    },
+    {
+     "shown": "tradition,",
+     "spoken": "tradition,",
+     "key": "tradition",
+     "spokenKey": "tradition",
+     "s": 46.652,
+     "e": 47.34
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "key": "not",
+     "spokenKey": "not",
+     "s": 47.77,
+     "e": 48.006
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 48.006,
+     "e": 48.124
+    },
+    {
+     "shown": "British",
+     "spoken": "British",
+     "key": "british",
+     "spokenKey": "british",
+     "s": 48.124,
+     "e": 48.537
+    },
+    {
+     "shown": "record.",
+     "spoken": "record.",
+     "key": "record",
+     "spokenKey": "record",
+     "s": 48.537,
+     "e": 48.95
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Those songs say she set herself on fire and crawled in. Boom.",
+   "shown": "Those songs say she set herself on fire and crawled in. Boom.",
+   "s": 49.16,
+   "e": 53.22,
+   "words": [
+    {
+     "shown": "Those",
+     "spoken": "Those",
+     "key": "those",
+     "spokenKey": "those",
+     "s": 49.16,
+     "e": 49.482
+    },
+    {
+     "shown": "songs",
+     "spoken": "songs",
+     "key": "songs",
+     "spokenKey": "songs",
+     "s": 49.482,
+     "e": 49.869
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "key": "say",
+     "spokenKey": "say",
+     "s": 49.869,
+     "e": 50.062
+    },
+    {
+     "shown": "she",
+     "spoken": "she",
+     "key": "she",
+     "spokenKey": "she",
+     "s": 50.062,
+     "e": 50.256
+    },
+    {
+     "shown": "set",
+     "spoken": "set",
+     "key": "set",
+     "spokenKey": "set",
+     "s": 50.256,
+     "e": 50.578
+    },
+    {
+     "shown": "herself",
+     "spoken": "herself",
+     "key": "herself",
+     "spokenKey": "herself",
+     "s": 50.578,
+     "e": 51.287
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "key": "on",
+     "spokenKey": "on",
+     "s": 51.287,
+     "e": 51.48
+    },
+    {
+     "shown": "fire",
+     "spoken": "fire",
+     "key": "fire",
+     "spokenKey": "fire",
+     "s": 51.48,
+     "e": 51.996
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 51.996,
+     "e": 52.318
+    },
+    {
+     "shown": "crawled",
+     "spoken": "crawled",
+     "key": "crawled",
+     "spokenKey": "crawled",
+     "s": 52.318,
+     "e": 52.704
+    },
+    {
+     "shown": "in.",
+     "spoken": "in.",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 52.704,
+     "e": 52.898
+    },
+    {
+     "shown": "Boom.",
+     "spoken": "Boom.",
+     "key": "boom",
+     "spokenKey": "boom",
+     "s": 52.898,
+     "e": 53.22
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "So when someone asks who the first queen was,",
+   "shown": "So when someone asks who the first queen was,",
+   "s": 53.43,
+   "e": 56.48,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 53.43,
+     "e": 53.679
+    },
+    {
+     "shown": "when",
+     "spoken": "when",
+     "key": "when",
+     "spokenKey": "when",
+     "s": 53.679,
+     "e": 54.052
+    },
+    {
+     "shown": "someone",
+     "spoken": "someone",
+     "key": "someone",
+     "spokenKey": "someone",
+     "s": 54.052,
+     "e": 54.613
+    },
+    {
+     "shown": "asks",
+     "spoken": "asks",
+     "key": "asks",
+     "spokenKey": "asks",
+     "s": 54.613,
+     "e": 54.986
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "key": "who",
+     "spokenKey": "who",
+     "s": 54.986,
+     "e": 55.235
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 55.235,
+     "e": 55.422
+    },
+    {
+     "shown": "first",
+     "spoken": "first",
+     "key": "first",
+     "spokenKey": "first",
+     "s": 55.422,
+     "e": 55.858
+    },
+    {
+     "shown": "queen",
+     "spoken": "queen",
+     "key": "queen",
+     "spokenKey": "queen",
+     "s": 55.858,
+     "e": 56.231
+    },
+    {
+     "shown": "was,",
+     "spoken": "was,",
+     "key": "was",
+     "spokenKey": "was",
+     "s": 56.231,
+     "e": 56.48
+    }
+   ]
+  }
+ ]
+}

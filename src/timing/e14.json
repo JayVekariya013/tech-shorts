@@ -1,0 +1,1384 @@
+{
+ "episode": "e14",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 55.33,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The aged king Bhagadatta aimed one weapon at you. Who could stop it?",
+   "shown": "The aged king Bhagadatta aimed one weapon at you. Who could stop it?",
+   "s": 0.11,
+   "e": 4.13,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 0.11,
+     "e": 0.298
+    },
+    {
+     "shown": "aged",
+     "spoken": "aged",
+     "key": "aged",
+     "spokenKey": "aged",
+     "s": 0.298,
+     "e": 0.613
+    },
+    {
+     "shown": "king",
+     "spoken": "king",
+     "key": "king",
+     "spokenKey": "king",
+     "s": 0.613,
+     "e": 0.927
+    },
+    {
+     "shown": "Bhagadatta",
+     "spoken": "Bhagadatta",
+     "key": "bhagadatta",
+     "spokenKey": "bhagadatta",
+     "s": 0.927,
+     "e": 1.618
+    },
+    {
+     "shown": "aimed",
+     "spoken": "aimed",
+     "key": "aimed",
+     "spokenKey": "aimed",
+     "s": 1.618,
+     "e": 1.932
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 1.932,
+     "e": 2.183
+    },
+    {
+     "shown": "weapon",
+     "spoken": "weapon",
+     "key": "weapon",
+     "spokenKey": "weapon",
+     "s": 2.183,
+     "e": 2.623
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "key": "at",
+     "spokenKey": "at",
+     "s": 2.623,
+     "e": 2.874
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 2.874,
+     "e": 3.125
+    },
+    {
+     "shown": "Who",
+     "spoken": "Who",
+     "key": "who",
+     "spokenKey": "who",
+     "s": 3.125,
+     "e": 3.376
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "key": "could",
+     "spokenKey": "could",
+     "s": 3.376,
+     "e": 3.628
+    },
+    {
+     "shown": "stop",
+     "spoken": "stop",
+     "key": "stop",
+     "spokenKey": "stop",
+     "s": 3.628,
+     "e": 3.942
+    },
+    {
+     "shown": "it?",
+     "spoken": "it?",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 3.942,
+     "e": 4.13
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "You're Arjun, standing in your chariot, dust in your teeth.",
+   "shown": "You're Arjun, standing in your chariot, dust in your teeth.",
+   "s": 4.34,
+   "e": 8.18,
+   "words": [
+    {
+     "shown": "You're",
+     "spoken": "You're",
+     "key": "you're",
+     "spokenKey": "you're",
+     "s": 4.34,
+     "e": 4.725
+    },
+    {
+     "shown": "Arjun,",
+     "spoken": "Arjun,",
+     "key": "arjun",
+     "spokenKey": "arjun",
+     "s": 4.725,
+     "e": 5.11
+    },
+    {
+     "shown": "standing",
+     "spoken": "standing",
+     "key": "standing",
+     "spokenKey": "standing",
+     "s": 5.41,
+     "e": 5.883
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 5.883,
+     "e": 6.041
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 6.041,
+     "e": 6.304
+    },
+    {
+     "shown": "chariot,",
+     "spoken": "chariot,",
+     "key": "chariot",
+     "spokenKey": "chariot",
+     "s": 6.304,
+     "e": 6.83
+    },
+    {
+     "shown": "dust",
+     "spoken": "dust",
+     "key": "dust",
+     "spokenKey": "dust",
+     "s": 7.15,
+     "e": 7.421
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 7.421,
+     "e": 7.584
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 7.584,
+     "e": 7.855
+    },
+    {
+     "shown": "teeth.",
+     "spoken": "teeth.",
+     "key": "teeth",
+     "spokenKey": "teeth",
+     "s": 7.855,
+     "e": 8.18
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Across the field, King Bhagadatta of Pragjyotisha sits on a giant elephant.",
+   "shown": "Across the field, King Bhagadatta of Pragjyotisha sits on a giant elephant.",
+   "s": 8.39,
+   "e": 13.43,
+   "words": [
+    {
+     "shown": "Across",
+     "spoken": "Across",
+     "key": "across",
+     "spokenKey": "across",
+     "s": 8.39,
+     "e": 8.79
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 8.79,
+     "e": 8.99
+    },
+    {
+     "shown": "field,",
+     "spoken": "field,",
+     "key": "field",
+     "spokenKey": "field",
+     "s": 8.99,
+     "e": 9.39
+    },
+    {
+     "shown": "King",
+     "spoken": "King",
+     "key": "king",
+     "spokenKey": "king",
+     "s": 9.76,
+     "e": 10.056
+    },
+    {
+     "shown": "Bhagadatta",
+     "spoken": "Bhagadatta",
+     "key": "bhagadatta",
+     "spokenKey": "bhagadatta",
+     "s": 10.056,
+     "e": 10.707
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 10.707,
+     "e": 10.885
+    },
+    {
+     "shown": "Pragjyotisha",
+     "spoken": "Pragjyotisha",
+     "key": "pragjyotisha",
+     "spokenKey": "pragjyotisha",
+     "s": 10.885,
+     "e": 11.713
+    },
+    {
+     "shown": "sits",
+     "spoken": "sits",
+     "key": "sits",
+     "spokenKey": "sits",
+     "s": 11.713,
+     "e": 12.009
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "key": "on",
+     "spokenKey": "on",
+     "s": 12.009,
+     "e": 12.187
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 12.187,
+     "e": 12.305
+    },
+    {
+     "shown": "giant",
+     "spoken": "giant",
+     "key": "giant",
+     "spokenKey": "giant",
+     "s": 12.305,
+     "e": 12.779
+    },
+    {
+     "shown": "elephant.",
+     "spoken": "elephant.",
+     "key": "elephant",
+     "spokenKey": "elephant",
+     "s": 12.779,
+     "e": 13.43
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "He hurls the Vaishnavastra. It screams straight toward your chest.",
+   "shown": "He hurls the Vaishnavastra. It screams straight toward your chest.",
+   "s": 13.64,
+   "e": 17.37,
+   "words": [
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 13.64,
+     "e": 13.804
+    },
+    {
+     "shown": "hurls",
+     "spoken": "hurls",
+     "key": "hurls",
+     "spokenKey": "hurls",
+     "s": 13.804,
+     "e": 14.133
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 14.133,
+     "e": 14.298
+    },
+    {
+     "shown": "Vaishnavastra.",
+     "spoken": "Vaishnavastra.",
+     "key": "vaishnavastra",
+     "spokenKey": "vaishnavastra",
+     "s": 14.298,
+     "e": 15.12
+    },
+    {
+     "shown": "It",
+     "spoken": "It",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 15.44,
+     "e": 15.601
+    },
+    {
+     "shown": "screams",
+     "spoken": "screams",
+     "key": "screams",
+     "spokenKey": "screams",
+     "s": 15.601,
+     "e": 16.03
+    },
+    {
+     "shown": "straight",
+     "spoken": "straight",
+     "key": "straight",
+     "spokenKey": "straight",
+     "s": 16.03,
+     "e": 16.405
+    },
+    {
+     "shown": "toward",
+     "spoken": "toward",
+     "key": "toward",
+     "spokenKey": "toward",
+     "s": 16.405,
+     "e": 16.78
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 16.78,
+     "e": 17.048
+    },
+    {
+     "shown": "chest.",
+     "spoken": "chest.",
+     "key": "chest",
+     "spokenKey": "chest",
+     "s": 17.048,
+     "e": 17.37
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Nope. Nothing you know can stop it.",
+   "shown": "Nope. Nothing you know can stop it.",
+   "s": 17.58,
+   "e": 19.54,
+   "words": [
+    {
+     "shown": "Nope.",
+     "spoken": "Nope.",
+     "key": "nope",
+     "spokenKey": "nope",
+     "s": 17.58,
+     "e": 17.868
+    },
+    {
+     "shown": "Nothing",
+     "spoken": "Nothing",
+     "key": "nothing",
+     "spokenKey": "nothing",
+     "s": 17.868,
+     "e": 18.329
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 18.329,
+     "e": 18.56
+    },
+    {
+     "shown": "know",
+     "spoken": "know",
+     "key": "know",
+     "spokenKey": "know",
+     "s": 18.56,
+     "e": 18.791
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 18.791,
+     "e": 19.079
+    },
+    {
+     "shown": "stop",
+     "spoken": "stop",
+     "key": "stop",
+     "spokenKey": "stop",
+     "s": 19.079,
+     "e": 19.367
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 19.367,
+     "e": 19.54
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Then Krishna steps in front of you.",
+   "shown": "Then Krishna steps in front of you.",
+   "s": 19.75,
+   "e": 22.14,
+   "words": [
+    {
+     "shown": "Then",
+     "spoken": "Then",
+     "key": "then",
+     "spokenKey": "then",
+     "s": 19.75,
+     "e": 20.073
+    },
+    {
+     "shown": "Krishna",
+     "spoken": "Krishna",
+     "key": "krishna",
+     "spokenKey": "krishna",
+     "s": 20.073,
+     "e": 20.59
+    },
+    {
+     "shown": "steps",
+     "spoken": "steps",
+     "key": "steps",
+     "spokenKey": "steps",
+     "s": 20.59,
+     "e": 21.042
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 21.042,
+     "e": 21.236
+    },
+    {
+     "shown": "front",
+     "spoken": "front",
+     "key": "front",
+     "spokenKey": "front",
+     "s": 21.236,
+     "e": 21.688
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 21.688,
+     "e": 21.882
+    },
+    {
+     "shown": "you.",
+     "spoken": "you.",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 21.882,
+     "e": 22.14
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Thud. He takes it on his own chest.",
+   "shown": "Thud. He takes it on his own chest.",
+   "s": 22.35,
+   "e": 24.35,
+   "words": [
+    {
+     "shown": "Thud.",
+     "spoken": "Thud.",
+     "key": "thud",
+     "spokenKey": "thud",
+     "s": 22.35,
+     "e": 22.644
+    },
+    {
+     "shown": "He",
+     "spoken": "He",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 22.644,
+     "e": 22.821
+    },
+    {
+     "shown": "takes",
+     "spoken": "takes",
+     "key": "takes",
+     "spokenKey": "takes",
+     "s": 22.821,
+     "e": 23.174
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 23.174,
+     "e": 23.35
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "key": "on",
+     "spokenKey": "on",
+     "s": 23.35,
+     "e": 23.526
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 23.526,
+     "e": 23.762
+    },
+    {
+     "shown": "own",
+     "spoken": "own",
+     "key": "own",
+     "spokenKey": "own",
+     "s": 23.762,
+     "e": 23.997
+    },
+    {
+     "shown": "chest.",
+     "spoken": "chest.",
+     "key": "chest",
+     "spokenKey": "chest",
+     "s": 23.997,
+     "e": 24.35
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "The Drona Parva says it became a Vaijayanti garland.",
+   "shown": "The Drona Parva says it became a Vaijayanti garland.",
+   "s": 24.56,
+   "e": 27.88,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 24.56,
+     "e": 24.748
+    },
+    {
+     "shown": "Drona",
+     "spoken": "Drona",
+     "key": "drona",
+     "spokenKey": "drona",
+     "s": 24.748,
+     "e": 25.124
+    },
+    {
+     "shown": "Parva",
+     "spoken": "Parva",
+     "key": "parva",
+     "spokenKey": "parva",
+     "s": 25.124,
+     "e": 25.437
+    },
+    {
+     "shown": "says",
+     "spoken": "says",
+     "key": "says",
+     "spokenKey": "says",
+     "s": 25.437,
+     "e": 25.75
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 25.75,
+     "e": 25.938
+    },
+    {
+     "shown": "became",
+     "spoken": "became",
+     "key": "became",
+     "spokenKey": "became",
+     "s": 25.938,
+     "e": 26.377
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 26.377,
+     "e": 26.502
+    },
+    {
+     "shown": "Vaijayanti",
+     "spoken": "Vaijayanti",
+     "key": "vaijayanti",
+     "spokenKey": "vaijayanti",
+     "s": 26.502,
+     "e": 27.254
+    },
+    {
+     "shown": "garland.",
+     "spoken": "garland.",
+     "key": "garland",
+     "spokenKey": "garland",
+     "s": 27.254,
+     "e": 27.88
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "You stare at him. Why would he do that?",
+   "shown": "You stare at him. Why would he do that?",
+   "s": 28.09,
+   "e": 30.64,
+   "words": [
+    {
+     "shown": "You",
+     "spoken": "You",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 28.09,
+     "e": 28.332
+    },
+    {
+     "shown": "stare",
+     "spoken": "stare",
+     "key": "stare",
+     "spokenKey": "stare",
+     "s": 28.332,
+     "e": 28.816
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "key": "at",
+     "spokenKey": "at",
+     "s": 28.816,
+     "e": 29.058
+    },
+    {
+     "shown": "him.",
+     "spoken": "him.",
+     "key": "him",
+     "spokenKey": "him",
+     "s": 29.058,
+     "e": 29.3
+    },
+    {
+     "shown": "Why",
+     "spoken": "Why",
+     "key": "why",
+     "spokenKey": "why",
+     "s": 29.58,
+     "e": 29.869
+    },
+    {
+     "shown": "would",
+     "spoken": "would",
+     "key": "would",
+     "spokenKey": "would",
+     "s": 29.869,
+     "e": 30.062
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 30.062,
+     "e": 30.206
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "key": "do",
+     "spokenKey": "do",
+     "s": 30.206,
+     "e": 30.399
+    },
+    {
+     "shown": "that?",
+     "spoken": "that?",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 30.399,
+     "e": 30.64
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "But here's the part everybody gets wrong.",
+   "shown": "But here's the part everybody gets wrong.",
+   "s": 30.85,
+   "e": 33.51,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 30.85,
+     "e": 31.097
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 31.097,
+     "e": 31.53
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 31.53,
+     "e": 31.716
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 31.716,
+     "e": 32.087
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "key": "everybody",
+     "spokenKey": "everybody",
+     "s": 32.087,
+     "e": 32.83
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 32.83,
+     "e": 33.201
+    },
+    {
+     "shown": "wrong.",
+     "spoken": "wrong.",
+     "key": "wrong",
+     "spokenKey": "wrong",
+     "s": 33.201,
+     "e": 33.51
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Krishna says he gave it to Naraka. Nobody else could resist it.",
+   "shown": "Krishna says he gave it to Naraka. Nobody else could resist it.",
+   "s": 33.72,
+   "e": 37.4,
+   "words": [
+    {
+     "shown": "Krishna",
+     "spoken": "Krishna",
+     "key": "krishna",
+     "spokenKey": "krishna",
+     "s": 33.72,
+     "e": 34.155
+    },
+    {
+     "shown": "says",
+     "spoken": "says",
+     "key": "says",
+     "spokenKey": "says",
+     "s": 34.155,
+     "e": 34.427
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 34.427,
+     "e": 34.591
+    },
+    {
+     "shown": "gave",
+     "spoken": "gave",
+     "key": "gave",
+     "spokenKey": "gave",
+     "s": 34.591,
+     "e": 34.863
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 34.863,
+     "e": 35.026
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 35.026,
+     "e": 35.244
+    },
+    {
+     "shown": "Naraka.",
+     "spoken": "Naraka.",
+     "key": "naraka",
+     "spokenKey": "naraka",
+     "s": 35.244,
+     "e": 35.57
+    },
+    {
+     "shown": "Nobody",
+     "spoken": "Nobody",
+     "key": "nobody",
+     "spokenKey": "nobody",
+     "s": 35.94,
+     "e": 36.357
+    },
+    {
+     "shown": "else",
+     "spoken": "else",
+     "key": "else",
+     "spokenKey": "else",
+     "s": 36.357,
+     "e": 36.618
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "key": "could",
+     "spokenKey": "could",
+     "s": 36.618,
+     "e": 36.826
+    },
+    {
+     "shown": "resist",
+     "spoken": "resist",
+     "key": "resist",
+     "spokenKey": "resist",
+     "s": 36.826,
+     "e": 37.244
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 37.244,
+     "e": 37.4
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Not your skill. Only Krishna could take it.",
+   "shown": "Not your skill. Only Krishna could take it.",
+   "s": 37.61,
+   "e": 40.28,
+   "words": [
+    {
+     "shown": "Not",
+     "spoken": "Not",
+     "key": "not",
+     "spokenKey": "not",
+     "s": 37.61,
+     "e": 37.904
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 37.904,
+     "e": 38.272
+    },
+    {
+     "shown": "skill.",
+     "spoken": "skill.",
+     "key": "skill",
+     "spokenKey": "skill",
+     "s": 38.272,
+     "e": 38.64
+    },
+    {
+     "shown": "Only",
+     "spoken": "Only",
+     "key": "only",
+     "spokenKey": "only",
+     "s": 38.91,
+     "e": 39.265
+    },
+    {
+     "shown": "Krishna",
+     "spoken": "Krishna",
+     "key": "krishna",
+     "spokenKey": "krishna",
+     "s": 39.265,
+     "e": 39.671
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "key": "could",
+     "spokenKey": "could",
+     "s": 39.671,
+     "e": 39.874
+    },
+    {
+     "shown": "take",
+     "spoken": "take",
+     "key": "take",
+     "spokenKey": "take",
+     "s": 39.874,
+     "e": 40.128
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 40.128,
+     "e": 40.28
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Now the detail most people miss. Bhagadatta's eyelids drooped with age, so he tied them up with a cloth strip.",
+   "shown": "Now the detail most people miss. Bhagadatta's eyelids drooped with age, so he tied them up with a cloth strip.",
+   "s": 40.49,
+   "e": 47.47,
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "key": "now",
+     "spokenKey": "now",
+     "s": 40.49,
+     "e": 40.767
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 40.767,
+     "e": 40.933
+    },
+    {
+     "shown": "detail",
+     "spoken": "detail",
+     "key": "detail",
+     "spokenKey": "detail",
+     "s": 40.933,
+     "e": 41.32
+    },
+    {
+     "shown": "most",
+     "spoken": "most",
+     "key": "most",
+     "spokenKey": "most",
+     "s": 41.32,
+     "e": 41.652
+    },
+    {
+     "shown": "people",
+     "spoken": "people",
+     "key": "people",
+     "spokenKey": "people",
+     "s": 41.652,
+     "e": 42.039
+    },
+    {
+     "shown": "miss.",
+     "spoken": "miss.",
+     "key": "miss",
+     "spokenKey": "miss",
+     "s": 42.039,
+     "e": 42.26
+    },
+    {
+     "shown": "Bhagadatta's",
+     "spoken": "Bhagadatta's",
+     "key": "bhagadatta's",
+     "spokenKey": "bhagadatta's",
+     "s": 42.75,
+     "e": 43.407
+    },
+    {
+     "shown": "eyelids",
+     "spoken": "eyelids",
+     "key": "eyelids",
+     "spokenKey": "eyelids",
+     "s": 43.407,
+     "e": 43.899
+    },
+    {
+     "shown": "drooped",
+     "spoken": "drooped",
+     "key": "drooped",
+     "spokenKey": "drooped",
+     "s": 43.899,
+     "e": 44.282
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "key": "with",
+     "spokenKey": "with",
+     "s": 44.282,
+     "e": 44.501
+    },
+    {
+     "shown": "age,",
+     "spoken": "age,",
+     "key": "age",
+     "spokenKey": "age",
+     "s": 44.501,
+     "e": 44.72
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 45.15,
+     "e": 45.388
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 45.388,
+     "e": 45.566
+    },
+    {
+     "shown": "tied",
+     "spoken": "tied",
+     "key": "tied",
+     "spokenKey": "tied",
+     "s": 45.566,
+     "e": 45.923
+    },
+    {
+     "shown": "them",
+     "spoken": "them",
+     "key": "them",
+     "spokenKey": "them",
+     "s": 45.923,
+     "e": 46.221
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "key": "up",
+     "spokenKey": "up",
+     "s": 46.221,
+     "e": 46.399
+    },
+    {
+     "shown": "with",
+     "spoken": "with",
+     "key": "with",
+     "spokenKey": "with",
+     "s": 46.399,
+     "e": 46.637
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 46.637,
+     "e": 46.756
+    },
+    {
+     "shown": "cloth",
+     "spoken": "cloth",
+     "key": "cloth",
+     "spokenKey": "cloth",
+     "s": 46.756,
+     "e": 47.113
+    },
+    {
+     "shown": "strip.",
+     "spoken": "strip.",
+     "key": "strip",
+     "spokenKey": "strip",
+     "s": 47.113,
+     "e": 47.47
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Snap. Your arrow cuts that strip.",
+   "shown": "Snap. Your arrow cuts that strip.",
+   "s": 47.68,
+   "e": 49.53,
+   "words": [
+    {
+     "shown": "Snap.",
+     "spoken": "Snap.",
+     "key": "snap",
+     "spokenKey": "snap",
+     "s": 47.68,
+     "e": 48.016
+    },
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 48.016,
+     "e": 48.297
+    },
+    {
+     "shown": "arrow",
+     "spoken": "arrow",
+     "key": "arrow",
+     "spokenKey": "arrow",
+     "s": 48.297,
+     "e": 48.633
+    },
+    {
+     "shown": "cuts",
+     "spoken": "cuts",
+     "key": "cuts",
+     "spokenKey": "cuts",
+     "s": 48.633,
+     "e": 48.913
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 48.913,
+     "e": 49.194
+    },
+    {
+     "shown": "strip.",
+     "spoken": "strip.",
+     "key": "strip",
+     "spokenKey": "strip",
+     "s": 49.194,
+     "e": 49.53
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Half-blinded, he can't see. You kill his elephant, then him.",
+   "shown": "Half-blinded, he can't see. You kill his elephant, then him.",
+   "s": 49.74,
+   "e": 53.17,
+   "words": [
+    {
+     "shown": "Half-blinded,",
+     "spoken": "Half-blinded,",
+     "key": "half-blinded",
+     "spokenKey": "half-blinded",
+     "s": 49.74,
+     "e": 49.86
+    },
+    {
+     "shown": "he",
+     "spoken": "he",
+     "key": "he",
+     "spokenKey": "he",
+     "s": 50,
+     "e": 50.308
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "key": "can't",
+     "spokenKey": "can't",
+     "s": 50.308,
+     "e": 50.822
+    },
+    {
+     "shown": "see.",
+     "spoken": "see.",
+     "key": "see",
+     "spokenKey": "see",
+     "s": 50.822,
+     "e": 51.13
+    },
+    {
+     "shown": "You",
+     "spoken": "You",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 51.52,
+     "e": 51.701
+    },
+    {
+     "shown": "kill",
+     "spoken": "kill",
+     "key": "kill",
+     "spokenKey": "kill",
+     "s": 51.701,
+     "e": 51.882
+    },
+    {
+     "shown": "his",
+     "spoken": "his",
+     "key": "his",
+     "spokenKey": "his",
+     "s": 51.882,
+     "e": 52.063
+    },
+    {
+     "shown": "elephant,",
+     "spoken": "elephant,",
+     "key": "elephant",
+     "spokenKey": "elephant",
+     "s": 52.063,
+     "e": 52.56
+    },
+    {
+     "shown": "then",
+     "spoken": "then",
+     "key": "then",
+     "spokenKey": "then",
+     "s": 52.71,
+     "e": 52.966
+    },
+    {
+     "shown": "him.",
+     "spoken": "him.",
+     "key": "him",
+     "spokenKey": "him",
+     "s": 52.966,
+     "e": 53.17
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "And that is the story of",
+   "shown": "And that is the story of",
+   "s": 53.38,
+   "e": 54.97,
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 53.38,
+     "e": 53.686
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 53.686,
+     "e": 53.992
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 53.992,
+     "e": 54.175
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 54.175,
+     "e": 54.358
+    },
+    {
+     "shown": "story",
+     "spoken": "story",
+     "key": "story",
+     "spokenKey": "story",
+     "s": 54.358,
+     "e": 54.787
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 54.787,
+     "e": 54.97
+    }
+   ]
+  }
+ ]
+}

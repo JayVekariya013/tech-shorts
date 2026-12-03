@@ -1,0 +1,1286 @@
+{
+ "episode": "e15",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 54.46,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ram ne apne sabse pyare bhai ko khud chhod diya. Kyun?",
+   "shown": "Ram ne apne sabse pyare bhai ko khud chhod diya. Kyun?",
+   "s": 0.11,
+   "e": 3.74,
+   "words": [
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 0.11,
+     "e": 0.307
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 0.307,
+     "e": 0.465
+    },
+    {
+     "shown": "apne",
+     "spoken": "apne",
+     "key": "apne",
+     "spokenKey": "apne",
+     "s": 0.465,
+     "e": 0.742
+    },
+    {
+     "shown": "sabse",
+     "spoken": "sabse",
+     "key": "sabse",
+     "spokenKey": "sabse",
+     "s": 0.742,
+     "e": 1.058
+    },
+    {
+     "shown": "pyare",
+     "spoken": "pyare",
+     "key": "pyare",
+     "spokenKey": "pyare",
+     "s": 1.058,
+     "e": 1.413
+    },
+    {
+     "shown": "bhai",
+     "spoken": "bhai",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 1.413,
+     "e": 1.65
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 1.65,
+     "e": 1.769
+    },
+    {
+     "shown": "khud",
+     "spoken": "khud",
+     "key": "khud",
+     "spokenKey": "khud",
+     "s": 1.769,
+     "e": 1.927
+    },
+    {
+     "shown": "chhod",
+     "spoken": "chhod",
+     "key": "chhod",
+     "spokenKey": "chhod",
+     "s": 1.927,
+     "e": 2.203
+    },
+    {
+     "shown": "diya.",
+     "spoken": "diya.",
+     "key": "diya",
+     "spokenKey": "diya",
+     "s": 2.203,
+     "e": 2.44
+    },
+    {
+     "shown": "Kyun?",
+     "spoken": "Kyun?",
+     "key": "kyun",
+     "spokenKey": "kyun",
+     "s": 2.73,
+     "e": 3.74
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Band kamre mein Ram baithe hain, ek anjaan mehmaan ke saath.",
+   "shown": "Band kamre mein Ram baithe hain, ek anjaan mehmaan ke saath.",
+   "s": 3.95,
+   "e": 7.77,
+   "words": [
+    {
+     "shown": "Band",
+     "spoken": "Band",
+     "key": "band",
+     "spokenKey": "band",
+     "s": 3.95,
+     "e": 4.224
+    },
+    {
+     "shown": "kamre",
+     "spoken": "kamre",
+     "key": "kamre",
+     "spokenKey": "kamre",
+     "s": 4.224,
+     "e": 4.661
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 4.661,
+     "e": 4.935
+    },
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 4.935,
+     "e": 5.208
+    },
+    {
+     "shown": "baithe",
+     "spoken": "baithe",
+     "key": "baithe",
+     "spokenKey": "baithe",
+     "s": 5.208,
+     "e": 5.646
+    },
+    {
+     "shown": "hain,",
+     "spoken": "hain,",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 5.646,
+     "e": 5.81
+    },
+    {
+     "shown": "ek",
+     "spoken": "ek",
+     "key": "ek",
+     "spokenKey": "ek",
+     "s": 6.18,
+     "e": 6.379
+    },
+    {
+     "shown": "anjaan",
+     "spoken": "anjaan",
+     "key": "anjaan",
+     "spokenKey": "anjaan",
+     "s": 6.379,
+     "e": 6.776
+    },
+    {
+     "shown": "mehmaan",
+     "spoken": "mehmaan",
+     "key": "mehmaan",
+     "spokenKey": "mehmaan",
+     "s": 6.776,
+     "e": 7.323
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 7.323,
+     "e": 7.472
+    },
+    {
+     "shown": "saath.",
+     "spoken": "saath.",
+     "key": "saath",
+     "spokenKey": "saath",
+     "s": 7.472,
+     "e": 7.77
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Darwaze par Lakshman pehra de rahe hain, haath mein talwar.",
+   "shown": "Darwaze par Lakshman pehra de rahe hain, haath mein talwar.",
+   "s": 7.98,
+   "e": 11.47,
+   "words": [
+    {
+     "shown": "Darwaze",
+     "spoken": "Darwaze",
+     "key": "darwaze",
+     "spokenKey": "darwaze",
+     "s": 7.98,
+     "e": 8.552
+    },
+    {
+     "shown": "par",
+     "spoken": "par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 8.552,
+     "e": 8.76
+    },
+    {
+     "shown": "Lakshman",
+     "spoken": "Lakshman",
+     "key": "lakshman",
+     "spokenKey": "lakshman",
+     "s": 8.76,
+     "e": 9.176
+    },
+    {
+     "shown": "pehra",
+     "spoken": "pehra",
+     "key": "pehra",
+     "spokenKey": "pehra",
+     "s": 9.176,
+     "e": 9.644
+    },
+    {
+     "shown": "de",
+     "spoken": "de",
+     "key": "de",
+     "spokenKey": "de",
+     "s": 9.644,
+     "e": 9.852
+    },
+    {
+     "shown": "rahe",
+     "spoken": "rahe",
+     "key": "rahe",
+     "spokenKey": "rahe",
+     "s": 9.852,
+     "e": 10.164
+    },
+    {
+     "shown": "hain,",
+     "spoken": "hain,",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 10.164,
+     "e": 10.32
+    },
+    {
+     "shown": "haath",
+     "spoken": "haath",
+     "key": "haath",
+     "spokenKey": "haath",
+     "s": 10.68,
+     "e": 10.917
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 10.917,
+     "e": 11.114
+    },
+    {
+     "shown": "talwar.",
+     "spoken": "talwar.",
+     "key": "talwar",
+     "spokenKey": "talwar",
+     "s": 11.114,
+     "e": 11.47
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Woh mehmaan Kaal tha, yaani Time khud.",
+   "shown": "Woh mehmaan Kaal tha, yaani Time khud.",
+   "s": 11.68,
+   "e": 14.06,
+   "words": [
+    {
+     "shown": "Woh",
+     "spoken": "Woh",
+     "key": "woh",
+     "spokenKey": "woh",
+     "s": 11.68,
+     "e": 11.835
+    },
+    {
+     "shown": "mehmaan",
+     "spoken": "mehmaan",
+     "key": "mehmaan",
+     "spokenKey": "mehmaan",
+     "s": 11.835,
+     "e": 12.404
+    },
+    {
+     "shown": "Kaal",
+     "spoken": "Kaal",
+     "key": "kaal",
+     "spokenKey": "kaal",
+     "s": 12.404,
+     "e": 12.663
+    },
+    {
+     "shown": "tha,",
+     "spoken": "tha,",
+     "key": "tha",
+     "spokenKey": "tha",
+     "s": 12.663,
+     "e": 12.87
+    },
+    {
+     "shown": "yaani",
+     "spoken": "yaani",
+     "key": "yaani",
+     "spokenKey": "yaani",
+     "s": 13.12,
+     "e": 13.473
+    },
+    {
+     "shown": "Time",
+     "spoken": "Time",
+     "key": "time",
+     "spokenKey": "time",
+     "s": 13.473,
+     "e": 13.825
+    },
+    {
+     "shown": "khud.",
+     "spoken": "khud.",
+     "key": "khud",
+     "spokenKey": "khud",
+     "s": 13.825,
+     "e": 14.06
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Shart yeh thi: jo bhi is baatcheet ke beech aayega, uska vadh kiya jayega.",
+   "shown": "Shart yeh thi: jo bhi is baatcheet ke beech aayega, uska vadh kiya jayega.",
+   "s": 14.27,
+   "e": 19.18,
+   "words": [
+    {
+     "shown": "Shart",
+     "spoken": "Shart",
+     "key": "shart",
+     "spokenKey": "shart",
+     "s": 14.27,
+     "e": 14.587
+    },
+    {
+     "shown": "yeh",
+     "spoken": "yeh",
+     "key": "yeh",
+     "spokenKey": "yeh",
+     "s": 14.587,
+     "e": 14.84
+    },
+    {
+     "shown": "thi:",
+     "spoken": "thi:",
+     "key": "thi",
+     "spokenKey": "thi",
+     "s": 14.84,
+     "e": 15.03
+    },
+    {
+     "shown": "jo",
+     "spoken": "jo",
+     "key": "jo",
+     "spokenKey": "jo",
+     "s": 15.4,
+     "e": 15.636
+    },
+    {
+     "shown": "bhi",
+     "spoken": "bhi",
+     "key": "bhi",
+     "spokenKey": "bhi",
+     "s": 15.636,
+     "e": 15.872
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 15.872,
+     "e": 16.05
+    },
+    {
+     "shown": "baatcheet",
+     "spoken": "baatcheet",
+     "key": "baatcheet",
+     "spokenKey": "baatcheet",
+     "s": 16.05,
+     "e": 16.64
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 16.64,
+     "e": 16.817
+    },
+    {
+     "shown": "beech",
+     "spoken": "beech",
+     "key": "beech",
+     "spokenKey": "beech",
+     "s": 16.817,
+     "e": 17.113
+    },
+    {
+     "shown": "aayega,",
+     "spoken": "aayega,",
+     "key": "aayega",
+     "spokenKey": "aayega",
+     "s": 17.113,
+     "e": 17.585
+    },
+    {
+     "shown": "uska",
+     "spoken": "uska",
+     "key": "uska",
+     "spokenKey": "uska",
+     "s": 17.585,
+     "e": 17.999
+    },
+    {
+     "shown": "vadh",
+     "spoken": "vadh",
+     "key": "vadh",
+     "spokenKey": "vadh",
+     "s": 17.999,
+     "e": 18.294
+    },
+    {
+     "shown": "kiya",
+     "spoken": "kiya",
+     "key": "kiya",
+     "spokenKey": "kiya",
+     "s": 18.294,
+     "e": 18.648
+    },
+    {
+     "shown": "jayega.",
+     "spoken": "jayega.",
+     "key": "jayega",
+     "spokenKey": "jayega",
+     "s": 18.648,
+     "e": 19.18
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Ram ne vachan de diya.",
+   "shown": "Ram ne vachan de diya.",
+   "s": 19.39,
+   "e": 20.96,
+   "words": [
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 19.39,
+     "e": 19.704
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 19.704,
+     "e": 19.955
+    },
+    {
+     "shown": "vachan",
+     "spoken": "vachan",
+     "key": "vachan",
+     "spokenKey": "vachan",
+     "s": 19.955,
+     "e": 20.332
+    },
+    {
+     "shown": "de",
+     "spoken": "de",
+     "key": "de",
+     "spokenKey": "de",
+     "s": 20.332,
+     "e": 20.583
+    },
+    {
+     "shown": "diya.",
+     "spoken": "diya.",
+     "key": "diya",
+     "spokenKey": "diya",
+     "s": 20.583,
+     "e": 20.96
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Tabhi Durvasa aaye. Bole, \"Abhi milao, warna shraap dunga.\"",
+   "shown": "Tabhi Durvasa aaye. Bole, \"Abhi milao, warna shraap dunga.\"",
+   "s": 21.17,
+   "e": 25.03,
+   "words": [
+    {
+     "shown": "Tabhi",
+     "spoken": "Tabhi",
+     "key": "tabhi",
+     "spokenKey": "tabhi",
+     "s": 21.17,
+     "e": 21.521
+    },
+    {
+     "shown": "Durvasa",
+     "spoken": "Durvasa",
+     "key": "durvasa",
+     "spokenKey": "durvasa",
+     "s": 21.521,
+     "e": 22.107
+    },
+    {
+     "shown": "aaye.",
+     "spoken": "aaye.",
+     "key": "aaye",
+     "spokenKey": "aaye",
+     "s": 22.107,
+     "e": 22.4
+    },
+    {
+     "shown": "Bole,",
+     "spoken": "Bole,",
+     "key": "bole",
+     "spokenKey": "bole",
+     "s": 22.4,
+     "e": 22.81
+    },
+    {
+     "shown": "\"Abhi",
+     "spoken": "\"Abhi",
+     "key": "abhi",
+     "spokenKey": "abhi",
+     "s": 23.13,
+     "e": 23.392
+    },
+    {
+     "shown": "milao,",
+     "spoken": "milao,",
+     "key": "milao",
+     "spokenKey": "milao",
+     "s": 23.392,
+     "e": 23.81
+    },
+    {
+     "shown": "warna",
+     "spoken": "warna",
+     "key": "warna",
+     "spokenKey": "warna",
+     "s": 24,
+     "e": 24.375
+    },
+    {
+     "shown": "shraap",
+     "spoken": "shraap",
+     "key": "shraap",
+     "spokenKey": "shraap",
+     "s": 24.375,
+     "e": 24.655
+    },
+    {
+     "shown": "dunga.\"",
+     "spoken": "dunga.\"",
+     "key": "dunga",
+     "spokenKey": "dunga",
+     "s": 24.655,
+     "e": 25.03
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Ek taraf shraap. Doosri taraf Ram ka vachan.",
+   "shown": "Ek taraf shraap. Doosri taraf Ram ka vachan.",
+   "s": 25.24,
+   "e": 27.96,
+   "words": [
+    {
+     "shown": "Ek",
+     "spoken": "Ek",
+     "key": "ek",
+     "spokenKey": "ek",
+     "s": 25.24,
+     "e": 25.453
+    },
+    {
+     "shown": "taraf",
+     "spoken": "taraf",
+     "key": "taraf",
+     "spokenKey": "taraf",
+     "s": 25.453,
+     "e": 25.771
+    },
+    {
+     "shown": "shraap.",
+     "spoken": "shraap.",
+     "key": "shraap",
+     "spokenKey": "shraap",
+     "s": 25.771,
+     "e": 26.09
+    },
+    {
+     "shown": "Doosri",
+     "spoken": "Doosri",
+     "key": "doosri",
+     "spokenKey": "doosri",
+     "s": 26.43,
+     "e": 26.867
+    },
+    {
+     "shown": "taraf",
+     "spoken": "taraf",
+     "key": "taraf",
+     "spokenKey": "taraf",
+     "s": 26.867,
+     "e": 27.195
+    },
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 27.195,
+     "e": 27.468
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 27.468,
+     "e": 27.632
+    },
+    {
+     "shown": "vachan.",
+     "spoken": "vachan.",
+     "key": "vachan",
+     "spokenKey": "vachan",
+     "s": 27.632,
+     "e": 27.96
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Clunk. Lakshman ne darwaza khol diya.",
+   "shown": "Clunk. Lakshman ne darwaza khol diya.",
+   "s": 28.17,
+   "e": 30.58,
+   "words": [
+    {
+     "shown": "Clunk.",
+     "spoken": "Clunk.",
+     "key": "clunk",
+     "spokenKey": "clunk",
+     "s": 28.17,
+     "e": 28.523
+    },
+    {
+     "shown": "Lakshman",
+     "spoken": "Lakshman",
+     "key": "lakshman",
+     "spokenKey": "lakshman",
+     "s": 28.523,
+     "e": 28.993
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 28.993,
+     "e": 29.228
+    },
+    {
+     "shown": "darwaza",
+     "spoken": "darwaza",
+     "key": "darwaza",
+     "spokenKey": "darwaza",
+     "s": 29.228,
+     "e": 29.875
+    },
+    {
+     "shown": "khol",
+     "spoken": "khol",
+     "key": "khol",
+     "spokenKey": "khol",
+     "s": 29.875,
+     "e": 30.227
+    },
+    {
+     "shown": "diya.",
+     "spoken": "diya.",
+     "key": "diya",
+     "spokenKey": "diya",
+     "s": 30.227,
+     "e": 30.58
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Lekin yahan sab galat samajhte hain.",
+   "shown": "Lekin yahan sab galat samajhte hain.",
+   "s": 30.79,
+   "e": 33.01,
+   "words": [
+    {
+     "shown": "Lekin",
+     "spoken": "Lekin",
+     "key": "lekin",
+     "spokenKey": "lekin",
+     "s": 30.79,
+     "e": 31.222
+    },
+    {
+     "shown": "yahan",
+     "spoken": "yahan",
+     "key": "yahan",
+     "spokenKey": "yahan",
+     "s": 31.222,
+     "e": 31.592
+    },
+    {
+     "shown": "sab",
+     "spoken": "sab",
+     "key": "sab",
+     "spokenKey": "sab",
+     "s": 31.592,
+     "e": 31.838
+    },
+    {
+     "shown": "galat",
+     "spoken": "galat",
+     "key": "galat",
+     "spokenKey": "galat",
+     "s": 31.838,
+     "e": 32.208
+    },
+    {
+     "shown": "samajhte",
+     "spoken": "samajhte",
+     "key": "samajhte",
+     "spokenKey": "samajhte",
+     "s": 32.208,
+     "e": 32.825
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 32.825,
+     "e": 33.01
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Uttara Kanda ke anusaar, Lakshman ne jaanbujhkar beech mein aakar shart ko laagu kiya, taaki Ayodhya shraap se bache.",
+   "shown": "Uttara Kanda ke anusaar, Lakshman ne jaanbujhkar beech mein aakar shart ko laagu kiya, taaki Ayodhya shraap se bache.",
+   "s": 33.22,
+   "e": 40.96,
+   "words": [
+    {
+     "shown": "Uttara",
+     "spoken": "Uttara",
+     "key": "uttara",
+     "spokenKey": "uttara",
+     "s": 33.22,
+     "e": 33.57
+    },
+    {
+     "shown": "Kanda",
+     "spoken": "Kanda",
+     "key": "kanda",
+     "spokenKey": "kanda",
+     "s": 33.57,
+     "e": 33.92
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 33.92,
+     "e": 34.095
+    },
+    {
+     "shown": "anusaar,",
+     "spoken": "anusaar,",
+     "key": "anusaar",
+     "spokenKey": "anusaar",
+     "s": 34.095,
+     "e": 34.62
+    },
+    {
+     "shown": "Lakshman",
+     "spoken": "Lakshman",
+     "key": "lakshman",
+     "spokenKey": "lakshman",
+     "s": 34.99,
+     "e": 35.461
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 35.461,
+     "e": 35.697
+    },
+    {
+     "shown": "jaanbujhkar",
+     "spoken": "jaanbujhkar",
+     "key": "jaanbujhkar",
+     "spokenKey": "jaanbujhkar",
+     "s": 35.697,
+     "e": 36.64
+    },
+    {
+     "shown": "beech",
+     "spoken": "beech",
+     "key": "beech",
+     "spokenKey": "beech",
+     "s": 36.64,
+     "e": 36.934
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 36.934,
+     "e": 37.229
+    },
+    {
+     "shown": "aakar",
+     "spoken": "aakar",
+     "key": "aakar",
+     "spokenKey": "aakar",
+     "s": 37.229,
+     "e": 37.583
+    },
+    {
+     "shown": "shart",
+     "spoken": "shart",
+     "key": "shart",
+     "spokenKey": "shart",
+     "s": 37.583,
+     "e": 37.877
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 37.877,
+     "e": 38.054
+    },
+    {
+     "shown": "laagu",
+     "spoken": "laagu",
+     "key": "laagu",
+     "spokenKey": "laagu",
+     "s": 38.054,
+     "e": 38.466
+    },
+    {
+     "shown": "kiya,",
+     "spoken": "kiya,",
+     "key": "kiya",
+     "spokenKey": "kiya",
+     "s": 38.466,
+     "e": 38.82
+    },
+    {
+     "shown": "taaki",
+     "spoken": "taaki",
+     "key": "taaki",
+     "spokenKey": "taaki",
+     "s": 39.26,
+     "e": 39.589
+    },
+    {
+     "shown": "Ayodhya",
+     "spoken": "Ayodhya",
+     "key": "ayodhya",
+     "spokenKey": "ayodhya",
+     "s": 39.589,
+     "e": 40.137
+    },
+    {
+     "shown": "shraap",
+     "spoken": "shraap",
+     "key": "shraap",
+     "spokenKey": "shraap",
+     "s": 40.137,
+     "e": 40.466
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 40.466,
+     "e": 40.631
+    },
+    {
+     "shown": "bache.",
+     "spoken": "bache.",
+     "key": "bache",
+     "spokenKey": "bache",
+     "s": 40.631,
+     "e": 40.96
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Ram ne vachan nibhane ke liye unhe tyag diya, aur Lakshman Sarayu ke tat par chale gaye.",
+   "shown": "Ram ne vachan nibhane ke liye unhe tyag diya, aur Lakshman Sarayu ke tat par chale gaye.",
+   "s": 41.17,
+   "e": 46.65,
+   "words": [
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 41.17,
+     "e": 41.462
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 41.462,
+     "e": 41.696
+    },
+    {
+     "shown": "vachan",
+     "spoken": "vachan",
+     "key": "vachan",
+     "spokenKey": "vachan",
+     "s": 41.696,
+     "e": 42.047
+    },
+    {
+     "shown": "nibhane",
+     "spoken": "nibhane",
+     "key": "nibhane",
+     "spokenKey": "nibhane",
+     "s": 42.047,
+     "e": 42.632
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 42.632,
+     "e": 42.808
+    },
+    {
+     "shown": "liye",
+     "spoken": "liye",
+     "key": "liye",
+     "spokenKey": "liye",
+     "s": 42.808,
+     "e": 43.1
+    },
+    {
+     "shown": "unhe",
+     "spoken": "unhe",
+     "key": "unhe",
+     "spokenKey": "unhe",
+     "s": 43.1,
+     "e": 43.51
+    },
+    {
+     "shown": "tyag",
+     "spoken": "tyag",
+     "key": "tyag",
+     "spokenKey": "tyag",
+     "s": 43.51,
+     "e": 43.919
+    },
+    {
+     "shown": "diya,",
+     "spoken": "diya,",
+     "key": "diya",
+     "spokenKey": "diya",
+     "s": 43.919,
+     "e": 44.27
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 44.68,
+     "e": 44.824
+    },
+    {
+     "shown": "Lakshman",
+     "spoken": "Lakshman",
+     "key": "lakshman",
+     "spokenKey": "lakshman",
+     "s": 44.824,
+     "e": 45.209
+    },
+    {
+     "shown": "Sarayu",
+     "spoken": "Sarayu",
+     "key": "sarayu",
+     "spokenKey": "sarayu",
+     "s": 45.209,
+     "e": 45.593
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 45.593,
+     "e": 45.737
+    },
+    {
+     "shown": "tat",
+     "spoken": "tat",
+     "key": "tat",
+     "spokenKey": "tat",
+     "s": 45.737,
+     "e": 45.929
+    },
+    {
+     "shown": "par",
+     "spoken": "par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 45.929,
+     "e": 46.121
+    },
+    {
+     "shown": "chale",
+     "spoken": "chale",
+     "key": "chale",
+     "spokenKey": "chale",
+     "s": 46.121,
+     "e": 46.41
+    },
+    {
+     "shown": "gaye.",
+     "spoken": "gaye.",
+     "key": "gaye",
+     "spokenKey": "gaye",
+     "s": 46.41,
+     "e": 46.65
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Yaad rahe, kai vidwan Uttara Kanda ko baad ka hissa maante hain.",
+   "shown": "Yaad rahe, kai vidwan Uttara Kanda ko baad ka hissa maante hain.",
+   "s": 46.86,
+   "e": 50.78,
+   "words": [
+    {
+     "shown": "Yaad",
+     "spoken": "Yaad",
+     "key": "yaad",
+     "spokenKey": "yaad",
+     "s": 46.86,
+     "e": 47.124
+    },
+    {
+     "shown": "rahe,",
+     "spoken": "rahe,",
+     "key": "rahe",
+     "spokenKey": "rahe",
+     "s": 47.124,
+     "e": 47.44
+    },
+    {
+     "shown": "kai",
+     "spoken": "kai",
+     "key": "kai",
+     "spokenKey": "kai",
+     "s": 47.7,
+     "e": 47.928
+    },
+    {
+     "shown": "vidwan",
+     "spoken": "vidwan",
+     "key": "vidwan",
+     "spokenKey": "vidwan",
+     "s": 47.928,
+     "e": 48.384
+    },
+    {
+     "shown": "Uttara",
+     "spoken": "Uttara",
+     "key": "uttara",
+     "spokenKey": "uttara",
+     "s": 48.384,
+     "e": 48.727
+    },
+    {
+     "shown": "Kanda",
+     "spoken": "Kanda",
+     "key": "kanda",
+     "spokenKey": "kanda",
+     "s": 48.727,
+     "e": 49.069
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 49.069,
+     "e": 49.24
+    },
+    {
+     "shown": "baad",
+     "spoken": "baad",
+     "key": "baad",
+     "spokenKey": "baad",
+     "s": 49.24,
+     "e": 49.525
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 49.525,
+     "e": 49.696
+    },
+    {
+     "shown": "hissa",
+     "spoken": "hissa",
+     "key": "hissa",
+     "spokenKey": "hissa",
+     "s": 49.696,
+     "e": 50.096
+    },
+    {
+     "shown": "maante",
+     "spoken": "maante",
+     "key": "maante",
+     "spokenKey": "maante",
+     "s": 50.096,
+     "e": 50.609
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 50.609,
+     "e": 50.78
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Aur isiliye Ram ne apne sabse pyare bhai ko...",
+   "shown": "Aur isiliye Ram ne apne sabse pyare bhai ko...",
+   "s": 50.99,
+   "e": 54.1,
+   "words": [
+    {
+     "shown": "Aur",
+     "spoken": "Aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 50.99,
+     "e": 51.16
+    },
+    {
+     "shown": "isiliye",
+     "spoken": "isiliye",
+     "key": "isiliye",
+     "spokenKey": "isiliye",
+     "s": 51.16,
+     "e": 51.725
+    },
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 51.725,
+     "e": 52.008
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 52.008,
+     "e": 52.234
+    },
+    {
+     "shown": "apne",
+     "spoken": "apne",
+     "key": "apne",
+     "spokenKey": "apne",
+     "s": 52.234,
+     "e": 52.63
+    },
+    {
+     "shown": "sabse",
+     "spoken": "sabse",
+     "key": "sabse",
+     "spokenKey": "sabse",
+     "s": 52.63,
+     "e": 53.082
+    },
+    {
+     "shown": "pyare",
+     "spoken": "pyare",
+     "key": "pyare",
+     "spokenKey": "pyare",
+     "s": 53.082,
+     "e": 53.591
+    },
+    {
+     "shown": "bhai",
+     "spoken": "bhai",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 53.591,
+     "e": 53.93
+    },
+    {
+     "shown": "ko...",
+     "spoken": "ko...",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 53.93,
+     "e": 54.1
+    }
+   ]
+  }
+ ]
+}
