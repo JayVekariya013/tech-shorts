@@ -1,0 +1,1759 @@
+{
+ "episode": "e01",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "duration": 66.43,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Two USB-C cables look identical, but one can carry two hundred forty watts and one stops at sixty. How does your charger know?",
+   "shown": "Two USB-C cables look identical, but one can carry 240 watts and one stops at 60. How does your charger know?",
+   "s": 0.11,
+   "e": 7.67,
+   "words": [
+    {
+     "shown": "Two",
+     "spoken": "Two",
+     "key": "two",
+     "spokenKey": "two",
+     "s": 0.11,
+     "e": 0.315
+    },
+    {
+     "shown": "USB-C",
+     "spoken": "USB-C",
+     "key": "usb-c",
+     "spokenKey": "usb-c",
+     "s": 0.315,
+     "e": 1.083
+    },
+    {
+     "shown": "cables",
+     "spoken": "cables",
+     "key": "cables",
+     "spokenKey": "cables",
+     "s": 1.083,
+     "e": 1.492
+    },
+    {
+     "shown": "look",
+     "spoken": "look",
+     "key": "look",
+     "spokenKey": "look",
+     "s": 1.492,
+     "e": 1.697
+    },
+    {
+     "shown": "identical,",
+     "spoken": "identical,",
+     "key": "identical",
+     "spokenKey": "identical",
+     "s": 1.697,
+     "e": 2.26
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 2.62,
+     "e": 2.826
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 2.826,
+     "e": 3.032
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 3.032,
+     "e": 3.238
+    },
+    {
+     "shown": "carry",
+     "spoken": "carry",
+     "key": "carry",
+     "spokenKey": "carry",
+     "s": 3.238,
+     "e": 3.495
+    },
+    {
+     "shown": "240",
+     "spoken": "two hundred forty",
+     "key": "240",
+     "spokenKey": "twohundredforty",
+     "s": 3.495,
+     "e": 4.474
+    },
+    {
+     "shown": "watts",
+     "spoken": "watts",
+     "key": "watts",
+     "spokenKey": "watts",
+     "s": 4.474,
+     "e": 4.783
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 4.783,
+     "e": 4.989
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 4.989,
+     "e": 5.195
+    },
+    {
+     "shown": "stops",
+     "spoken": "stops",
+     "key": "stops",
+     "spokenKey": "stops",
+     "s": 5.195,
+     "e": 5.555
+    },
+    {
+     "shown": "at",
+     "spoken": "at",
+     "key": "at",
+     "spokenKey": "at",
+     "s": 5.555,
+     "e": 5.71
+    },
+    {
+     "shown": "60.",
+     "spoken": "sixty.",
+     "key": "60",
+     "spokenKey": "sixty",
+     "s": 5.71,
+     "e": 6.07
+    },
+    {
+     "shown": "How",
+     "spoken": "How",
+     "key": "how",
+     "spokenKey": "how",
+     "s": 6.63,
+     "e": 6.796
+    },
+    {
+     "shown": "does",
+     "spoken": "does",
+     "key": "does",
+     "spokenKey": "does",
+     "s": 6.796,
+     "e": 6.963
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 6.963,
+     "e": 7.129
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 7.129,
+     "e": 7.504
+    },
+    {
+     "shown": "know?",
+     "spoken": "know?",
+     "key": "know",
+     "spokenKey": "know",
+     "s": 7.504,
+     "e": 7.67
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Picture plugging a fat laptop charger into a skinny little cable.",
+   "shown": "Picture plugging a fat laptop charger into a skinny little cable.",
+   "s": 7.88,
+   "e": 11.36,
+   "words": [
+    {
+     "shown": "Picture",
+     "spoken": "Picture",
+     "key": "picture",
+     "spokenKey": "picture",
+     "s": 7.88,
+     "e": 8.255
+    },
+    {
+     "shown": "plugging",
+     "spoken": "plugging",
+     "key": "plugging",
+     "spokenKey": "plugging",
+     "s": 8.255,
+     "e": 8.63
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 8.63,
+     "e": 8.79
+    },
+    {
+     "shown": "fat",
+     "spoken": "fat",
+     "key": "fat",
+     "spokenKey": "fat",
+     "s": 8.79,
+     "e": 9.004
+    },
+    {
+     "shown": "laptop",
+     "spoken": "laptop",
+     "key": "laptop",
+     "spokenKey": "laptop",
+     "s": 9.004,
+     "e": 9.433
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 9.433,
+     "e": 9.914
+    },
+    {
+     "shown": "into",
+     "spoken": "into",
+     "key": "into",
+     "spokenKey": "into",
+     "s": 9.914,
+     "e": 10.182
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 10.182,
+     "e": 10.343
+    },
+    {
+     "shown": "skinny",
+     "spoken": "skinny",
+     "key": "skinny",
+     "spokenKey": "skinny",
+     "s": 10.343,
+     "e": 10.664
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "key": "little",
+     "spokenKey": "little",
+     "s": 10.664,
+     "e": 10.985
+    },
+    {
+     "shown": "cable.",
+     "spoken": "cable.",
+     "key": "cable",
+     "spokenKey": "cable",
+     "s": 10.985,
+     "e": 11.36
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Thin copper, huge power, and nobody in the middle checking.",
+   "shown": "Thin copper, huge power, and nobody in the middle checking.",
+   "s": 11.57,
+   "e": 14.56,
+   "words": [
+    {
+     "shown": "Thin",
+     "spoken": "Thin",
+     "key": "thin",
+     "spokenKey": "thin",
+     "s": 11.57,
+     "e": 11.802
+    },
+    {
+     "shown": "copper,",
+     "spoken": "copper,",
+     "key": "copper",
+     "spokenKey": "copper",
+     "s": 11.802,
+     "e": 12.15
+    },
+    {
+     "shown": "huge",
+     "spoken": "huge",
+     "key": "huge",
+     "spokenKey": "huge",
+     "s": 12.41,
+     "e": 12.836
+    },
+    {
+     "shown": "power,",
+     "spoken": "power,",
+     "key": "power",
+     "spokenKey": "power",
+     "s": 12.836,
+     "e": 13.14
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 13.27,
+     "e": 13.431
+    },
+    {
+     "shown": "nobody",
+     "spoken": "nobody",
+     "key": "nobody",
+     "spokenKey": "nobody",
+     "s": 13.431,
+     "e": 13.794
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 13.794,
+     "e": 13.915
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 13.915,
+     "e": 14.036
+    },
+    {
+     "shown": "middle",
+     "spoken": "middle",
+     "key": "middle",
+     "spokenKey": "middle",
+     "s": 14.036,
+     "e": 14.278
+    },
+    {
+     "shown": "checking.",
+     "spoken": "checking.",
+     "key": "checking",
+     "spokenKey": "checking",
+     "s": 14.278,
+     "e": 14.56
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "So we cut a good cable open, right behind the plug.",
+   "shown": "So we cut a good cable open, right behind the plug.",
+   "s": 14.77,
+   "e": 17.52,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 14.77,
+     "e": 14.957
+    },
+    {
+     "shown": "we",
+     "spoken": "we",
+     "key": "we",
+     "spokenKey": "we",
+     "s": 14.957,
+     "e": 15.145
+    },
+    {
+     "shown": "cut",
+     "spoken": "cut",
+     "key": "cut",
+     "spokenKey": "cut",
+     "s": 15.145,
+     "e": 15.332
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 15.332,
+     "e": 15.473
+    },
+    {
+     "shown": "good",
+     "spoken": "good",
+     "key": "good",
+     "spokenKey": "good",
+     "s": 15.473,
+     "e": 15.661
+    },
+    {
+     "shown": "cable",
+     "spoken": "cable",
+     "key": "cable",
+     "spokenKey": "cable",
+     "s": 15.661,
+     "e": 15.989
+    },
+    {
+     "shown": "open,",
+     "spoken": "open,",
+     "key": "open",
+     "spokenKey": "open",
+     "s": 15.989,
+     "e": 16.27
+    },
+    {
+     "shown": "right",
+     "spoken": "right",
+     "key": "right",
+     "spokenKey": "right",
+     "s": 16.54,
+     "e": 16.773
+    },
+    {
+     "shown": "behind",
+     "spoken": "behind",
+     "key": "behind",
+     "spokenKey": "behind",
+     "s": 16.773,
+     "e": 17.147
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 17.147,
+     "e": 17.287
+    },
+    {
+     "shown": "plug.",
+     "spoken": "plug.",
+     "key": "plug",
+     "spokenKey": "plug",
+     "s": 17.287,
+     "e": 17.52
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Inside, there's a tiny chip hidden in the plug.",
+   "shown": "Inside, there's a tiny chip hidden in the plug.",
+   "s": 17.73,
+   "e": 19.99,
+   "words": [
+    {
+     "shown": "Inside,",
+     "spoken": "Inside,",
+     "key": "inside",
+     "spokenKey": "inside",
+     "s": 17.73,
+     "e": 18.23
+    },
+    {
+     "shown": "there's",
+     "spoken": "there's",
+     "key": "there's",
+     "spokenKey": "there's",
+     "s": 18.43,
+     "e": 18.647
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 18.647,
+     "e": 18.777
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "key": "tiny",
+     "spokenKey": "tiny",
+     "s": 18.777,
+     "e": 19.037
+    },
+    {
+     "shown": "chip",
+     "spoken": "chip",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 19.037,
+     "e": 19.253
+    },
+    {
+     "shown": "hidden",
+     "spoken": "hidden",
+     "key": "hidden",
+     "spokenKey": "hidden",
+     "s": 19.253,
+     "e": 19.513
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 19.513,
+     "e": 19.643
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 19.643,
+     "e": 19.773
+    },
+    {
+     "shown": "plug.",
+     "spoken": "plug.",
+     "key": "plug",
+     "spokenKey": "plug",
+     "s": 19.773,
+     "e": 19.99
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "It's called an ee marker.",
+   "shown": "It's called an e-marker.",
+   "s": 20.2,
+   "e": 21.31,
+   "words": [
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "key": "it's",
+     "spokenKey": "it's",
+     "s": 20.2,
+     "e": 20.393
+    },
+    {
+     "shown": "called",
+     "spoken": "called",
+     "key": "called",
+     "spokenKey": "called",
+     "s": 20.393,
+     "e": 20.683
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "key": "an",
+     "spokenKey": "an",
+     "s": 20.683,
+     "e": 20.827
+    },
+    {
+     "shown": "e-marker.",
+     "spoken": "ee marker.",
+     "key": "e-marker",
+     "spokenKey": "eemarker",
+     "s": 20.827,
+     "e": 21.31
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Before any power flows, your charger whispers down one thin wire: who are you?",
+   "shown": "Before any power flows, your charger whispers down one thin wire: who are you?",
+   "s": 21.52,
+   "e": 25.59,
+   "words": [
+    {
+     "shown": "Before",
+     "spoken": "Before",
+     "key": "before",
+     "spokenKey": "before",
+     "s": 21.52,
+     "e": 21.886
+    },
+    {
+     "shown": "any",
+     "spoken": "any",
+     "key": "any",
+     "spokenKey": "any",
+     "s": 21.886,
+     "e": 22.095
+    },
+    {
+     "shown": "power",
+     "spoken": "power",
+     "key": "power",
+     "spokenKey": "power",
+     "s": 22.095,
+     "e": 22.356
+    },
+    {
+     "shown": "flows,",
+     "spoken": "flows,",
+     "key": "flows",
+     "spokenKey": "flows",
+     "s": 22.356,
+     "e": 22.67
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 22.79,
+     "e": 23.006
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 23.006,
+     "e": 23.491
+    },
+    {
+     "shown": "whispers",
+     "spoken": "whispers",
+     "key": "whispers",
+     "spokenKey": "whispers",
+     "s": 23.491,
+     "e": 23.869
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "key": "down",
+     "spokenKey": "down",
+     "s": 23.869,
+     "e": 24.139
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 24.139,
+     "e": 24.354
+    },
+    {
+     "shown": "thin",
+     "spoken": "thin",
+     "key": "thin",
+     "spokenKey": "thin",
+     "s": 24.354,
+     "e": 24.57
+    },
+    {
+     "shown": "wire:",
+     "spoken": "wire:",
+     "key": "wire",
+     "spokenKey": "wire",
+     "s": 24.57,
+     "e": 24.84
+    },
+    {
+     "shown": "who",
+     "spoken": "who",
+     "key": "who",
+     "spokenKey": "who",
+     "s": 25.25,
+     "e": 25.363
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "key": "are",
+     "spokenKey": "are",
+     "s": 25.363,
+     "e": 25.477
+    },
+    {
+     "shown": "you?",
+     "spoken": "you?",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 25.477,
+     "e": 25.59
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "The chip answers: five amps, up to twenty volts. That's one hundred watts. A two hundred forty watt cable says forty eight volts.",
+   "shown": "The chip answers: five amps, up to 20 volts. That's 100 watts. A 240 watt cable says 48 volts.",
+   "s": 25.8,
+   "e": 33.17,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 25.8,
+     "e": 25.986
+    },
+    {
+     "shown": "chip",
+     "spoken": "chip",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 25.986,
+     "e": 26.297
+    },
+    {
+     "shown": "answers:",
+     "spoken": "answers:",
+     "key": "answers",
+     "spokenKey": "answers",
+     "s": 26.297,
+     "e": 26.67
+    },
+    {
+     "shown": "five",
+     "spoken": "five",
+     "key": "five",
+     "spokenKey": "five",
+     "s": 26.96,
+     "e": 27.315
+    },
+    {
+     "shown": "amps,",
+     "spoken": "amps,",
+     "key": "amps",
+     "spokenKey": "amps",
+     "s": 27.315,
+     "e": 27.67
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "key": "up",
+     "spokenKey": "up",
+     "s": 27.76,
+     "e": 27.88
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 27.88,
+     "e": 28.04
+    },
+    {
+     "shown": "20",
+     "spoken": "twenty",
+     "key": "20",
+     "spokenKey": "twenty",
+     "s": 28.04,
+     "e": 28.32
+    },
+    {
+     "shown": "volts.",
+     "spoken": "volts.",
+     "key": "volts",
+     "spokenKey": "volts",
+     "s": 28.32,
+     "e": 28.6
+    },
+    {
+     "shown": "That's",
+     "spoken": "That's",
+     "key": "that's",
+     "spokenKey": "that's",
+     "s": 28.98,
+     "e": 29.215
+    },
+    {
+     "shown": "100",
+     "spoken": "one hundred",
+     "key": "100",
+     "spokenKey": "onehundred",
+     "s": 29.215,
+     "e": 29.778
+    },
+    {
+     "shown": "watts.",
+     "spoken": "watts.",
+     "key": "watts",
+     "spokenKey": "watts",
+     "s": 29.778,
+     "e": 30.06
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 30.5,
+     "e": 30.643
+    },
+    {
+     "shown": "240",
+     "spoken": "two hundred forty",
+     "key": "240",
+     "spokenKey": "twohundredforty",
+     "s": 30.643,
+     "e": 31.549
+    },
+    {
+     "shown": "watt",
+     "spoken": "watt",
+     "key": "watt",
+     "spokenKey": "watt",
+     "s": 31.549,
+     "e": 31.787
+    },
+    {
+     "shown": "cable",
+     "spoken": "cable",
+     "key": "cable",
+     "spokenKey": "cable",
+     "s": 31.787,
+     "e": 32.121
+    },
+    {
+     "shown": "says",
+     "spoken": "says",
+     "key": "says",
+     "spokenKey": "says",
+     "s": 32.121,
+     "e": 32.312
+    },
+    {
+     "shown": "48",
+     "spoken": "forty eight",
+     "key": "48",
+     "spokenKey": "fortyeight",
+     "s": 32.312,
+     "e": 32.836
+    },
+    {
+     "shown": "volts.",
+     "spoken": "volts.",
+     "key": "volts",
+     "spokenKey": "volts",
+     "s": 32.836,
+     "e": 33.17
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Only then does the charger raise the voltage. Click.",
+   "shown": "Only then does the charger raise the voltage. Click.",
+   "s": 33.38,
+   "e": 36.26,
+   "words": [
+    {
+     "shown": "Only",
+     "spoken": "Only",
+     "key": "only",
+     "spokenKey": "only",
+     "s": 33.38,
+     "e": 33.693
+    },
+    {
+     "shown": "then",
+     "spoken": "then",
+     "key": "then",
+     "spokenKey": "then",
+     "s": 33.693,
+     "e": 33.901
+    },
+    {
+     "shown": "does",
+     "spoken": "does",
+     "key": "does",
+     "spokenKey": "does",
+     "s": 33.901,
+     "e": 34.109
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 34.109,
+     "e": 34.266
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 34.266,
+     "e": 34.734
+    },
+    {
+     "shown": "raise",
+     "spoken": "raise",
+     "key": "raise",
+     "spokenKey": "raise",
+     "s": 34.734,
+     "e": 34.995
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 34.995,
+     "e": 35.151
+    },
+    {
+     "shown": "voltage.",
+     "spoken": "voltage.",
+     "key": "voltage",
+     "spokenKey": "voltage",
+     "s": 35.151,
+     "e": 35.62
+    },
+    {
+     "shown": "Click.",
+     "spoken": "Click.",
+     "key": "click",
+     "spokenKey": "click",
+     "s": 35.98,
+     "e": 36.26
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "But here's the part everybody gets wrong.",
+   "shown": "But here's the part everybody gets wrong.",
+   "s": 36.47,
+   "e": 38.55,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 36.47,
+     "e": 36.689
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 36.689,
+     "e": 36.963
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 36.963,
+     "e": 37.127
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 37.127,
+     "e": 37.455
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "key": "everybody",
+     "spokenKey": "everybody",
+     "s": 37.455,
+     "e": 38.057
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 38.057,
+     "e": 38.331
+    },
+    {
+     "shown": "wrong.",
+     "spoken": "wrong.",
+     "key": "wrong",
+     "spokenKey": "wrong",
+     "s": 38.331,
+     "e": 38.55
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "You think the charger and the phone decide the speed. Nope. The cable gets a vote.",
+   "shown": "You think the charger and the phone decide the speed. Nope. The cable gets a vote.",
+   "s": 38.76,
+   "e": 43.26,
+   "words": [
+    {
+     "shown": "You",
+     "spoken": "You",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 38.76,
+     "e": 38.944
+    },
+    {
+     "shown": "think",
+     "spoken": "think",
+     "key": "think",
+     "spokenKey": "think",
+     "s": 38.944,
+     "e": 39.175
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 39.175,
+     "e": 39.313
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 39.313,
+     "e": 39.729
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 39.729,
+     "e": 39.913
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 39.913,
+     "e": 40.051
+    },
+    {
+     "shown": "phone",
+     "spoken": "phone",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 40.051,
+     "e": 40.282
+    },
+    {
+     "shown": "decide",
+     "spoken": "decide",
+     "key": "decide",
+     "spokenKey": "decide",
+     "s": 40.282,
+     "e": 40.605
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 40.605,
+     "e": 40.743
+    },
+    {
+     "shown": "speed.",
+     "spoken": "speed.",
+     "key": "speed",
+     "spokenKey": "speed",
+     "s": 40.743,
+     "e": 41.02
+    },
+    {
+     "shown": "Nope.",
+     "spoken": "Nope.",
+     "key": "nope",
+     "spokenKey": "nope",
+     "s": 41.47,
+     "e": 41.79
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 42.17,
+     "e": 42.312
+    },
+    {
+     "shown": "cable",
+     "spoken": "cable",
+     "key": "cable",
+     "spokenKey": "cable",
+     "s": 42.312,
+     "e": 42.644
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 42.644,
+     "e": 42.881
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 42.881,
+     "e": 43.023
+    },
+    {
+     "shown": "vote.",
+     "spoken": "vote.",
+     "key": "vote",
+     "spokenKey": "vote",
+     "s": 43.023,
+     "e": 43.26
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Now cut open a cheap one. No chip. Just wires. So the charger plays safe and caps it around sixty watts.",
+   "shown": "Now cut open a cheap one. No chip. Just wires. So the charger plays safe and caps it around 60 watts.",
+   "s": 43.47,
+   "e": 50.03,
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "key": "now",
+     "spokenKey": "now",
+     "s": 43.47,
+     "e": 43.657
+    },
+    {
+     "shown": "cut",
+     "spoken": "cut",
+     "key": "cut",
+     "spokenKey": "cut",
+     "s": 43.657,
+     "e": 43.843
+    },
+    {
+     "shown": "open",
+     "spoken": "open",
+     "key": "open",
+     "spokenKey": "open",
+     "s": 43.843,
+     "e": 44.123
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 44.123,
+     "e": 44.263
+    },
+    {
+     "shown": "cheap",
+     "spoken": "cheap",
+     "key": "cheap",
+     "spokenKey": "cheap",
+     "s": 44.263,
+     "e": 44.543
+    },
+    {
+     "shown": "one.",
+     "spoken": "one.",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 44.543,
+     "e": 44.73
+    },
+    {
+     "shown": "No",
+     "spoken": "No",
+     "key": "no",
+     "spokenKey": "no",
+     "s": 45.02,
+     "e": 45.216
+    },
+    {
+     "shown": "chip.",
+     "spoken": "chip.",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 45.216,
+     "e": 45.46
+    },
+    {
+     "shown": "Just",
+     "spoken": "Just",
+     "key": "just",
+     "spokenKey": "just",
+     "s": 45.88,
+     "e": 46.29
+    },
+    {
+     "shown": "wires.",
+     "spoken": "wires.",
+     "key": "wires",
+     "spokenKey": "wires",
+     "s": 46.29,
+     "e": 46.7
+    },
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 47.12,
+     "e": 47.317
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 47.317,
+     "e": 47.465
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 47.465,
+     "e": 47.909
+    },
+    {
+     "shown": "plays",
+     "spoken": "plays",
+     "key": "plays",
+     "spokenKey": "plays",
+     "s": 47.909,
+     "e": 48.205
+    },
+    {
+     "shown": "safe",
+     "spoken": "safe",
+     "key": "safe",
+     "spokenKey": "safe",
+     "s": 48.205,
+     "e": 48.452
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 48.452,
+     "e": 48.649
+    },
+    {
+     "shown": "caps",
+     "spoken": "caps",
+     "key": "caps",
+     "spokenKey": "caps",
+     "s": 48.649,
+     "e": 48.896
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 48.896,
+     "e": 49.044
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "key": "around",
+     "spokenKey": "around",
+     "s": 49.044,
+     "e": 49.389
+    },
+    {
+     "shown": "60",
+     "spoken": "sixty",
+     "key": "60",
+     "spokenKey": "sixty",
+     "s": 49.389,
+     "e": 49.734
+    },
+    {
+     "shown": "watts.",
+     "spoken": "watts.",
+     "key": "watts",
+     "spokenKey": "watts",
+     "s": 49.734,
+     "e": 50.03
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Worse, a fake can carry a chip that lies, claiming power its wires can't take. That can cause overheating.",
+   "shown": "Worse, a fake can carry a chip that lies, claiming power its wires can't take. That can cause overheating.",
+   "s": 50.24,
+   "e": 56.12,
+   "words": [
+    {
+     "shown": "Worse,",
+     "spoken": "Worse,",
+     "key": "worse",
+     "spokenKey": "worse",
+     "s": 50.24,
+     "e": 50.508
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 50.508,
+     "e": 50.669
+    },
+    {
+     "shown": "fake",
+     "spoken": "fake",
+     "key": "fake",
+     "spokenKey": "fake",
+     "s": 50.669,
+     "e": 50.937
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 50.937,
+     "e": 51.151
+    },
+    {
+     "shown": "carry",
+     "spoken": "carry",
+     "key": "carry",
+     "spokenKey": "carry",
+     "s": 51.151,
+     "e": 51.419
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 51.419,
+     "e": 51.58
+    },
+    {
+     "shown": "chip",
+     "spoken": "chip",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 51.58,
+     "e": 51.848
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 51.848,
+     "e": 52.062
+    },
+    {
+     "shown": "lies,",
+     "spoken": "lies,",
+     "key": "lies",
+     "spokenKey": "lies",
+     "s": 52.062,
+     "e": 52.33
+    },
+    {
+     "shown": "claiming",
+     "spoken": "claiming",
+     "key": "claiming",
+     "spokenKey": "claiming",
+     "s": 52.58,
+     "e": 53.024
+    },
+    {
+     "shown": "power",
+     "spoken": "power",
+     "key": "power",
+     "spokenKey": "power",
+     "s": 53.024,
+     "e": 53.301
+    },
+    {
+     "shown": "its",
+     "spoken": "its",
+     "key": "its",
+     "spokenKey": "its",
+     "s": 53.301,
+     "e": 53.523
+    },
+    {
+     "shown": "wires",
+     "spoken": "wires",
+     "key": "wires",
+     "spokenKey": "wires",
+     "s": 53.523,
+     "e": 53.855
+    },
+    {
+     "shown": "can't",
+     "spoken": "can't",
+     "key": "can't",
+     "spokenKey": "can't",
+     "s": 53.855,
+     "e": 54.133
+    },
+    {
+     "shown": "take.",
+     "spoken": "take.",
+     "key": "take",
+     "spokenKey": "take",
+     "s": 54.133,
+     "e": 54.41
+    },
+    {
+     "shown": "That",
+     "spoken": "That",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 54.89,
+     "e": 55.087
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 55.087,
+     "e": 55.284
+    },
+    {
+     "shown": "cause",
+     "spoken": "cause",
+     "key": "cause",
+     "spokenKey": "cause",
+     "s": 55.284,
+     "e": 55.53
+    },
+    {
+     "shown": "overheating.",
+     "spoken": "overheating.",
+     "key": "overheating",
+     "spokenKey": "overheating",
+     "s": 55.53,
+     "e": 56.12
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "So check the label for one hundred or two hundred forty watts, and buy from brands that publish real tests.",
+   "shown": "So check the label for 100 or 240 watts, and buy from brands that publish real tests.",
+   "s": 56.33,
+   "e": 62.07,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 56.33,
+     "e": 56.513
+    },
+    {
+     "shown": "check",
+     "spoken": "check",
+     "key": "check",
+     "spokenKey": "check",
+     "s": 56.513,
+     "e": 56.741
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 56.741,
+     "e": 56.878
+    },
+    {
+     "shown": "label",
+     "spoken": "label",
+     "key": "label",
+     "spokenKey": "label",
+     "s": 56.878,
+     "e": 57.198
+    },
+    {
+     "shown": "for",
+     "spoken": "for",
+     "key": "for",
+     "spokenKey": "for",
+     "s": 57.198,
+     "e": 57.427
+    },
+    {
+     "shown": "100",
+     "spoken": "one hundred",
+     "key": "100",
+     "spokenKey": "onehundred",
+     "s": 57.427,
+     "e": 57.975
+    },
+    {
+     "shown": "or",
+     "spoken": "or",
+     "key": "or",
+     "spokenKey": "or",
+     "s": 57.975,
+     "e": 58.158
+    },
+    {
+     "shown": "240",
+     "spoken": "two hundred forty",
+     "key": "240",
+     "spokenKey": "twohundredforty",
+     "s": 58.158,
+     "e": 59.026
+    },
+    {
+     "shown": "watts,",
+     "spoken": "watts,",
+     "key": "watts",
+     "spokenKey": "watts",
+     "s": 59.026,
+     "e": 59.3
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 59.69,
+     "e": 59.911
+    },
+    {
+     "shown": "buy",
+     "spoken": "buy",
+     "key": "buy",
+     "spokenKey": "buy",
+     "s": 59.911,
+     "e": 60.133
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "key": "from",
+     "spokenKey": "from",
+     "s": 60.133,
+     "e": 60.41
+    },
+    {
+     "shown": "brands",
+     "spoken": "brands",
+     "key": "brands",
+     "spokenKey": "brands",
+     "s": 60.41,
+     "e": 60.797
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 60.797,
+     "e": 61.018
+    },
+    {
+     "shown": "publish",
+     "spoken": "publish",
+     "key": "publish",
+     "spokenKey": "publish",
+     "s": 61.018,
+     "e": 61.406
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "key": "real",
+     "spokenKey": "real",
+     "s": 61.406,
+     "e": 61.738
+    },
+    {
+     "shown": "tests.",
+     "spoken": "tests.",
+     "key": "tests",
+     "spokenKey": "tests",
+     "s": 61.738,
+     "e": 62.07
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Which is exactly why you can never judge a cable by its looks, because",
+   "shown": "Which is exactly why you can never judge a cable by its looks, because",
+   "s": 62.28,
+   "e": 66.07,
+   "words": [
+    {
+     "shown": "Which",
+     "spoken": "Which",
+     "key": "which",
+     "spokenKey": "which",
+     "s": 62.28,
+     "e": 62.529
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 62.529,
+     "e": 62.679
+    },
+    {
+     "shown": "exactly",
+     "spoken": "exactly",
+     "key": "exactly",
+     "spokenKey": "exactly",
+     "s": 62.679,
+     "e": 63.127
+    },
+    {
+     "shown": "why",
+     "spoken": "why",
+     "key": "why",
+     "spokenKey": "why",
+     "s": 63.127,
+     "e": 63.327
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 63.327,
+     "e": 63.526
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 63.526,
+     "e": 63.725
+    },
+    {
+     "shown": "never",
+     "spoken": "never",
+     "key": "never",
+     "spokenKey": "never",
+     "s": 63.725,
+     "e": 63.975
+    },
+    {
+     "shown": "judge",
+     "spoken": "judge",
+     "key": "judge",
+     "spokenKey": "judge",
+     "s": 63.975,
+     "e": 64.274
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 64.274,
+     "e": 64.423
+    },
+    {
+     "shown": "cable",
+     "spoken": "cable",
+     "key": "cable",
+     "spokenKey": "cable",
+     "s": 64.423,
+     "e": 64.772
+    },
+    {
+     "shown": "by",
+     "spoken": "by",
+     "key": "by",
+     "spokenKey": "by",
+     "s": 64.772,
+     "e": 64.971
+    },
+    {
+     "shown": "its",
+     "spoken": "its",
+     "key": "its",
+     "spokenKey": "its",
+     "s": 64.971,
+     "e": 65.171
+    },
+    {
+     "shown": "looks,",
+     "spoken": "looks,",
+     "key": "looks",
+     "spokenKey": "looks",
+     "s": 65.171,
+     "e": 65.42
+    },
+    {
+     "shown": "because",
+     "spoken": "because",
+     "key": "because",
+     "spokenKey": "because",
+     "s": 65.66,
+     "e": 66.07
+    }
+   ]
+  }
+ ]
+}

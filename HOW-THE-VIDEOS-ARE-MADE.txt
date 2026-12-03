@@ -1,0 +1,121 @@
+HOW THE VIDEOS ARE MADE
+=======================
+tech-shorts turns a script (src/scripts.json) into a 1080x1920, 60 fps YouTube Short drawn entirely
+in code: the "box world" look. There is no stock footage, AI imagery or emoji. Every picture is built
+from chunky outlined boxes, flat colours and hard shadows in React (Remotion).
+
+PART A: RULES (read these first, every time)
+--------------------------------------------
+A1. Never change the script's words. They are already fact-checked. If the voice says a word wrong,
+    add a respelling to src/pronounce.json (the voice changes, the captions don't).
+    "[spoken|shown]" in a line means: the voice says "spoken" and the captions show "shown".
+A2. Write ONE scene per script line, in order. scenes.length must equal the number of lines.
+A3. A scene is about one idea, so show that one idea BIG. The main prop is visible from t=0.05
+    (at the default `at`), so no scene ever opens empty. Extra props pop in on the word that names them:
+    at("word").
+A4. All art stays ABOVE y = 1380. The captions are drawn automatically below that line.
+    Never draw your own subtitles. On-screen Text is only for short labels (1-4 words), numbers and
+    punchlines.
+A5. Fill the frame. The canvas is 1080 wide, so the hero prop should be 300-500 px. Keep everything
+    at least 40 px inside the edges, and keep the top ~60 px clear (progress bar and chapter chip
+    live there).
+A6. Keep one hero prop through the video (e00: the charger) and reuse it. Build it once at the top
+    of the episode file as a small local component made from kit pieces.
+A7. Make it move. Every scene needs at least one change after it opens (a pop on a word, an arrow
+    drawing, a counter, a shake, a Move). Use Float on still hero props.
+A8. Sound effects only where the script makes a sound or lands a punchline ("Beep", "Clunk",
+    "Nope", reveals). That's 0-2 per scene, at volume ≤ 0.6.
+A9. Text must be readable on a phone: size ≥ 56 for labels and ≥ 80 for punchlines, with no
+    overlapping props and nothing cut off at the edges.
+A10. Make it loop: the last line runs into the first line. The last scene should look like the first
+    scene (same hero, same place), so the loop is seamless.
+A11. Use the style flags you are given (neon, progress, chapters) in EpisodeDef.flags. If chapters
+    is on, give 2-4 short chapter titles via EpisodeDef.chapters.
+A12. Don't use emoji, external images, fonts or network URLs. Everything comes from the kit or your
+    own SVG/divs.
+A13. Before you finish: `npx tsc --noEmit` must be clean, and the contact sheet must look right (Part C).
+
+PART B: STEPS FOR A NEW EPISODE eNN
+-----------------------------------
+1. The script is in src/scripts.json under eNN (the pipeline puts it there).
+2. Pronunciation: node scripts/phonemes.mjs eNN
+   This lists the odd-looking words (acronyms, brands, hyphenated words) with their phonemes. If one
+   would be said wrong, add it to src/pronounce.json, e.g. "QR": "Q R", "GIF": "jif".
+3. Voice + timing: node scripts/make-voice.mjs eNN      (env VOICE=af_heart, optional SPEED=1.08)
+   This writes public/voice/eNN.wav and src/timing/eNN.json (each line's and word's start and end
+   in seconds) and takes about 40 s. Aim for 50-60 s total. Word times are estimates good to
+   about ±0.1 s.
+4. Music: add  eNN: { seed: <new number>, mood: "<curious|upbeat|mysterious|calm|tense>" },  to MOODS
+   at the top of scripts/make-audio.mjs, then run  node scripts/make-audio.mjs
+   This makes public/music/eNN.wav (synthesised, royalty-free) and any missing sound effects.
+5. Scenes: write src/ep/eNN.tsx (copy the shape of src/ep/e00.tsx and the latest episodes):
+     import { ...kit } from "../lib/define";
+     import timing from "../timing/eNN.json";
+     export default defineEpisode({ id: "eNN", timing, flags: {...}, accent: "blue", scenes: [ ... ] });
+   Each scene is  ({ t, at, dur, line }) => <>...</>  where t = seconds since the scene started.
+   Put a comment above each scene with its line number and text.
+6. Register it in src/ep/index.ts (import + add to the array).
+7. npx tsc --noEmit   (must print nothing)
+8. node scripts/sheet.mjs eNN 36  then open out/review/eNN.jpg and fix, then repeat (Part C).
+9. The final MP4 is made by: node scripts/render.mjs eNN  -> out/eNN-<slug>.mp4  (about 1-3 minutes)
+   The automation pipeline runs this itself after its frame check, so don't run it there.
+
+PART C: READING THE CONTACT SHEET (out/review/eNN.jpg)
+------------------------------------------------------
+There are 36 stills, 6 per row, in time order. Each has a red label "L<line> · <seconds>" and a red
+dashed line at y=1380. Fix it if any of these show up:
+  - a scene that is empty or nearly empty, or a prop that is tiny
+  - art crossing the red dashed line, or touching the captions
+  - text that is cut off at the edge, overlapping another prop, or too small to read at this size
+  - a scene that doesn't show what its line says (compare it with the caption under it)
+  - broken shapes, stray boxes at 0,0, or an arrow pointing at nothing
+  - the same picture for many lines in a row (nothing changes, so it's boring)
+If a scene errors, the sheet command prints the error. An at("word") with a word that isn't in the
+line throws an error that names the line.
+
+PART D: THE KIT (src/lib/kit.tsx, imported from "../lib/define")
+----------------------------------------------------------------
+Every prop takes x, y (its CENTRE, in canvas px) and at (when it pops in, in scene seconds;
+default 0.05). Most also take out (when it leaves) and rot (degrees).
+Colours: palette names blue yellow red green purple orange pink teal gray white black, or "ink",
+"card", "bg", or any CSS colour. The theme (light or neon) adjusts them for you.
+
+  <Box w h color r label labelSize labelColor depth>children</Box>   outlined box; children are laid out inside it
+  <Text size color weight w bg>LABEL</Text>              short text; bg="yellow" puts it in a pill
+  <Arrow from={[x,y]} to={[x,y]} bend dur color width head dashed />   draws itself in
+  <Mark kind="check"|"cross" size />                     tick or cross badge
+  <Grid cols rows cell gap fill={(c,r)=>color|null} hide={(c,r,t)=>bool} stagger frame />
+                                                          pixels, QR modules, memory cells, seats...
+  <Counter from to dur size format={(n)=>string} bg />   a number counting up
+  <Bar w h value from dur color label />                 filling bar (battery, storage, progress)
+  <Phone w h color screen>children on screen</Phone>    children are positioned relative to the screen
+  <Person size color mood="happy"|"sad"|"shock"|"neutral" />
+  <Bubble w h size tail="down"|"left"|"right">text</Bubble>
+  <Icon name="bolt|heat|plug|socket|battery|wifi|lock|warning|eye|signal|cloud|coin|question" size color />
+  <Burst x y at color r />                               emphasis rays, once
+  <Move at dur dx dy scale>...</Move>                    slides or zooms its children
+  <Shake at dur amp>...</Shake>                          impact or "nope"
+  <Float amp speed>...</Float>                           idle bobbing
+  <FadeIn at out>...</FadeIn>
+  <Sfx name="beep|ding|pop|click|clunk|buzz|whoosh|error|success|tick" at={at("Beep")} volume />
+
+Animation maths (src/lib/anim.ts), for your own props: appear(t, at), fade(t, at), tween(t, at,
+dur, from, to), progress(t, start, dur), wobble(t, amp, speed), shake(t, at, dur, amp),
+easeOut/easeIn/easeInOut. useScene() gives { t, at, dur, line, i, flags } inside any component.
+useColor() turns palette names into colours, and boxStyle(theme, color) gives the box look for
+your own divs.
+
+Need a new shape? Build it in the episode file from Box/Grid/SVG (see the Charger in e00.tsx). If
+it is generally useful (a router, a server, a card), it can go in src/lib/kit.tsx, but don't change
+how existing kit pieces look, because old episodes use them.
+
+PART E: FILES
+-------------
+src/scripts.json        all scripts: { "eNN": { slug, title, lines[] } }
+src/pronounce.json      voice respellings
+src/timing/eNN.json     generated by make-voice (don't edit)
+src/ep/eNN.tsx          the scenes for one episode;  src/ep/index.ts  is the registry
+src/lib/                kit, theme, animation, types (shared by all episodes)
+src/EpisodeView.tsx     background, scene timing, captions, progress/chapters, audio mix
+public/voice|music|sfx  generated audio
+out/review/eNN.jpg      contact sheet;  out/eNN-<slug>.mp4  final video

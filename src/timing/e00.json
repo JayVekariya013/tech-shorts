@@ -1,0 +1,687 @@
+{
+ "episode": "e00",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "duration": 24.3,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your phone charger gets warm, and it's not broken.",
+   "shown": "Your phone charger gets warm, and it's not broken.",
+   "s": 0.11,
+   "e": 2.76,
+   "words": [
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 0.11,
+     "e": 0.325
+    },
+    {
+     "shown": "phone",
+     "spoken": "phone",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 0.325,
+     "e": 0.594
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 0.594,
+     "e": 1.078
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 1.078,
+     "e": 1.347
+    },
+    {
+     "shown": "warm,",
+     "spoken": "warm,",
+     "key": "warm",
+     "spokenKey": "warm",
+     "s": 1.347,
+     "e": 1.67
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 1.96,
+     "e": 2.112
+    },
+    {
+     "shown": "it's",
+     "spoken": "it's",
+     "key": "it's",
+     "spokenKey": "it's",
+     "s": 2.112,
+     "e": 2.265
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "key": "not",
+     "spokenKey": "not",
+     "s": 2.265,
+     "e": 2.455
+    },
+    {
+     "shown": "broken.",
+     "spoken": "broken.",
+     "key": "broken",
+     "spokenKey": "broken",
+     "s": 2.455,
+     "e": 2.76
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "The wall socket gives it a high voltage, but your phone only wants about five volts.",
+   "shown": "The wall socket gives it a high voltage, but your phone only wants about 5V.",
+   "s": 2.97,
+   "e": 7.69,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 2.97,
+     "e": 3.126
+    },
+    {
+     "shown": "wall",
+     "spoken": "wall",
+     "key": "wall",
+     "spokenKey": "wall",
+     "s": 3.126,
+     "e": 3.386
+    },
+    {
+     "shown": "socket",
+     "spoken": "socket",
+     "key": "socket",
+     "spokenKey": "socket",
+     "s": 3.386,
+     "e": 3.751
+    },
+    {
+     "shown": "gives",
+     "spoken": "gives",
+     "key": "gives",
+     "spokenKey": "gives",
+     "s": 3.751,
+     "e": 4.011
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 4.011,
+     "e": 4.167
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 4.167,
+     "e": 4.323
+    },
+    {
+     "shown": "high",
+     "spoken": "high",
+     "key": "high",
+     "spokenKey": "high",
+     "s": 4.323,
+     "e": 4.532
+    },
+    {
+     "shown": "voltage,",
+     "spoken": "voltage,",
+     "key": "voltage",
+     "spokenKey": "voltage",
+     "s": 4.532,
+     "e": 5
+    },
+    {
+     "shown": "but",
+     "spoken": "but",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 5.39,
+     "e": 5.604
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 5.604,
+     "e": 5.818
+    },
+    {
+     "shown": "phone",
+     "spoken": "phone",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 5.818,
+     "e": 6.085
+    },
+    {
+     "shown": "only",
+     "spoken": "only",
+     "key": "only",
+     "spokenKey": "only",
+     "s": 6.085,
+     "e": 6.406
+    },
+    {
+     "shown": "wants",
+     "spoken": "wants",
+     "key": "wants",
+     "spokenKey": "wants",
+     "s": 6.406,
+     "e": 6.727
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "key": "about",
+     "spokenKey": "about",
+     "s": 6.727,
+     "e": 7.048
+    },
+    {
+     "shown": "5V.",
+     "spoken": "five volts.",
+     "key": "5v",
+     "spokenKey": "fivevolts",
+     "s": 7.048,
+     "e": 7.69
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "So the charger chops that power up thousands of times every second, and squeezes it down.",
+   "shown": "So the charger chops that power up thousands of times every second, and squeezes it down.",
+   "s": 7.9,
+   "e": 12.68,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 7.9,
+     "e": 8.111
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 8.111,
+     "e": 8.269
+    },
+    {
+     "shown": "charger",
+     "spoken": "charger",
+     "key": "charger",
+     "spokenKey": "charger",
+     "s": 8.269,
+     "e": 8.744
+    },
+    {
+     "shown": "chops",
+     "spoken": "chops",
+     "key": "chops",
+     "spokenKey": "chops",
+     "s": 8.744,
+     "e": 9.114
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 9.114,
+     "e": 9.325
+    },
+    {
+     "shown": "power",
+     "spoken": "power",
+     "key": "power",
+     "spokenKey": "power",
+     "s": 9.325,
+     "e": 9.589
+    },
+    {
+     "shown": "up",
+     "spoken": "up",
+     "key": "up",
+     "spokenKey": "up",
+     "s": 9.589,
+     "e": 9.747
+    },
+    {
+     "shown": "thousands",
+     "spoken": "thousands",
+     "key": "thousands",
+     "spokenKey": "thousands",
+     "s": 9.747,
+     "e": 10.222
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 10.222,
+     "e": 10.38
+    },
+    {
+     "shown": "times",
+     "spoken": "times",
+     "key": "times",
+     "spokenKey": "times",
+     "s": 10.38,
+     "e": 10.697
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "key": "every",
+     "spokenKey": "every",
+     "s": 10.697,
+     "e": 10.961
+    },
+    {
+     "shown": "second,",
+     "spoken": "second,",
+     "key": "second",
+     "spokenKey": "second",
+     "s": 10.961,
+     "e": 11.33
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 11.72,
+     "e": 11.903
+    },
+    {
+     "shown": "squeezes",
+     "spoken": "squeezes",
+     "key": "squeezes",
+     "spokenKey": "squeezes",
+     "s": 11.903,
+     "e": 12.314
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 12.314,
+     "e": 12.451
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "key": "down",
+     "spokenKey": "down",
+     "s": 12.451,
+     "e": 12.68
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "No converter is perfect. A little energy slips out as heat.",
+   "shown": "No converter is perfect. A little energy slips out as heat.",
+   "s": 12.89,
+   "e": 16.27,
+   "words": [
+    {
+     "shown": "No",
+     "spoken": "No",
+     "key": "no",
+     "spokenKey": "no",
+     "s": 12.89,
+     "e": 13.128
+    },
+    {
+     "shown": "converter",
+     "spoken": "converter",
+     "key": "converter",
+     "spokenKey": "converter",
+     "s": 13.128,
+     "e": 13.665
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 13.665,
+     "e": 13.843
+    },
+    {
+     "shown": "perfect.",
+     "spoken": "perfect.",
+     "key": "perfect",
+     "spokenKey": "perfect",
+     "s": 13.843,
+     "e": 14.32
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 14.7,
+     "e": 14.839
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "key": "little",
+     "spokenKey": "little",
+     "s": 14.839,
+     "e": 15.116
+    },
+    {
+     "shown": "energy",
+     "spoken": "energy",
+     "key": "energy",
+     "spokenKey": "energy",
+     "s": 15.116,
+     "e": 15.439
+    },
+    {
+     "shown": "slips",
+     "spoken": "slips",
+     "key": "slips",
+     "spokenKey": "slips",
+     "s": 15.439,
+     "e": 15.716
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "key": "out",
+     "spokenKey": "out",
+     "s": 15.716,
+     "e": 15.901
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "key": "as",
+     "spokenKey": "as",
+     "s": 15.901,
+     "e": 16.039
+    },
+    {
+     "shown": "heat.",
+     "spoken": "heat.",
+     "key": "heat",
+     "spokenKey": "heat",
+     "s": 16.039,
+     "e": 16.27
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Fast chargers push more power, so more of it leaks out as warmth.",
+   "shown": "Fast chargers push more power, so more of it leaks out as warmth.",
+   "s": 16.48,
+   "e": 19.69,
+   "words": [
+    {
+     "shown": "Fast",
+     "spoken": "Fast",
+     "key": "fast",
+     "spokenKey": "fast",
+     "s": 16.48,
+     "e": 16.749
+    },
+    {
+     "shown": "chargers",
+     "spoken": "chargers",
+     "key": "chargers",
+     "spokenKey": "chargers",
+     "s": 16.749,
+     "e": 17.287
+    },
+    {
+     "shown": "push",
+     "spoken": "push",
+     "key": "push",
+     "spokenKey": "push",
+     "s": 17.287,
+     "e": 17.502
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "key": "more",
+     "spokenKey": "more",
+     "s": 17.502,
+     "e": 17.771
+    },
+    {
+     "shown": "power,",
+     "spoken": "power,",
+     "key": "power",
+     "spokenKey": "power",
+     "s": 17.771,
+     "e": 18.04
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 18.33,
+     "e": 18.485
+    },
+    {
+     "shown": "more",
+     "spoken": "more",
+     "key": "more",
+     "spokenKey": "more",
+     "s": 18.485,
+     "e": 18.68
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 18.68,
+     "e": 18.796
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 18.796,
+     "e": 18.913
+    },
+    {
+     "shown": "leaks",
+     "spoken": "leaks",
+     "key": "leaks",
+     "spokenKey": "leaks",
+     "s": 18.913,
+     "e": 19.146
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "key": "out",
+     "spokenKey": "out",
+     "s": 19.146,
+     "e": 19.301
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "key": "as",
+     "spokenKey": "as",
+     "s": 19.301,
+     "e": 19.418
+    },
+    {
+     "shown": "warmth.",
+     "spoken": "warmth.",
+     "key": "warmth",
+     "spokenKey": "warmth",
+     "s": 19.418,
+     "e": 19.69
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Warm is normal. Too hot to hold? Unplug it.",
+   "shown": "Warm is normal. Too hot to hold? Unplug it.",
+   "s": 19.9,
+   "e": 22.53,
+   "words": [
+    {
+     "shown": "Warm",
+     "spoken": "Warm",
+     "key": "warm",
+     "spokenKey": "warm",
+     "s": 19.9,
+     "e": 20.182
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 20.182,
+     "e": 20.324
+    },
+    {
+     "shown": "normal.",
+     "spoken": "normal.",
+     "key": "normal",
+     "spokenKey": "normal",
+     "s": 20.324,
+     "e": 20.7
+    },
+    {
+     "shown": "Too",
+     "spoken": "Too",
+     "key": "too",
+     "spokenKey": "too",
+     "s": 21,
+     "e": 21.168
+    },
+    {
+     "shown": "hot",
+     "spoken": "hot",
+     "key": "hot",
+     "spokenKey": "hot",
+     "s": 21.168,
+     "e": 21.379
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 21.379,
+     "e": 21.547
+    },
+    {
+     "shown": "hold?",
+     "spoken": "hold?",
+     "key": "hold",
+     "spokenKey": "hold",
+     "s": 21.547,
+     "e": 21.8
+    },
+    {
+     "shown": "Unplug",
+     "spoken": "Unplug",
+     "key": "unplug",
+     "spokenKey": "unplug",
+     "s": 21.93,
+     "e": 22.35
+    },
+    {
+     "shown": "it.",
+     "spoken": "it.",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 22.35,
+     "e": 22.53
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "And that's exactly why",
+   "shown": "And that's exactly why",
+   "s": 22.74,
+   "e": 23.94,
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 22.74,
+     "e": 22.958
+    },
+    {
+     "shown": "that's",
+     "spoken": "that's",
+     "key": "that's",
+     "spokenKey": "that's",
+     "s": 22.958,
+     "e": 23.231
+    },
+    {
+     "shown": "exactly",
+     "spoken": "exactly",
+     "key": "exactly",
+     "spokenKey": "exactly",
+     "s": 23.231,
+     "e": 23.722
+    },
+    {
+     "shown": "why",
+     "spoken": "why",
+     "key": "why",
+     "spokenKey": "why",
+     "s": 23.722,
+     "e": 23.94
+    }
+   ]
+  }
+ ]
+}

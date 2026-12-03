@@ -1,0 +1,7 @@
+node_modules/
+out/
+scratch/
+*.log
+.venv-tts/
+.python312/
+__pycache__/

@@ -1,0 +1,1823 @@
+{
+ "episode": "e03",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "duration": 72.24,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Sony put liquid metal in every PS5, so why do laptop techs say NEVER use it?",
+   "shown": "Sony put liquid metal in every PS5, so why do laptop techs say NEVER use it?",
+   "s": 0.11,
+   "e": 4.95,
+   "words": [
+    {
+     "shown": "Sony",
+     "spoken": "Sony",
+     "key": "sony",
+     "spokenKey": "sony",
+     "s": 0.11,
+     "e": 0.427
+    },
+    {
+     "shown": "put",
+     "spoken": "put",
+     "key": "put",
+     "spokenKey": "put",
+     "s": 0.427,
+     "e": 0.638
+    },
+    {
+     "shown": "liquid",
+     "spoken": "liquid",
+     "key": "liquid",
+     "spokenKey": "liquid",
+     "s": 0.638,
+     "e": 1.007
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 1.007,
+     "e": 1.324
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 1.324,
+     "e": 1.483
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "key": "every",
+     "spokenKey": "every",
+     "s": 1.483,
+     "e": 1.747
+    },
+    {
+     "shown": "PS5,",
+     "spoken": "PS5,",
+     "key": "ps5",
+     "spokenKey": "ps5",
+     "s": 1.747,
+     "e": 2.38
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 2.76,
+     "e": 2.969
+    },
+    {
+     "shown": "why",
+     "spoken": "why",
+     "key": "why",
+     "spokenKey": "why",
+     "s": 2.969,
+     "e": 3.177
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "key": "do",
+     "spokenKey": "do",
+     "s": 3.177,
+     "e": 3.386
+    },
+    {
+     "shown": "laptop",
+     "spoken": "laptop",
+     "key": "laptop",
+     "spokenKey": "laptop",
+     "s": 3.386,
+     "e": 3.803
+    },
+    {
+     "shown": "techs",
+     "spoken": "techs",
+     "key": "techs",
+     "spokenKey": "techs",
+     "s": 3.803,
+     "e": 4.064
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "key": "say",
+     "spokenKey": "say",
+     "s": 4.064,
+     "e": 4.272
+    },
+    {
+     "shown": "NEVER",
+     "spoken": "NEVER",
+     "key": "never",
+     "spokenKey": "never",
+     "s": 4.272,
+     "e": 4.533
+    },
+    {
+     "shown": "use",
+     "spoken": "use",
+     "key": "use",
+     "spokenKey": "use",
+     "s": 4.533,
+     "e": 4.794
+    },
+    {
+     "shown": "it?",
+     "spoken": "it?",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 4.794,
+     "e": 4.95
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Picture a silver drop that rolls around like water, except it's solid metal melted down.",
+   "shown": "Picture a silver drop that rolls around like water, except it's solid metal melted down.",
+   "s": 5.16,
+   "e": 10.25,
+   "words": [
+    {
+     "shown": "Picture",
+     "spoken": "Picture",
+     "key": "picture",
+     "spokenKey": "picture",
+     "s": 5.16,
+     "e": 5.539
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 5.539,
+     "e": 5.702
+    },
+    {
+     "shown": "silver",
+     "spoken": "silver",
+     "key": "silver",
+     "spokenKey": "silver",
+     "s": 5.702,
+     "e": 6.027
+    },
+    {
+     "shown": "drop",
+     "spoken": "drop",
+     "key": "drop",
+     "spokenKey": "drop",
+     "s": 6.027,
+     "e": 6.352
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 6.352,
+     "e": 6.569
+    },
+    {
+     "shown": "rolls",
+     "spoken": "rolls",
+     "key": "rolls",
+     "spokenKey": "rolls",
+     "s": 6.569,
+     "e": 6.894
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "key": "around",
+     "spokenKey": "around",
+     "s": 6.894,
+     "e": 7.274
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "key": "like",
+     "spokenKey": "like",
+     "s": 7.274,
+     "e": 7.545
+    },
+    {
+     "shown": "water,",
+     "spoken": "water,",
+     "key": "water",
+     "spokenKey": "water",
+     "s": 7.545,
+     "e": 7.87
+    },
+    {
+     "shown": "except",
+     "spoken": "except",
+     "key": "except",
+     "spokenKey": "except",
+     "s": 8.29,
+     "e": 8.671
+    },
+    {
+     "shown": "it's",
+     "spoken": "it's",
+     "key": "it's",
+     "spokenKey": "it's",
+     "s": 8.671,
+     "e": 8.889
+    },
+    {
+     "shown": "solid",
+     "spoken": "solid",
+     "key": "solid",
+     "spokenKey": "solid",
+     "s": 8.889,
+     "e": 9.27
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 9.27,
+     "e": 9.597
+    },
+    {
+     "shown": "melted",
+     "spoken": "melted",
+     "key": "melted",
+     "spokenKey": "melted",
+     "s": 9.597,
+     "e": 9.978
+    },
+    {
+     "shown": "down.",
+     "spoken": "down.",
+     "key": "down",
+     "spokenKey": "down",
+     "s": 9.978,
+     "e": 10.25
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Now picture that drop rolling across your laptop's motherboard.",
+   "shown": "Now picture that drop rolling across your laptop's motherboard.",
+   "s": 10.46,
+   "e": 13.5,
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "key": "now",
+     "spokenKey": "now",
+     "s": 10.46,
+     "e": 10.666
+    },
+    {
+     "shown": "picture",
+     "spoken": "picture",
+     "key": "picture",
+     "spokenKey": "picture",
+     "s": 10.666,
+     "e": 11.027
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 11.027,
+     "e": 11.233
+    },
+    {
+     "shown": "drop",
+     "spoken": "drop",
+     "key": "drop",
+     "spokenKey": "drop",
+     "s": 11.233,
+     "e": 11.542
+    },
+    {
+     "shown": "rolling",
+     "spoken": "rolling",
+     "key": "rolling",
+     "spokenKey": "rolling",
+     "s": 11.542,
+     "e": 11.903
+    },
+    {
+     "shown": "across",
+     "spoken": "across",
+     "key": "across",
+     "spokenKey": "across",
+     "s": 11.903,
+     "e": 12.263
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 12.263,
+     "e": 12.469
+    },
+    {
+     "shown": "laptop's",
+     "spoken": "laptop's",
+     "key": "laptop's",
+     "spokenKey": "laptop's",
+     "s": 12.469,
+     "e": 12.933
+    },
+    {
+     "shown": "motherboard.",
+     "spoken": "motherboard.",
+     "key": "motherboard",
+     "spokenKey": "motherboard",
+     "s": 12.933,
+     "e": 13.5
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Liquid metal is mostly gallium, which melts near thirty degrees Celsius.",
+   "shown": "Liquid metal is mostly gallium, which melts near 30 degrees Celsius.",
+   "s": 13.71,
+   "e": 17.92,
+   "words": [
+    {
+     "shown": "Liquid",
+     "spoken": "Liquid",
+     "key": "liquid",
+     "spokenKey": "liquid",
+     "s": 13.71,
+     "e": 14.105
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 14.105,
+     "e": 14.444
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 14.444,
+     "e": 14.613
+    },
+    {
+     "shown": "mostly",
+     "spoken": "mostly",
+     "key": "mostly",
+     "spokenKey": "mostly",
+     "s": 14.613,
+     "e": 15.065
+    },
+    {
+     "shown": "gallium,",
+     "spoken": "gallium,",
+     "key": "gallium",
+     "spokenKey": "gallium",
+     "s": 15.065,
+     "e": 15.46
+    },
+    {
+     "shown": "which",
+     "spoken": "which",
+     "key": "which",
+     "spokenKey": "which",
+     "s": 15.85,
+     "e": 16.13
+    },
+    {
+     "shown": "melts",
+     "spoken": "melts",
+     "key": "melts",
+     "spokenKey": "melts",
+     "s": 16.13,
+     "e": 16.465
+    },
+    {
+     "shown": "near",
+     "spoken": "near",
+     "key": "near",
+     "spokenKey": "near",
+     "s": 16.465,
+     "e": 16.689
+    },
+    {
+     "shown": "30",
+     "spoken": "thirty",
+     "key": "30",
+     "spokenKey": "thirty",
+     "s": 16.689,
+     "e": 17.025
+    },
+    {
+     "shown": "degrees",
+     "spoken": "degrees",
+     "key": "degrees",
+     "spokenKey": "degrees",
+     "s": 17.025,
+     "e": 17.472
+    },
+    {
+     "shown": "Celsius.",
+     "spoken": "Celsius.",
+     "key": "celsius",
+     "spokenKey": "celsius",
+     "s": 17.472,
+     "e": 17.92
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Put one drop on aluminum foil and walk away.",
+   "shown": "Put one drop on aluminum foil and walk away.",
+   "s": 18.13,
+   "e": 20.44,
+   "words": [
+    {
+     "shown": "Put",
+     "spoken": "Put",
+     "key": "put",
+     "spokenKey": "put",
+     "s": 18.13,
+     "e": 18.331
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 18.331,
+     "e": 18.532
+    },
+    {
+     "shown": "drop",
+     "spoken": "drop",
+     "key": "drop",
+     "spokenKey": "drop",
+     "s": 18.532,
+     "e": 18.833
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "key": "on",
+     "spokenKey": "on",
+     "s": 18.833,
+     "e": 18.984
+    },
+    {
+     "shown": "aluminum",
+     "spoken": "aluminum",
+     "key": "aluminum",
+     "spokenKey": "aluminum",
+     "s": 18.984,
+     "e": 19.486
+    },
+    {
+     "shown": "foil",
+     "spoken": "foil",
+     "key": "foil",
+     "spokenKey": "foil",
+     "s": 19.486,
+     "e": 19.737
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 19.737,
+     "e": 19.938
+    },
+    {
+     "shown": "walk",
+     "spoken": "walk",
+     "key": "walk",
+     "spokenKey": "walk",
+     "s": 19.938,
+     "e": 20.189
+    },
+    {
+     "shown": "away.",
+     "spoken": "away.",
+     "key": "away",
+     "spokenKey": "away",
+     "s": 20.189,
+     "e": 20.44
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "The gallium creeps between the metal's grains, and the foil turns brittle and crumbly. Crunch.",
+   "shown": "The gallium creeps between the metal's grains, and the foil turns brittle and crumbly. Crunch.",
+   "s": 20.65,
+   "e": 25.7,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 20.65,
+     "e": 20.796
+    },
+    {
+     "shown": "gallium",
+     "spoken": "gallium",
+     "key": "gallium",
+     "spokenKey": "gallium",
+     "s": 20.796,
+     "e": 21.136
+    },
+    {
+     "shown": "creeps",
+     "spoken": "creeps",
+     "key": "creeps",
+     "spokenKey": "creeps",
+     "s": 21.136,
+     "e": 21.476
+    },
+    {
+     "shown": "between",
+     "spoken": "between",
+     "key": "between",
+     "spokenKey": "between",
+     "s": 21.476,
+     "e": 21.864
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 21.864,
+     "e": 22.01
+    },
+    {
+     "shown": "metal's",
+     "spoken": "metal's",
+     "key": "metal's",
+     "spokenKey": "metal's",
+     "s": 22.01,
+     "e": 22.35
+    },
+    {
+     "shown": "grains,",
+     "spoken": "grains,",
+     "key": "grains",
+     "spokenKey": "grains",
+     "s": 22.35,
+     "e": 22.69
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 22.94,
+     "e": 23.143
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 23.143,
+     "e": 23.296
+    },
+    {
+     "shown": "foil",
+     "spoken": "foil",
+     "key": "foil",
+     "spokenKey": "foil",
+     "s": 23.296,
+     "e": 23.55
+    },
+    {
+     "shown": "turns",
+     "spoken": "turns",
+     "key": "turns",
+     "spokenKey": "turns",
+     "s": 23.55,
+     "e": 23.855
+    },
+    {
+     "shown": "brittle",
+     "spoken": "brittle",
+     "key": "brittle",
+     "spokenKey": "brittle",
+     "s": 23.855,
+     "e": 24.21
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 24.21,
+     "e": 24.414
+    },
+    {
+     "shown": "crumbly.",
+     "spoken": "crumbly.",
+     "key": "crumbly",
+     "spokenKey": "crumbly",
+     "s": 24.414,
+     "e": 24.82
+    },
+    {
+     "shown": "Crunch.",
+     "spoken": "Crunch.",
+     "key": "crunch",
+     "spokenKey": "crunch",
+     "s": 25.31,
+     "e": 25.7
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Some laptop heatsinks are aluminum, so researchers and repair techs treat that as the main danger.",
+   "shown": "Some laptop heatsinks are aluminum, so researchers and repair techs treat that as the main danger.",
+   "s": 25.91,
+   "e": 31.45,
+   "words": [
+    {
+     "shown": "Some",
+     "spoken": "Some",
+     "key": "some",
+     "spokenKey": "some",
+     "s": 25.91,
+     "e": 26.13
+    },
+    {
+     "shown": "laptop",
+     "spoken": "laptop",
+     "key": "laptop",
+     "spokenKey": "laptop",
+     "s": 26.13,
+     "e": 26.57
+    },
+    {
+     "shown": "heatsinks",
+     "spoken": "heatsinks",
+     "key": "heatsinks",
+     "spokenKey": "heatsinks",
+     "s": 26.57,
+     "e": 27.12
+    },
+    {
+     "shown": "are",
+     "spoken": "are",
+     "key": "are",
+     "spokenKey": "are",
+     "s": 27.12,
+     "e": 27.34
+    },
+    {
+     "shown": "aluminum,",
+     "spoken": "aluminum,",
+     "key": "aluminum",
+     "spokenKey": "aluminum",
+     "s": 27.34,
+     "e": 27.89
+    },
+    {
+     "shown": "so",
+     "spoken": "so",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 28.27,
+     "e": 28.489
+    },
+    {
+     "shown": "researchers",
+     "spoken": "researchers",
+     "key": "researchers",
+     "spokenKey": "researchers",
+     "s": 28.489,
+     "e": 29.038
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 29.038,
+     "e": 29.257
+    },
+    {
+     "shown": "repair",
+     "spoken": "repair",
+     "key": "repair",
+     "spokenKey": "repair",
+     "s": 29.257,
+     "e": 29.586
+    },
+    {
+     "shown": "techs",
+     "spoken": "techs",
+     "key": "techs",
+     "spokenKey": "techs",
+     "s": 29.586,
+     "e": 29.86
+    },
+    {
+     "shown": "treat",
+     "spoken": "treat",
+     "key": "treat",
+     "spokenKey": "treat",
+     "s": 29.86,
+     "e": 30.189
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 30.189,
+     "e": 30.408
+    },
+    {
+     "shown": "as",
+     "spoken": "as",
+     "key": "as",
+     "spokenKey": "as",
+     "s": 30.408,
+     "e": 30.573
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 30.573,
+     "e": 30.737
+    },
+    {
+     "shown": "main",
+     "spoken": "main",
+     "key": "main",
+     "spokenKey": "main",
+     "s": 30.737,
+     "e": 31.011
+    },
+    {
+     "shown": "danger.",
+     "spoken": "danger.",
+     "key": "danger",
+     "spokenKey": "danger",
+     "s": 31.011,
+     "e": 31.45
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Second problem: it conducts electricity. One runny drop bridging two chip contacts, and zzzt. Short circuit.",
+   "shown": "Second problem: it conducts electricity. One runny drop bridging two chip contacts, and zzzt. Short circuit.",
+   "s": 31.66,
+   "e": 38.58,
+   "words": [
+    {
+     "shown": "Second",
+     "spoken": "Second",
+     "key": "second",
+     "spokenKey": "second",
+     "s": 31.66,
+     "e": 32.001
+    },
+    {
+     "shown": "problem:",
+     "spoken": "problem:",
+     "key": "problem",
+     "spokenKey": "problem",
+     "s": 32.001,
+     "e": 32.44
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 32.63,
+     "e": 32.764
+    },
+    {
+     "shown": "conducts",
+     "spoken": "conducts",
+     "key": "conducts",
+     "spokenKey": "conducts",
+     "s": 32.764,
+     "e": 33.212
+    },
+    {
+     "shown": "electricity.",
+     "spoken": "electricity.",
+     "key": "electricity",
+     "spokenKey": "electricity",
+     "s": 33.212,
+     "e": 33.75
+    },
+    {
+     "shown": "One",
+     "spoken": "One",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 34.22,
+     "e": 34.437
+    },
+    {
+     "shown": "runny",
+     "spoken": "runny",
+     "key": "runny",
+     "spokenKey": "runny",
+     "s": 34.437,
+     "e": 34.709
+    },
+    {
+     "shown": "drop",
+     "spoken": "drop",
+     "key": "drop",
+     "spokenKey": "drop",
+     "s": 34.709,
+     "e": 35.035
+    },
+    {
+     "shown": "bridging",
+     "spoken": "bridging",
+     "key": "bridging",
+     "spokenKey": "bridging",
+     "s": 35.035,
+     "e": 35.47
+    },
+    {
+     "shown": "two",
+     "spoken": "two",
+     "key": "two",
+     "spokenKey": "two",
+     "s": 35.47,
+     "e": 35.688
+    },
+    {
+     "shown": "chip",
+     "spoken": "chip",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 35.688,
+     "e": 35.959
+    },
+    {
+     "shown": "contacts,",
+     "spoken": "contacts,",
+     "key": "contacts",
+     "spokenKey": "contacts",
+     "s": 35.959,
+     "e": 36.503
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 36.503,
+     "e": 36.72
+    },
+    {
+     "shown": "zzzt.",
+     "spoken": "zzzt.",
+     "key": "zzzt",
+     "spokenKey": "zzzt",
+     "s": 36.72,
+     "e": 37.59
+    },
+    {
+     "shown": "Short",
+     "spoken": "Short",
+     "key": "short",
+     "spokenKey": "short",
+     "s": 37.96,
+     "e": 38.246
+    },
+    {
+     "shown": "circuit.",
+     "spoken": "circuit.",
+     "key": "circuit",
+     "spokenKey": "circuit",
+     "s": 38.246,
+     "e": 38.58
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Normal paste just sits there. Liquid metal slides.",
+   "shown": "Normal paste just sits there. Liquid metal slides.",
+   "s": 38.79,
+   "e": 41.75,
+   "words": [
+    {
+     "shown": "Normal",
+     "spoken": "Normal",
+     "key": "normal",
+     "spokenKey": "normal",
+     "s": 38.79,
+     "e": 39.182
+    },
+    {
+     "shown": "paste",
+     "spoken": "paste",
+     "key": "paste",
+     "spokenKey": "paste",
+     "s": 39.182,
+     "e": 39.476
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "key": "just",
+     "spokenKey": "just",
+     "s": 39.476,
+     "e": 39.769
+    },
+    {
+     "shown": "sits",
+     "spoken": "sits",
+     "key": "sits",
+     "spokenKey": "sits",
+     "s": 39.769,
+     "e": 40.014
+    },
+    {
+     "shown": "there.",
+     "spoken": "there.",
+     "key": "there",
+     "spokenKey": "there",
+     "s": 40.014,
+     "e": 40.21
+    },
+    {
+     "shown": "Liquid",
+     "spoken": "Liquid",
+     "key": "liquid",
+     "spokenKey": "liquid",
+     "s": 40.58,
+     "e": 40.989
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 40.989,
+     "e": 41.34
+    },
+    {
+     "shown": "slides.",
+     "spoken": "slides.",
+     "key": "slides",
+     "spokenKey": "slides",
+     "s": 41.34,
+     "e": 41.75
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "But here's the part everybody gets wrong.",
+   "shown": "But here's the part everybody gets wrong.",
+   "s": 41.96,
+   "e": 44.04,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 41.96,
+     "e": 42.179
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 42.179,
+     "e": 42.453
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 42.453,
+     "e": 42.617
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 42.617,
+     "e": 42.945
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "key": "everybody",
+     "spokenKey": "everybody",
+     "s": 42.945,
+     "e": 43.547
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 43.547,
+     "e": 43.821
+    },
+    {
+     "shown": "wrong.",
+     "spoken": "wrong.",
+     "key": "wrong",
+     "spokenKey": "wrong",
+     "s": 43.821,
+     "e": 44.04
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Liquid metal isn't just better thermal paste. It's a conductive metal that eats aluminum and can leak onto the board.",
+   "shown": "Liquid metal isn't just better thermal paste. It's a conductive metal that eats aluminum and can leak onto the board.",
+   "s": 44.25,
+   "e": 50.64,
+   "words": [
+    {
+     "shown": "Liquid",
+     "spoken": "Liquid",
+     "key": "liquid",
+     "spokenKey": "liquid",
+     "s": 44.25,
+     "e": 44.644
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 44.644,
+     "e": 44.982
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "key": "isn't",
+     "spokenKey": "isn't",
+     "s": 44.982,
+     "e": 45.319
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "key": "just",
+     "spokenKey": "just",
+     "s": 45.319,
+     "e": 45.657
+    },
+    {
+     "shown": "better",
+     "spoken": "better",
+     "key": "better",
+     "spokenKey": "better",
+     "s": 45.657,
+     "e": 45.938
+    },
+    {
+     "shown": "thermal",
+     "spoken": "thermal",
+     "key": "thermal",
+     "spokenKey": "thermal",
+     "s": 45.938,
+     "e": 46.332
+    },
+    {
+     "shown": "paste.",
+     "spoken": "paste.",
+     "key": "paste",
+     "spokenKey": "paste",
+     "s": 46.332,
+     "e": 46.67
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "key": "it's",
+     "spokenKey": "it's",
+     "s": 47.18,
+     "e": 47.378
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 47.378,
+     "e": 47.526
+    },
+    {
+     "shown": "conductive",
+     "spoken": "conductive",
+     "key": "conductive",
+     "spokenKey": "conductive",
+     "s": 47.526,
+     "e": 48.02
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 48.02,
+     "e": 48.317
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 48.317,
+     "e": 48.515
+    },
+    {
+     "shown": "eats",
+     "spoken": "eats",
+     "key": "eats",
+     "spokenKey": "eats",
+     "s": 48.515,
+     "e": 48.762
+    },
+    {
+     "shown": "aluminum",
+     "spoken": "aluminum",
+     "key": "aluminum",
+     "spokenKey": "aluminum",
+     "s": 48.762,
+     "e": 49.256
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 49.256,
+     "e": 49.454
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 49.454,
+     "e": 49.651
+    },
+    {
+     "shown": "leak",
+     "spoken": "leak",
+     "key": "leak",
+     "spokenKey": "leak",
+     "s": 49.651,
+     "e": 49.899
+    },
+    {
+     "shown": "onto",
+     "spoken": "onto",
+     "key": "onto",
+     "spokenKey": "onto",
+     "s": 49.899,
+     "e": 50.195
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 50.195,
+     "e": 50.343
+    },
+    {
+     "shown": "board.",
+     "spoken": "board.",
+     "key": "board",
+     "spokenKey": "board",
+     "s": 50.343,
+     "e": 50.64
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "So Sony built a fence. A foam ring squeezes around the chip, and a sealed barrier traps the metal in place.",
+   "shown": "So Sony built a fence. A foam ring squeezes around the chip, and a sealed barrier traps the metal in place.",
+   "s": 50.85,
+   "e": 56.63,
+   "words": [
+    {
+     "shown": "So",
+     "spoken": "So",
+     "key": "so",
+     "spokenKey": "so",
+     "s": 50.85,
+     "e": 51.059
+    },
+    {
+     "shown": "Sony",
+     "spoken": "Sony",
+     "key": "sony",
+     "spokenKey": "sony",
+     "s": 51.059,
+     "e": 51.372
+    },
+    {
+     "shown": "built",
+     "spoken": "built",
+     "key": "built",
+     "spokenKey": "built",
+     "s": 51.372,
+     "e": 51.633
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 51.633,
+     "e": 51.789
+    },
+    {
+     "shown": "fence.",
+     "spoken": "fence.",
+     "key": "fence",
+     "spokenKey": "fence",
+     "s": 51.789,
+     "e": 52.05
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 52.55,
+     "e": 52.693
+    },
+    {
+     "shown": "foam",
+     "spoken": "foam",
+     "key": "foam",
+     "spokenKey": "foam",
+     "s": 52.693,
+     "e": 52.932
+    },
+    {
+     "shown": "ring",
+     "spoken": "ring",
+     "key": "ring",
+     "spokenKey": "ring",
+     "s": 52.932,
+     "e": 53.123
+    },
+    {
+     "shown": "squeezes",
+     "spoken": "squeezes",
+     "key": "squeezes",
+     "spokenKey": "squeezes",
+     "s": 53.123,
+     "e": 53.553
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "key": "around",
+     "spokenKey": "around",
+     "s": 53.553,
+     "e": 53.888
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 53.888,
+     "e": 54.031
+    },
+    {
+     "shown": "chip,",
+     "spoken": "chip,",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 54.031,
+     "e": 54.27
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 54.6,
+     "e": 54.789
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 54.789,
+     "e": 54.93
+    },
+    {
+     "shown": "sealed",
+     "spoken": "sealed",
+     "key": "sealed",
+     "spokenKey": "sealed",
+     "s": 54.93,
+     "e": 55.214
+    },
+    {
+     "shown": "barrier",
+     "spoken": "barrier",
+     "key": "barrier",
+     "spokenKey": "barrier",
+     "s": 55.214,
+     "e": 55.497
+    },
+    {
+     "shown": "traps",
+     "spoken": "traps",
+     "key": "traps",
+     "spokenKey": "traps",
+     "s": 55.497,
+     "e": 55.78
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 55.78,
+     "e": 55.922
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 55.922,
+     "e": 56.205
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 56.205,
+     "e": 56.347
+    },
+    {
+     "shown": "place.",
+     "spoken": "place.",
+     "key": "place",
+     "spokenKey": "place",
+     "s": 56.347,
+     "e": 56.63
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "It touches nickel-plated copper, which gallium attacks less than aluminum.",
+   "shown": "It touches nickel-plated copper, which gallium attacks less than aluminum.",
+   "s": 56.84,
+   "e": 60.77,
+   "words": [
+    {
+     "shown": "It",
+     "spoken": "It",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 56.84,
+     "e": 56.996
+    },
+    {
+     "shown": "touches",
+     "spoken": "touches",
+     "key": "touches",
+     "spokenKey": "touches",
+     "s": 56.996,
+     "e": 57.36
+    },
+    {
+     "shown": "nickel-plated",
+     "spoken": "nickel-plated",
+     "key": "nickel-plated",
+     "spokenKey": "nickel-plated",
+     "s": 57.36,
+     "e": 58.088
+    },
+    {
+     "shown": "copper,",
+     "spoken": "copper,",
+     "key": "copper",
+     "spokenKey": "copper",
+     "s": 58.088,
+     "e": 58.4
+    },
+    {
+     "shown": "which",
+     "spoken": "which",
+     "key": "which",
+     "spokenKey": "which",
+     "s": 58.77,
+     "e": 59.048
+    },
+    {
+     "shown": "gallium",
+     "spoken": "gallium",
+     "key": "gallium",
+     "spokenKey": "gallium",
+     "s": 59.048,
+     "e": 59.437
+    },
+    {
+     "shown": "attacks",
+     "spoken": "attacks",
+     "key": "attacks",
+     "spokenKey": "attacks",
+     "s": 59.437,
+     "e": 59.77
+    },
+    {
+     "shown": "less",
+     "spoken": "less",
+     "key": "less",
+     "spokenKey": "less",
+     "s": 59.77,
+     "e": 59.992
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "key": "than",
+     "spokenKey": "than",
+     "s": 59.992,
+     "e": 60.214
+    },
+    {
+     "shown": "aluminum.",
+     "spoken": "aluminum.",
+     "key": "aluminum",
+     "spokenKey": "aluminum",
+     "s": 60.214,
+     "e": 60.77
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Take away that barrier, put it in a laptop, tilt it, and clunk. Your board could be toast.",
+   "shown": "Take away that barrier, put it in a laptop, tilt it, and clunk. Your board could be toast.",
+   "s": 60.98,
+   "e": 65.65,
+   "words": [
+    {
+     "shown": "Take",
+     "spoken": "Take",
+     "key": "take",
+     "spokenKey": "take",
+     "s": 60.98,
+     "e": 61.25
+    },
+    {
+     "shown": "away",
+     "spoken": "away",
+     "key": "away",
+     "spokenKey": "away",
+     "s": 61.25,
+     "e": 61.52
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 61.52,
+     "e": 61.736
+    },
+    {
+     "shown": "barrier,",
+     "spoken": "barrier,",
+     "key": "barrier",
+     "spokenKey": "barrier",
+     "s": 61.736,
+     "e": 62.06
+    },
+    {
+     "shown": "put",
+     "spoken": "put",
+     "key": "put",
+     "spokenKey": "put",
+     "s": 62.25,
+     "e": 62.402
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 62.402,
+     "e": 62.517
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 62.517,
+     "e": 62.631
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 62.631,
+     "e": 62.745
+    },
+    {
+     "shown": "laptop,",
+     "spoken": "laptop,",
+     "key": "laptop",
+     "spokenKey": "laptop",
+     "s": 62.745,
+     "e": 63.05
+    },
+    {
+     "shown": "tilt",
+     "spoken": "tilt",
+     "key": "tilt",
+     "spokenKey": "tilt",
+     "s": 63.22,
+     "e": 63.47
+    },
+    {
+     "shown": "it,",
+     "spoken": "it,",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 63.47,
+     "e": 63.62
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 63.62,
+     "e": 63.82
+    },
+    {
+     "shown": "clunk.",
+     "spoken": "clunk.",
+     "key": "clunk",
+     "spokenKey": "clunk",
+     "s": 63.82,
+     "e": 64.12
+    },
+    {
+     "shown": "Your",
+     "spoken": "Your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 64.55,
+     "e": 64.733
+    },
+    {
+     "shown": "board",
+     "spoken": "board",
+     "key": "board",
+     "spokenKey": "board",
+     "s": 64.733,
+     "e": 65.008
+    },
+    {
+     "shown": "could",
+     "spoken": "could",
+     "key": "could",
+     "spokenKey": "could",
+     "s": 65.008,
+     "e": 65.192
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "key": "be",
+     "spokenKey": "be",
+     "s": 65.192,
+     "e": 65.375
+    },
+    {
+     "shown": "toast.",
+     "spoken": "toast.",
+     "key": "toast",
+     "spokenKey": "toast",
+     "s": 65.375,
+     "e": 65.65
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Same metal, totally different design. The real secret isn't the metal, it's the wall around it, which is why",
+   "shown": "Same metal, totally different design. The real secret isn't the metal, it's the wall around it, which is why",
+   "s": 65.86,
+   "e": 71.88,
+   "words": [
+    {
+     "shown": "Same",
+     "spoken": "Same",
+     "key": "same",
+     "spokenKey": "same",
+     "s": 65.86,
+     "e": 66.165
+    },
+    {
+     "shown": "metal,",
+     "spoken": "metal,",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 66.165,
+     "e": 66.53
+    },
+    {
+     "shown": "totally",
+     "spoken": "totally",
+     "key": "totally",
+     "spokenKey": "totally",
+     "s": 66.65,
+     "e": 67.04
+    },
+    {
+     "shown": "different",
+     "spoken": "different",
+     "key": "different",
+     "spokenKey": "different",
+     "s": 67.04,
+     "e": 67.429
+    },
+    {
+     "shown": "design.",
+     "spoken": "design.",
+     "key": "design",
+     "spokenKey": "design",
+     "s": 67.429,
+     "e": 67.77
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 68.29,
+     "e": 68.429
+    },
+    {
+     "shown": "real",
+     "spoken": "real",
+     "key": "real",
+     "spokenKey": "real",
+     "s": 68.429,
+     "e": 68.706
+    },
+    {
+     "shown": "secret",
+     "spoken": "secret",
+     "key": "secret",
+     "spokenKey": "secret",
+     "s": 68.706,
+     "e": 69.076
+    },
+    {
+     "shown": "isn't",
+     "spoken": "isn't",
+     "key": "isn't",
+     "spokenKey": "isn't",
+     "s": 69.076,
+     "e": 69.354
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 69.354,
+     "e": 69.493
+    },
+    {
+     "shown": "metal,",
+     "spoken": "metal,",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 69.493,
+     "e": 69.77
+    },
+    {
+     "shown": "it's",
+     "spoken": "it's",
+     "key": "it's",
+     "spokenKey": "it's",
+     "s": 70.02,
+     "e": 70.215
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 70.215,
+     "e": 70.36
+    },
+    {
+     "shown": "wall",
+     "spoken": "wall",
+     "key": "wall",
+     "spokenKey": "wall",
+     "s": 70.36,
+     "e": 70.604
+    },
+    {
+     "shown": "around",
+     "spoken": "around",
+     "key": "around",
+     "spokenKey": "around",
+     "s": 70.604,
+     "e": 70.944
+    },
+    {
+     "shown": "it,",
+     "spoken": "it,",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 70.944,
+     "e": 71.09
+    },
+    {
+     "shown": "which",
+     "spoken": "which",
+     "key": "which",
+     "spokenKey": "which",
+     "s": 71.22,
+     "e": 71.495
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 71.495,
+     "e": 71.66
+    },
+    {
+     "shown": "why",
+     "spoken": "why",
+     "key": "why",
+     "spokenKey": "why",
+     "s": 71.66,
+     "e": 71.88
+    }
+   ]
+  }
+ ]
+}

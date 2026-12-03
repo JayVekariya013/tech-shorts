@@ -1,0 +1,1783 @@
+{
+ "episode": "e02",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "duration": 63.34,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Some pop-up camera phones try to retract mid-fall. How do they know?",
+   "shown": "Some pop-up camera phones try to retract mid-fall. How do they know?",
+   "s": 0.11,
+   "e": 3.87,
+   "words": [
+    {
+     "shown": "Some",
+     "spoken": "Some",
+     "key": "some",
+     "spokenKey": "some",
+     "s": 0.11,
+     "e": 0.328
+    },
+    {
+     "shown": "pop-up",
+     "spoken": "pop-up",
+     "key": "pop-up",
+     "spokenKey": "pop-up",
+     "s": 0.328,
+     "e": 0.763
+    },
+    {
+     "shown": "camera",
+     "spoken": "camera",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 0.763,
+     "e": 1.089
+    },
+    {
+     "shown": "phones",
+     "spoken": "phones",
+     "key": "phones",
+     "spokenKey": "phones",
+     "s": 1.089,
+     "e": 1.416
+    },
+    {
+     "shown": "try",
+     "spoken": "try",
+     "key": "try",
+     "spokenKey": "try",
+     "s": 1.416,
+     "e": 1.688
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 1.688,
+     "e": 1.905
+    },
+    {
+     "shown": "retract",
+     "spoken": "retract",
+     "key": "retract",
+     "spokenKey": "retract",
+     "s": 1.905,
+     "e": 2.34
+    },
+    {
+     "shown": "mid-fall.",
+     "spoken": "mid-fall.",
+     "key": "mid-fall",
+     "spokenKey": "mid-fall",
+     "s": 2.34,
+     "e": 2.83
+    },
+    {
+     "shown": "How",
+     "spoken": "How",
+     "key": "how",
+     "spokenKey": "how",
+     "s": 3.24,
+     "e": 3.397
+    },
+    {
+     "shown": "do",
+     "spoken": "do",
+     "key": "do",
+     "spokenKey": "do",
+     "s": 3.397,
+     "e": 3.555
+    },
+    {
+     "shown": "they",
+     "spoken": "they",
+     "key": "they",
+     "spokenKey": "they",
+     "s": 3.555,
+     "e": 3.712
+    },
+    {
+     "shown": "know?",
+     "spoken": "know?",
+     "key": "know",
+     "spokenKey": "know",
+     "s": 3.712,
+     "e": 3.87
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Drop it from your hand, and you get about point four five seconds before impact.",
+   "shown": "Drop it from your hand, and you get about 0.45 seconds before impact.",
+   "s": 4.08,
+   "e": 8.24,
+   "words": [
+    {
+     "shown": "Drop",
+     "spoken": "Drop",
+     "key": "drop",
+     "spokenKey": "drop",
+     "s": 4.08,
+     "e": 4.33
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 4.33,
+     "e": 4.456
+    },
+    {
+     "shown": "from",
+     "spoken": "from",
+     "key": "from",
+     "spokenKey": "from",
+     "s": 4.456,
+     "e": 4.664
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 4.664,
+     "e": 4.831
+    },
+    {
+     "shown": "hand,",
+     "spoken": "hand,",
+     "key": "hand",
+     "spokenKey": "hand",
+     "s": 4.831,
+     "e": 5.04
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 5.44,
+     "e": 5.64
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 5.64,
+     "e": 5.84
+    },
+    {
+     "shown": "get",
+     "spoken": "get",
+     "key": "get",
+     "spokenKey": "get",
+     "s": 5.84,
+     "e": 6.04
+    },
+    {
+     "shown": "about",
+     "spoken": "about",
+     "key": "about",
+     "spokenKey": "about",
+     "s": 6.04,
+     "e": 6.34
+    },
+    {
+     "shown": "0.45",
+     "spoken": "point four five",
+     "key": "0.45",
+     "spokenKey": "pointfourfive",
+     "s": 6.34,
+     "e": 7.14
+    },
+    {
+     "shown": "seconds",
+     "spoken": "seconds",
+     "key": "seconds",
+     "spokenKey": "seconds",
+     "s": 7.14,
+     "e": 7.54
+    },
+    {
+     "shown": "before",
+     "spoken": "before",
+     "key": "before",
+     "spokenKey": "before",
+     "s": 7.54,
+     "e": 7.89
+    },
+    {
+     "shown": "impact.",
+     "spoken": "impact.",
+     "key": "impact",
+     "spokenKey": "impact",
+     "s": 7.89,
+     "e": 8.24
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Now picture a camera sticking out of the top, like a tiny thumb just begging to snap off.",
+   "shown": "Now picture a camera sticking out of the top, like a tiny thumb just begging to snap off.",
+   "s": 8.45,
+   "e": 13.12,
+   "words": [
+    {
+     "shown": "Now",
+     "spoken": "Now",
+     "key": "now",
+     "spokenKey": "now",
+     "s": 8.45,
+     "e": 8.639
+    },
+    {
+     "shown": "picture",
+     "spoken": "picture",
+     "key": "picture",
+     "spokenKey": "picture",
+     "s": 8.639,
+     "e": 8.969
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 8.969,
+     "e": 9.11
+    },
+    {
+     "shown": "camera",
+     "spoken": "camera",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 9.11,
+     "e": 9.393
+    },
+    {
+     "shown": "sticking",
+     "spoken": "sticking",
+     "key": "sticking",
+     "spokenKey": "sticking",
+     "s": 9.393,
+     "e": 9.723
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "key": "out",
+     "spokenKey": "out",
+     "s": 9.723,
+     "e": 9.911
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 9.911,
+     "e": 10.053
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 10.053,
+     "e": 10.194
+    },
+    {
+     "shown": "top,",
+     "spoken": "top,",
+     "key": "top",
+     "spokenKey": "top",
+     "s": 10.194,
+     "e": 10.43
+    },
+    {
+     "shown": "like",
+     "spoken": "like",
+     "key": "like",
+     "spokenKey": "like",
+     "s": 10.89,
+     "e": 11.155
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 11.155,
+     "e": 11.315
+    },
+    {
+     "shown": "tiny",
+     "spoken": "tiny",
+     "key": "tiny",
+     "spokenKey": "tiny",
+     "s": 11.315,
+     "e": 11.633
+    },
+    {
+     "shown": "thumb",
+     "spoken": "thumb",
+     "key": "thumb",
+     "spokenKey": "thumb",
+     "s": 11.633,
+     "e": 11.846
+    },
+    {
+     "shown": "just",
+     "spoken": "just",
+     "key": "just",
+     "spokenKey": "just",
+     "s": 11.846,
+     "e": 12.164
+    },
+    {
+     "shown": "begging",
+     "spoken": "begging",
+     "key": "begging",
+     "spokenKey": "begging",
+     "s": 12.164,
+     "e": 12.483
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 12.483,
+     "e": 12.695
+    },
+    {
+     "shown": "snap",
+     "spoken": "snap",
+     "key": "snap",
+     "spokenKey": "snap",
+     "s": 12.695,
+     "e": 12.961
+    },
+    {
+     "shown": "off.",
+     "spoken": "off.",
+     "key": "off",
+     "spokenKey": "off",
+     "s": 12.961,
+     "e": 13.12
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Cut the phone open, and the camera sits on a little metal rail.",
+   "shown": "Cut the phone open, and the camera sits on a little metal rail.",
+   "s": 13.33,
+   "e": 16.28,
+   "words": [
+    {
+     "shown": "Cut",
+     "spoken": "Cut",
+     "key": "cut",
+     "spokenKey": "cut",
+     "s": 13.33,
+     "e": 13.539
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 13.539,
+     "e": 13.696
+    },
+    {
+     "shown": "phone",
+     "spoken": "phone",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 13.696,
+     "e": 13.957
+    },
+    {
+     "shown": "open,",
+     "spoken": "open,",
+     "key": "open",
+     "spokenKey": "open",
+     "s": 13.957,
+     "e": 14.27
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 14.57,
+     "e": 14.737
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 14.737,
+     "e": 14.862
+    },
+    {
+     "shown": "camera",
+     "spoken": "camera",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 14.862,
+     "e": 15.112
+    },
+    {
+     "shown": "sits",
+     "spoken": "sits",
+     "key": "sits",
+     "spokenKey": "sits",
+     "s": 15.112,
+     "e": 15.321
+    },
+    {
+     "shown": "on",
+     "spoken": "on",
+     "key": "on",
+     "spokenKey": "on",
+     "s": 15.321,
+     "e": 15.446
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 15.446,
+     "e": 15.571
+    },
+    {
+     "shown": "little",
+     "spoken": "little",
+     "key": "little",
+     "spokenKey": "little",
+     "s": 15.571,
+     "e": 15.821
+    },
+    {
+     "shown": "metal",
+     "spoken": "metal",
+     "key": "metal",
+     "spokenKey": "metal",
+     "s": 15.821,
+     "e": 16.071
+    },
+    {
+     "shown": "rail.",
+     "spoken": "rail.",
+     "key": "rail",
+     "spokenKey": "rail",
+     "s": 16.071,
+     "e": 16.28
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Beside it is a motor smaller than your fingernail.",
+   "shown": "Beside it is a motor smaller than your fingernail.",
+   "s": 16.49,
+   "e": 19.02,
+   "words": [
+    {
+     "shown": "Beside",
+     "spoken": "Beside",
+     "key": "beside",
+     "spokenKey": "beside",
+     "s": 16.49,
+     "e": 16.859
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 16.859,
+     "e": 17.017
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 17.017,
+     "e": 17.175
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 17.175,
+     "e": 17.333
+    },
+    {
+     "shown": "motor",
+     "spoken": "motor",
+     "key": "motor",
+     "spokenKey": "motor",
+     "s": 17.333,
+     "e": 17.65
+    },
+    {
+     "shown": "smaller",
+     "spoken": "smaller",
+     "key": "smaller",
+     "spokenKey": "smaller",
+     "s": 17.65,
+     "e": 18.019
+    },
+    {
+     "shown": "than",
+     "spoken": "than",
+     "key": "than",
+     "spokenKey": "than",
+     "s": 18.019,
+     "e": 18.229
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 18.229,
+     "e": 18.44
+    },
+    {
+     "shown": "fingernail.",
+     "spoken": "fingernail.",
+     "key": "fingernail",
+     "spokenKey": "fingernail",
+     "s": 18.44,
+     "e": 19.02
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "That motor spins a thin screw, a worm gear. Whirr.",
+   "shown": "That motor spins a thin screw, a worm gear. Whirr.",
+   "s": 19.23,
+   "e": 22.17,
+   "words": [
+    {
+     "shown": "That",
+     "spoken": "That",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 19.23,
+     "e": 19.42
+    },
+    {
+     "shown": "motor",
+     "spoken": "motor",
+     "key": "motor",
+     "spokenKey": "motor",
+     "s": 19.42,
+     "e": 19.706
+    },
+    {
+     "shown": "spins",
+     "spoken": "spins",
+     "key": "spins",
+     "spokenKey": "spins",
+     "s": 19.706,
+     "e": 19.991
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 19.991,
+     "e": 20.134
+    },
+    {
+     "shown": "thin",
+     "spoken": "thin",
+     "key": "thin",
+     "spokenKey": "thin",
+     "s": 20.134,
+     "e": 20.324
+    },
+    {
+     "shown": "screw,",
+     "spoken": "screw,",
+     "key": "screw",
+     "spokenKey": "screw",
+     "s": 20.324,
+     "e": 20.61
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 20.74,
+     "e": 20.922
+    },
+    {
+     "shown": "worm",
+     "spoken": "worm",
+     "key": "worm",
+     "spokenKey": "worm",
+     "s": 20.922,
+     "e": 21.227
+    },
+    {
+     "shown": "gear.",
+     "spoken": "gear.",
+     "key": "gear",
+     "spokenKey": "gear",
+     "s": 21.227,
+     "e": 21.47
+    },
+    {
+     "shown": "Whirr.",
+     "spoken": "Whirr.",
+     "key": "whirr",
+     "spokenKey": "whirr",
+     "s": 21.86,
+     "e": 22.17
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "The module is threaded onto that screw. Spin it one way, and the camera climbs.",
+   "shown": "The module is threaded onto that screw. Spin it one way, and the camera climbs.",
+   "s": 22.38,
+   "e": 26.75,
+   "words": [
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 22.38,
+     "e": 22.521
+    },
+    {
+     "shown": "module",
+     "spoken": "module",
+     "key": "module",
+     "spokenKey": "module",
+     "s": 22.521,
+     "e": 22.942
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 22.942,
+     "e": 23.083
+    },
+    {
+     "shown": "threaded",
+     "spoken": "threaded",
+     "key": "threaded",
+     "spokenKey": "threaded",
+     "s": 23.083,
+     "e": 23.411
+    },
+    {
+     "shown": "onto",
+     "spoken": "onto",
+     "key": "onto",
+     "spokenKey": "onto",
+     "s": 23.411,
+     "e": 23.692
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 23.692,
+     "e": 23.879
+    },
+    {
+     "shown": "screw.",
+     "spoken": "screw.",
+     "key": "screw",
+     "spokenKey": "screw",
+     "s": 23.879,
+     "e": 24.16
+    },
+    {
+     "shown": "Spin",
+     "spoken": "Spin",
+     "key": "spin",
+     "spokenKey": "spin",
+     "s": 24.6,
+     "e": 24.884
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 24.884,
+     "e": 25.055
+    },
+    {
+     "shown": "one",
+     "spoken": "one",
+     "key": "one",
+     "spokenKey": "one",
+     "s": 25.055,
+     "e": 25.282
+    },
+    {
+     "shown": "way,",
+     "spoken": "way,",
+     "key": "way",
+     "spokenKey": "way",
+     "s": 25.282,
+     "e": 25.51
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 25.68,
+     "e": 25.894
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 25.894,
+     "e": 26.055
+    },
+    {
+     "shown": "camera",
+     "spoken": "camera",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 26.055,
+     "e": 26.375
+    },
+    {
+     "shown": "climbs.",
+     "spoken": "climbs.",
+     "key": "climbs",
+     "spokenKey": "climbs",
+     "s": 26.375,
+     "e": 26.75
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Spin it the other way, and it sinks back inside. Clunk. Flush.",
+   "shown": "Spin it the other way, and it sinks back inside. Clunk. Flush.",
+   "s": 26.96,
+   "e": 30.27,
+   "words": [
+    {
+     "shown": "Spin",
+     "spoken": "Spin",
+     "key": "spin",
+     "spokenKey": "spin",
+     "s": 26.96,
+     "e": 27.188
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 27.188,
+     "e": 27.325
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 27.325,
+     "e": 27.461
+    },
+    {
+     "shown": "other",
+     "spoken": "other",
+     "key": "other",
+     "spokenKey": "other",
+     "s": 27.461,
+     "e": 27.644
+    },
+    {
+     "shown": "way,",
+     "spoken": "way,",
+     "key": "way",
+     "spokenKey": "way",
+     "s": 27.644,
+     "e": 27.826
+    },
+    {
+     "shown": "and",
+     "spoken": "and",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 27.826,
+     "e": 28.008
+    },
+    {
+     "shown": "it",
+     "spoken": "it",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 28.008,
+     "e": 28.145
+    },
+    {
+     "shown": "sinks",
+     "spoken": "sinks",
+     "key": "sinks",
+     "spokenKey": "sinks",
+     "s": 28.145,
+     "e": 28.419
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "key": "back",
+     "spokenKey": "back",
+     "s": 28.419,
+     "e": 28.601
+    },
+    {
+     "shown": "inside.",
+     "spoken": "inside.",
+     "key": "inside",
+     "spokenKey": "inside",
+     "s": 28.601,
+     "e": 28.92
+    },
+    {
+     "shown": "Clunk.",
+     "spoken": "Clunk.",
+     "key": "clunk",
+     "spokenKey": "clunk",
+     "s": 29.32,
+     "e": 29.65
+    },
+    {
+     "shown": "Flush.",
+     "spoken": "Flush.",
+     "key": "flush",
+     "spokenKey": "flush",
+     "s": 29.91,
+     "e": 30.27
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Next to it, a chip called an accelerometer checks your phone's motion many times every second.",
+   "shown": "Next to it, a chip called an accelerometer checks your phone's motion many times every second.",
+   "s": 30.48,
+   "e": 35.8,
+   "words": [
+    {
+     "shown": "Next",
+     "spoken": "Next",
+     "key": "next",
+     "spokenKey": "next",
+     "s": 30.48,
+     "e": 30.978
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 30.978,
+     "e": 31.311
+    },
+    {
+     "shown": "it,",
+     "spoken": "it,",
+     "key": "it",
+     "spokenKey": "it",
+     "s": 31.311,
+     "e": 31.56
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 31.85,
+     "e": 32.002
+    },
+    {
+     "shown": "chip",
+     "spoken": "chip",
+     "key": "chip",
+     "spokenKey": "chip",
+     "s": 32.002,
+     "e": 32.255
+    },
+    {
+     "shown": "called",
+     "spoken": "called",
+     "key": "called",
+     "spokenKey": "called",
+     "s": 32.255,
+     "e": 32.559
+    },
+    {
+     "shown": "an",
+     "spoken": "an",
+     "key": "an",
+     "spokenKey": "an",
+     "s": 32.559,
+     "e": 32.711
+    },
+    {
+     "shown": "accelerometer",
+     "spoken": "accelerometer",
+     "key": "accelerometer",
+     "spokenKey": "accelerometer",
+     "s": 32.711,
+     "e": 33.471
+    },
+    {
+     "shown": "checks",
+     "spoken": "checks",
+     "key": "checks",
+     "spokenKey": "checks",
+     "s": 33.471,
+     "e": 33.774
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 33.774,
+     "e": 33.977
+    },
+    {
+     "shown": "phone's",
+     "spoken": "phone's",
+     "key": "phone's",
+     "spokenKey": "phone's",
+     "s": 33.977,
+     "e": 34.281
+    },
+    {
+     "shown": "motion",
+     "spoken": "motion",
+     "key": "motion",
+     "spokenKey": "motion",
+     "s": 34.281,
+     "e": 34.635
+    },
+    {
+     "shown": "many",
+     "spoken": "many",
+     "key": "many",
+     "spokenKey": "many",
+     "s": 34.635,
+     "e": 34.888
+    },
+    {
+     "shown": "times",
+     "spoken": "times",
+     "key": "times",
+     "spokenKey": "times",
+     "s": 34.888,
+     "e": 35.192
+    },
+    {
+     "shown": "every",
+     "spoken": "every",
+     "key": "every",
+     "spokenKey": "every",
+     "s": 35.192,
+     "e": 35.446
+    },
+    {
+     "shown": "second.",
+     "spoken": "second.",
+     "key": "second",
+     "spokenKey": "second",
+     "s": 35.446,
+     "e": 35.8
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "But here's the part everybody gets wrong. It's not a spring-loaded toaster.",
+   "shown": "But here's the part everybody gets wrong. It's not a spring-loaded toaster.",
+   "s": 36.01,
+   "e": 39.96,
+   "words": [
+    {
+     "shown": "But",
+     "spoken": "But",
+     "key": "but",
+     "spokenKey": "but",
+     "s": 36.01,
+     "e": 36.215
+    },
+    {
+     "shown": "here's",
+     "spoken": "here's",
+     "key": "here's",
+     "spokenKey": "here's",
+     "s": 36.215,
+     "e": 36.472
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 36.472,
+     "e": 36.626
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 36.626,
+     "e": 36.934
+    },
+    {
+     "shown": "everybody",
+     "spoken": "everybody",
+     "key": "everybody",
+     "spokenKey": "everybody",
+     "s": 36.934,
+     "e": 37.498
+    },
+    {
+     "shown": "gets",
+     "spoken": "gets",
+     "key": "gets",
+     "spokenKey": "gets",
+     "s": 37.498,
+     "e": 37.755
+    },
+    {
+     "shown": "wrong.",
+     "spoken": "wrong.",
+     "key": "wrong",
+     "spokenKey": "wrong",
+     "s": 37.755,
+     "e": 37.96
+    },
+    {
+     "shown": "It's",
+     "spoken": "It's",
+     "key": "it's",
+     "spokenKey": "it's",
+     "s": 38.35,
+     "e": 38.551
+    },
+    {
+     "shown": "not",
+     "spoken": "not",
+     "key": "not",
+     "spokenKey": "not",
+     "s": 38.551,
+     "e": 38.803
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 38.803,
+     "e": 38.954
+    },
+    {
+     "shown": "spring-loaded",
+     "spoken": "spring-loaded",
+     "key": "spring-loaded",
+     "spokenKey": "spring-loaded",
+     "s": 38.954,
+     "e": 39.608
+    },
+    {
+     "shown": "toaster.",
+     "spoken": "toaster.",
+     "key": "toaster",
+     "spokenKey": "toaster",
+     "s": 39.608,
+     "e": 39.96
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "When you drop the phone, the accelerometer feels free-fall. Everything suddenly reads close to zero.",
+   "shown": "When you drop the phone, the accelerometer feels free-fall. Everything suddenly reads close to zero.",
+   "s": 40.17,
+   "e": 45.69,
+   "words": [
+    {
+     "shown": "When",
+     "spoken": "When",
+     "key": "when",
+     "spokenKey": "when",
+     "s": 40.17,
+     "e": 40.343
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 40.343,
+     "e": 40.515
+    },
+    {
+     "shown": "drop",
+     "spoken": "drop",
+     "key": "drop",
+     "spokenKey": "drop",
+     "s": 40.515,
+     "e": 40.775
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 40.775,
+     "e": 40.904
+    },
+    {
+     "shown": "phone,",
+     "spoken": "phone,",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 40.904,
+     "e": 41.12
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 41.39,
+     "e": 41.546
+    },
+    {
+     "shown": "accelerometer",
+     "spoken": "accelerometer",
+     "key": "accelerometer",
+     "spokenKey": "accelerometer",
+     "s": 41.546,
+     "e": 42.327
+    },
+    {
+     "shown": "feels",
+     "spoken": "feels",
+     "key": "feels",
+     "spokenKey": "feels",
+     "s": 42.327,
+     "e": 42.639
+    },
+    {
+     "shown": "free-fall.",
+     "spoken": "free-fall.",
+     "key": "free-fall",
+     "spokenKey": "free-fall",
+     "s": 42.639,
+     "e": 43.16
+    },
+    {
+     "shown": "Everything",
+     "spoken": "Everything",
+     "key": "everything",
+     "spokenKey": "everything",
+     "s": 43.68,
+     "e": 44.132
+    },
+    {
+     "shown": "suddenly",
+     "spoken": "suddenly",
+     "key": "suddenly",
+     "spokenKey": "suddenly",
+     "s": 44.132,
+     "e": 44.534
+    },
+    {
+     "shown": "reads",
+     "spoken": "reads",
+     "key": "reads",
+     "spokenKey": "reads",
+     "s": 44.534,
+     "e": 44.836
+    },
+    {
+     "shown": "close",
+     "spoken": "close",
+     "key": "close",
+     "spokenKey": "close",
+     "s": 44.836,
+     "e": 45.137
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 45.137,
+     "e": 45.338
+    },
+    {
+     "shown": "zero.",
+     "spoken": "zero.",
+     "key": "zero",
+     "spokenKey": "zero",
+     "s": 45.338,
+     "e": 45.69
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Nope. The software reverses the motor, pulling the camera down in a fraction of a second.",
+   "shown": "Nope. The software reverses the motor, pulling the camera down in a fraction of a second.",
+   "s": 45.9,
+   "e": 50.64,
+   "words": [
+    {
+     "shown": "Nope.",
+     "spoken": "Nope.",
+     "key": "nope",
+     "spokenKey": "nope",
+     "s": 45.9,
+     "e": 46.23
+    },
+    {
+     "shown": "The",
+     "spoken": "The",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 46.63,
+     "e": 46.786
+    },
+    {
+     "shown": "software",
+     "spoken": "software",
+     "key": "software",
+     "spokenKey": "software",
+     "s": 46.786,
+     "e": 47.203
+    },
+    {
+     "shown": "reverses",
+     "spoken": "reverses",
+     "key": "reverses",
+     "spokenKey": "reverses",
+     "s": 47.203,
+     "e": 47.671
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 47.671,
+     "e": 47.828
+    },
+    {
+     "shown": "motor,",
+     "spoken": "motor,",
+     "key": "motor",
+     "spokenKey": "motor",
+     "s": 47.828,
+     "e": 48.14
+    },
+    {
+     "shown": "pulling",
+     "spoken": "pulling",
+     "key": "pulling",
+     "spokenKey": "pulling",
+     "s": 48.42,
+     "e": 48.703
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 48.703,
+     "e": 48.845
+    },
+    {
+     "shown": "camera",
+     "spoken": "camera",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 48.845,
+     "e": 49.129
+    },
+    {
+     "shown": "down",
+     "spoken": "down",
+     "key": "down",
+     "spokenKey": "down",
+     "s": 49.129,
+     "e": 49.365
+    },
+    {
+     "shown": "in",
+     "spoken": "in",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 49.365,
+     "e": 49.506
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 49.506,
+     "e": 49.648
+    },
+    {
+     "shown": "fraction",
+     "spoken": "fraction",
+     "key": "fraction",
+     "spokenKey": "fraction",
+     "s": 49.648,
+     "e": 50.026
+    },
+    {
+     "shown": "of",
+     "spoken": "of",
+     "key": "of",
+     "spokenKey": "of",
+     "s": 50.026,
+     "e": 50.168
+    },
+    {
+     "shown": "a",
+     "spoken": "a",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 50.168,
+     "e": 50.309
+    },
+    {
+     "shown": "second.",
+     "spoken": "second.",
+     "key": "second",
+     "spokenKey": "second",
+     "s": 50.309,
+     "e": 50.64
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Phone makers say this protects the camera, because the part that sticks out is the part that breaks.",
+   "shown": "Phone makers say this protects the camera, because the part that sticks out is the part that breaks.",
+   "s": 50.85,
+   "e": 55.57,
+   "words": [
+    {
+     "shown": "Phone",
+     "spoken": "Phone",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 50.85,
+     "e": 51.105
+    },
+    {
+     "shown": "makers",
+     "spoken": "makers",
+     "key": "makers",
+     "spokenKey": "makers",
+     "s": 51.105,
+     "e": 51.463
+    },
+    {
+     "shown": "say",
+     "spoken": "say",
+     "key": "say",
+     "spokenKey": "say",
+     "s": 51.463,
+     "e": 51.667
+    },
+    {
+     "shown": "this",
+     "spoken": "this",
+     "key": "this",
+     "spokenKey": "this",
+     "s": 51.667,
+     "e": 51.871
+    },
+    {
+     "shown": "protects",
+     "spoken": "protects",
+     "key": "protects",
+     "spokenKey": "protects",
+     "s": 51.871,
+     "e": 52.331
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 52.331,
+     "e": 52.484
+    },
+    {
+     "shown": "camera,",
+     "spoken": "camera,",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 52.484,
+     "e": 52.79
+    },
+    {
+     "shown": "because",
+     "spoken": "because",
+     "key": "because",
+     "spokenKey": "because",
+     "s": 53.18,
+     "e": 53.456
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 53.456,
+     "e": 53.594
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 53.594,
+     "e": 53.869
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 53.869,
+     "e": 54.053
+    },
+    {
+     "shown": "sticks",
+     "spoken": "sticks",
+     "key": "sticks",
+     "spokenKey": "sticks",
+     "s": 54.053,
+     "e": 54.329
+    },
+    {
+     "shown": "out",
+     "spoken": "out",
+     "key": "out",
+     "spokenKey": "out",
+     "s": 54.329,
+     "e": 54.513
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 54.513,
+     "e": 54.651
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 54.651,
+     "e": 54.789
+    },
+    {
+     "shown": "part",
+     "spoken": "part",
+     "key": "part",
+     "spokenKey": "part",
+     "s": 54.789,
+     "e": 55.064
+    },
+    {
+     "shown": "that",
+     "spoken": "that",
+     "key": "that",
+     "spokenKey": "that",
+     "s": 55.064,
+     "e": 55.248
+    },
+    {
+     "shown": "breaks.",
+     "spoken": "breaks.",
+     "key": "breaks",
+     "spokenKey": "breaks",
+     "s": 55.248,
+     "e": 55.57
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Not always. A short fall can be over before the camera is fully back in. Gravity doesn't wait.",
+   "shown": "Not always. A short fall can be over before the camera is fully back in. Gravity doesn't wait.",
+   "s": 55.78,
+   "e": 61.1,
+   "words": [
+    {
+     "shown": "Not",
+     "spoken": "Not",
+     "key": "not",
+     "spokenKey": "not",
+     "s": 55.78,
+     "e": 56.057
+    },
+    {
+     "shown": "always.",
+     "spoken": "always.",
+     "key": "always",
+     "spokenKey": "always",
+     "s": 56.057,
+     "e": 56.5
+    },
+    {
+     "shown": "A",
+     "spoken": "A",
+     "key": "a",
+     "spokenKey": "a",
+     "s": 56.81,
+     "e": 56.958
+    },
+    {
+     "shown": "short",
+     "spoken": "short",
+     "key": "short",
+     "spokenKey": "short",
+     "s": 56.958,
+     "e": 57.254
+    },
+    {
+     "shown": "fall",
+     "spoken": "fall",
+     "key": "fall",
+     "spokenKey": "fall",
+     "s": 57.254,
+     "e": 57.5
+    },
+    {
+     "shown": "can",
+     "spoken": "can",
+     "key": "can",
+     "spokenKey": "can",
+     "s": 57.5,
+     "e": 57.698
+    },
+    {
+     "shown": "be",
+     "spoken": "be",
+     "key": "be",
+     "spokenKey": "be",
+     "s": 57.698,
+     "e": 57.895
+    },
+    {
+     "shown": "over",
+     "spoken": "over",
+     "key": "over",
+     "spokenKey": "over",
+     "s": 57.895,
+     "e": 58.141
+    },
+    {
+     "shown": "before",
+     "spoken": "before",
+     "key": "before",
+     "spokenKey": "before",
+     "s": 58.141,
+     "e": 58.487
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 58.487,
+     "e": 58.634
+    },
+    {
+     "shown": "camera",
+     "spoken": "camera",
+     "key": "camera",
+     "spokenKey": "camera",
+     "s": 58.634,
+     "e": 58.93
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 58.93,
+     "e": 59.078
+    },
+    {
+     "shown": "fully",
+     "spoken": "fully",
+     "key": "fully",
+     "spokenKey": "fully",
+     "s": 59.078,
+     "e": 59.325
+    },
+    {
+     "shown": "back",
+     "spoken": "back",
+     "key": "back",
+     "spokenKey": "back",
+     "s": 59.325,
+     "e": 59.522
+    },
+    {
+     "shown": "in.",
+     "spoken": "in.",
+     "key": "in",
+     "spokenKey": "in",
+     "s": 59.522,
+     "e": 59.67
+    },
+    {
+     "shown": "Gravity",
+     "spoken": "Gravity",
+     "key": "gravity",
+     "spokenKey": "gravity",
+     "s": 60.12,
+     "e": 60.512
+    },
+    {
+     "shown": "doesn't",
+     "spoken": "doesn't",
+     "key": "doesn't",
+     "spokenKey": "doesn't",
+     "s": 60.512,
+     "e": 60.855
+    },
+    {
+     "shown": "wait.",
+     "spoken": "wait.",
+     "key": "wait",
+     "spokenKey": "wait",
+     "s": 60.855,
+     "e": 61.1
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "And the second you let go, your phone",
+   "shown": "And the second you let go, your phone",
+   "s": 61.31,
+   "e": 62.98,
+   "words": [
+    {
+     "shown": "And",
+     "spoken": "And",
+     "key": "and",
+     "spokenKey": "and",
+     "s": 61.31,
+     "e": 61.467
+    },
+    {
+     "shown": "the",
+     "spoken": "the",
+     "key": "the",
+     "spokenKey": "the",
+     "s": 61.467,
+     "e": 61.585
+    },
+    {
+     "shown": "second",
+     "spoken": "second",
+     "key": "second",
+     "spokenKey": "second",
+     "s": 61.585,
+     "e": 61.859
+    },
+    {
+     "shown": "you",
+     "spoken": "you",
+     "key": "you",
+     "spokenKey": "you",
+     "s": 61.859,
+     "e": 62.016
+    },
+    {
+     "shown": "let",
+     "spoken": "let",
+     "key": "let",
+     "spokenKey": "let",
+     "s": 62.016,
+     "e": 62.173
+    },
+    {
+     "shown": "go,",
+     "spoken": "go,",
+     "key": "go",
+     "spokenKey": "go",
+     "s": 62.173,
+     "e": 62.33
+    },
+    {
+     "shown": "your",
+     "spoken": "your",
+     "key": "your",
+     "spokenKey": "your",
+     "s": 62.47,
+     "e": 62.697
+    },
+    {
+     "shown": "phone",
+     "spoken": "phone",
+     "key": "phone",
+     "spokenKey": "phone",
+     "s": 62.697,
+     "e": 62.98
+    }
+   ]
+  }
+ ]
+}
