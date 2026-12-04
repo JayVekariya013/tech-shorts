@@ -1,15 +1,15 @@
 # tech-shorts
 
 The video engine behind [BitsLogicReelAutomation](../BitsLogicReelAutomation). It turns a script into a
-1080×1920, 60 fps YouTube Short in the code-drawn "box world" style:
+1080×1920, 60 fps YouTube Short drawn entirely in code. Current episodes are Indian story videos in one of three looks (papercut, puppet, pattachitra); the older "box world" style is still supported.
 
 - **Voice:** [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) text-to-speech. It runs locally on CPU, is free, and needs no API key.
 - **Timing:** per-word timing estimated from the audio, so scenes can react to the word being spoken: `at("word")`.
 - **Music and sound effects:** synthesised from a seed. No samples, no licences.
-- **Scenes:** [Remotion](https://www.remotion.dev) + a small React kit (boxes, arrows, grids, phones, icons...).
+- **Scenes:** [Remotion](https://www.remotion.dev) + two React kits: the story kit (`src/story`: characters, animals, props, settings) and the box kit (`src/lib/kit.tsx`).
 - **Captions:** word-highlight captions drawn automatically under the art.
 
-Read **HOW-THE-VIDEOS-ARE-MADE.txt**: it's both the human guide and the instructions the pipeline's Claude follows.
+Read **HOW-THE-VIDEOS-ARE-MADE.txt**: it's both the human guide and the instructions the pipeline's Claude follows. For the story looks also read **STORY-LOOKS.txt**.
 
 ## Setup
 
@@ -31,17 +31,17 @@ The first voice run downloads the Kokoro model (~90 MB). The first render downlo
 ## Make an episode by hand
 
 ```bash
-node scripts/phonemes.mjs e01           # check pronunciation of odd words
-node scripts/make-voice.mjs e01         # public/voice/e01.wav + src/timing/e01.json
+node scripts/phonemes.mjs eNN           # check odd words (English voices only)
+VOICE=hm_omega node scripts/make-voice.mjs eNN   # public/voice + src/timing; Hindi voices need "voice" lines in scripts.json
 node scripts/make-audio.mjs             # music for episodes in MOODS (+ sound effects)
-# write src/ep/e01.tsx and register it in src/ep/index.ts
+# write src/ep/eNN.tsx and register it in src/ep/index.ts
 npx tsc --noEmit
-node scripts/sheet.mjs e01 36           # contact sheet: out/review/e01.jpg
-node scripts/render.mjs e01             # final video: out/e01-<slug>.mp4
+node scripts/sheet.mjs eNN 36           # contact sheet: out/review/eNN.jpg
+node scripts/render.mjs eNN             # final video: out/eNN-<slug>.mp4
 npm run studio                          # live preview in the browser
 ```
 
-`e00` (“Why does your charger get warm?”) is the reference episode.
+`e26` is a recent story-look example. `e00`-`e03` are from an earlier tech niche (marked `"retired"` in `src/scripts.json`); `e00` remains the box-world reference.
 
 License note: Fredoka font is SIL OFL; Kokoro-82M is Apache-2.0. Remotion has its own license. It's free for
 individuals and small companies; check remotion.dev/license if you're a company with more than 3 people.

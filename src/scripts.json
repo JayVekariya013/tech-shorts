@@ -1,5 +1,6 @@
 {
  "e00": {
+  "retired": true,
   "slug": "warm-charger",
   "title": "Why does your charger get warm?",
   "lines": [
@@ -13,6 +14,7 @@
   ]
  },
  "e01": {
+  "retired": true,
   "slug": "usb-c-e-marker",
   "title": "How does your charger know how much power a USB-C cable can take?",
   "lines": [
@@ -34,6 +36,7 @@
   ]
  },
  "e02": {
+  "retired": true,
   "slug": "pop-up-camera",
   "title": "How does a pop-up phone camera know to retract mid-fall?",
   "lines": [
@@ -55,6 +58,7 @@
   ]
  },
  "e03": {
+  "retired": true,
   "slug": "liquid-metal-ps5",
   "title": "Why is liquid metal safe inside a PS5 but can wreck your laptop?",
   "lines": [
@@ -715,6 +719,258 @@
    "वहाँ भीम और बाकी लोग हँसते हैं। दुर्योधन बाद में कहता है, द्रौपदी भी हँसी थी।",
    "वह अपमान उसके दिल में चुभ गया, और आगे जुए की चाल बनी।",
    "और इस सभा की कहानी शुरू हुई तब, जब"
+  ]
+ },
+ "e21": {
+  "slug": "yuyutsu-101wa-kaurava",
+  "title": "100 Kauravas mare, to ye 101wa kaun tha jo bach gaya?",
+  "lines": [
+   "100 Kauravas mare, to ye 101wa kaun tha jo bach gaya?",
+   "Socho, Kurukshetra mein dono senaayein aamne-saamne khadi hain.",
+   "Shankh bajne hi wala hai, saans ruki hui hai.",
+   "Tabhi Yudhishthira Kaurava side ko awaaz lagate hain.",
+   "Bolte hain: jo bhi hamare saath aana chahe, abhi aa jaye.",
+   "Khamoshi. Phir ek Kaurava apne rath se utarta hai.",
+   "Dhap, dhap, dhap, wo dono senaaon ke saamne Pandavon ki taraf chalta hai.",
+   "Uska naam Yuyutsu, Dhritarashtra ka apna beta.",
+   "Adi Parva ke mutabik, uski maa ek Vaishya sevika thi.",
+   "Par yahan sab galat samajhte hain, use gaddaar bolte hain.",
+   "Bhishma Parva mein, yudh se pehle, pukaar sunkar wo Pandavon ki taraf jaata hai. Ise dharma ka chunaav maana jaata hai.",
+   "Yudhishthira ne yudh ke baad use Dhritarashtra ki seva di.",
+   "Pandavon ke mahaprasthan par Parikshit ke bade hone tak rajya use saunpa gaya.",
+   "Ye original text hai, lok katha nahi, aur isiliye poochna padta hai..."
+  ],
+  "voice": [
+   "सौ कौरव मरे, तो ये एक-सौ-एकवाँ कौन था जो बच गया?",
+   "सोचो, कुरुक्षेत्र में दोनों सेनाएँ आमने-सामने खड़ी हैं।",
+   "शंख बजने ही वाला है, साँस रुकी हुई है।",
+   "तभी युधिष्ठिर कौरव साइड को आवाज़ लगाते हैं।",
+   "बोलते हैं: जो भी हमारे साथ आना चाहे, अभी आ जाए।",
+   "ख़ामोशी। फिर एक कौरव अपने रथ से उतरता है।",
+   "धप, धप, धप, वो दोनों सेनाओं के सामने पांडवों की तरफ़ चलता है।",
+   "उसका नाम युयुत्सु, धृतराष्ट्र का अपना बेटा।",
+   "आदि पर्व के मुताबिक, उसकी माँ एक वैश्य सेविका थी।",
+   "पर यहाँ सब ग़लत समझते हैं, उसे ग़द्दार बोलते हैं।",
+   "भीष्म पर्व में, युद्ध से पहले, पुकार सुनकर वो पांडवों की तरफ़ जाता है। इसे धर्म का चुनाव माना जाता है।",
+   "युधिष्ठिर ने युद्ध के बाद उसे धृतराष्ट्र की सेवा दी।",
+   "पांडवों के महाप्रस्थान पर परीक्षित के बड़े होने तक राज्य उसे सौंपा गया।",
+   "ये ओरिजिनल टेक्स्ट है, लोक कथा नहीं, और इसीलिए पूछना पड़ता है..."
+  ]
+ },
+ "e22": {
+  "slug": "ashwasena-karna-teer",
+  "title": "Ek saanp Arjun ka sar kaatne wala tha, kaun tha wo?",
+  "lines": [
+   "Ek saanp Arjun ka sar kaatne wala tha. Kaun tha wo?",
+   "Socho, tum Arjun ke rath par ho, saamne Karna dhanush kheench raha hai.",
+   "Uske tarkash ke ek teer mein zehar zinda hai.",
+   "Wo Ashwasena hai, Takshak ka beta.",
+   "Khandava van ki aag yaad hai? Arjun ne lagayi thi.",
+   "Us aag mein Arjun ke baan se uski maa mari gayi, par wo bach nikla.",
+   "Mahabharat ke mutabik, wo saalon badle ka intezaar karta raha.",
+   "Phir wo chupke se Karna ke tarkash mein ghus gaya.",
+   "Karna ne sar ka nishana liya. Whoosh!",
+   "Krishna ne rath dabaya. Dhadaam! Ghode ghutno par aa gaye.",
+   "Teer sirf Arjun ka mukut le gaya.",
+   "Par yahan sab galat samajhte hain: Karna ko bas cheater bolte hain.",
+   "Ashwasena ne kaha, mujhe ek baar aur chalao. Karna ne mana kar diya.",
+   "Wo bola, main dohrake shot se jeetna nahi chahta.",
+   "Arjun ki aag laut aayi thi, aur wo teer tha bas ek..."
+  ],
+  "voice": [
+   "एक सांप अर्जुन का सर काटने वाला था। कौन था वो?",
+   "सोचो, तुम अर्जुन के रथ पर हो, सामने कर्ण धनुष खींच रहा है।",
+   "उसके तरकश के एक तीर में ज़हर ज़िंदा है।",
+   "वो अश्वसेन है, तक्षक का बेटा।",
+   "खांडव वन की आग याद है? अर्जुन ने लगायी थी।",
+   "उस आग में अर्जुन के बाण से उसकी माँ मारी गयी, पर वो बच निकला।",
+   "महाभारत के मुताबिक, वो सालों बदले का इंतज़ार करता रहा।",
+   "फिर वो चुपके से कर्ण के तरकश में घुस गया।",
+   "कर्ण ने सर का निशाना लिया। व्हूश!",
+   "कृष्ण ने रथ दबाया। धड़ाम! घोड़े घुटनों पर आ गये।",
+   "तीर सिर्फ़ अर्जुन का मुकुट ले गया।",
+   "पर यहाँ सब गलत समझते हैं: कर्ण को बस चीटर बोलते हैं।",
+   "अश्वसेन ने कहा, मुझे एक बार और चलाओ। कर्ण ने मना कर दिया।",
+   "वो बोला, मैं दोहराके शॉट से जीतना नहीं चाहता।",
+   "अर्जुन की आग लौट आयी थी, और वो तीर था बस एक..."
+  ]
+ },
+ "e23": {
+  "slug": "mayasura-mayasabha",
+  "title": "Khandava ki aag se Mayasabha tak: Mayasura ne Pandavon ka mahal kaise banaya?",
+  "lines": [
+   "Jis aag mein Sharngaka chidiyaan bach gayi, usi aag mein ek aur jaan bachi, aur usne Pandavon ka mahal bana diya. Kaun thi woh jaan?",
+   "Socho, tum Khandava van mein ho, chaaron taraf aag hi aag.",
+   "Lapatein pedon se uth rahi hain, bhaagne ka raasta band.",
+   "Mahabharat, Adi Parva ke Khandava-daha mein ek asura bhaagta aaya: Maya.",
+   "Woh seedha Arjun ke kadmon mein gira, \"Mujhe bacha lo.\"",
+   "Arjun ne daya dikhayi, aur Maya ko jaane diya.",
+   "Maya ne ehsaan chukane ki thaani.",
+   "Original text kehta hai, woh Arjun ke liye banana chahta tha.",
+   "Par Krishna ne use Yudhishthir ke liye banane bheja.",
+   "Sabha Parva ke mutabik, Maya ne Mayasabha banayi. Whoosh, chamakta mahal!",
+   "Wahi sabha, jahan Duryodhan phisla aur sabke saamne sharminda hua.",
+   "Us beizzati se aage ki kahani ka mod shuru hua, jo yuddh tak pahunchi.",
+   "Ek asura par kiya rahem, aur sab shuru hua us aag se, jis"
+  ],
+  "voice": [
+   "जिस आग में शारंगका चिड़ियाँ बच गईं, उसी आग में एक और जान बची, और उसने पांडवों का महल बना दिया। कौन थी वो जान?",
+   "सोचो, तुम खांडव वन में हो, चारों तरफ आग ही आग।",
+   "लपटें पेड़ों से उठ रही हैं, भागने का रास्ता बंद।",
+   "महाभारत, आदि पर्व के खांडव-दाह में एक असुर भागता आया: माया।",
+   "वो सीधा अर्जुन के कदमों में गिरा, \"मुझे बचा लो।\"",
+   "अर्जुन ने दया दिखाई, और माया को जाने दिया।",
+   "माया ने एहसान चुकाने की ठानी।",
+   "ओरिजिनल टेक्स्ट कहता है, वो अर्जुन के लिए बनाना चाहता था।",
+   "पर कृष्ण ने उसे युधिष्ठिर के लिए बनाने भेजा।",
+   "सभा पर्व के मुताबिक, माया ने मयसभा बनाई। व्हूश, चमकता महल!",
+   "वही सभा, जहाँ दुर्योधन फिसला और सबके सामने शर्मिंदा हुआ।",
+   "उस बेइज़्ज़ती से आगे की कहानी का मोड़ शुरू हुआ, जो युद्ध तक पहुँची।",
+   "एक असुर पर किया रहम, और सब शुरू हुआ उस आग से, जिस"
+  ]
+ },
+ "e24": {
+  "slug": "sampati-vulture-clue",
+  "title": "Jo Vanaron Ko Khane Aaya Tha, Usi Ne Sita Ka Pata Bataya",
+  "lines": [
+   "Valmiki ke mutabik, jis gidh ne vanaron ko khane ki dhamki di, usi ne Sita ka pata diya. Kaise?",
+   "Socho, tum ek unchi cliff par ho. Bhookhe ho, aur tumhare pankh hi nahi hain.",
+   "Neeche vanar dikhte hain. Tum garajte ho: \"Aaj sabko kha jaunga!\"",
+   "Ye Sampati hai. Jatayu ka bada bhai.",
+   "Bahut pehle dono suraj ki taraf ude. Tez garmi mein Jatayu jalne laga.",
+   "Sampati ne apne pankh phaila diye aur bhai ko dhak liya. Sshhh!",
+   "Jatayu bach gaya. Par Sampati ke pankh jal gaye, aur wo neeche gir gaya.",
+   "Ab wahi Sampati vanaron ke saamne hai, aur wo apne bhai ka haal poochta hai.",
+   "Vanaron ka dil toot jaata hai. Jatayu Sita ke liye jaan de chuka tha.",
+   "Par yahan sab galat samajhte hain. Ye villain tha hi nahi.",
+   "Sampati bola: \"Sita Ravan ke paas Lanka mein hai, [sau|100] yojan door.\"",
+   "Valmiki ke mutabik, Lanka sabse pehle usi ki tez nazar ne dekhi, Hanuman ki nahi.",
+   "Vanaron ko pehli baar raasta mila. Search ab andhera nahi tha.",
+   "Phir Dhadaam! Sampati ke naye pankh ug aaye.",
+   "Isliye yaad rakhna, Valmiki ke mutabik, jis gidh ne"
+  ],
+  "voice": [
+   "वाल्मीकि के मुताबिक, जिस गिद्ध ने वानरों को खाने की धमकी दी, उसी ने सीता का पता दिया। कैसे?",
+   "सोचो, तुम एक ऊँची क्लिफ़ पर हो। भूखे हो, और तुम्हारे पंख ही नहीं हैं।",
+   "नीचे वानर दिखते हैं। तुम गरजते हो: \"आज सबको खा जाऊँगा!\"",
+   "ये सम्पाति है। जटायु का बड़ा भाई।",
+   "बहुत पहले दोनों सूरज की तरफ़ उड़े। तेज़ गर्मी में जटायु जलने लगा।",
+   "सम्पाति ने अपने पंख फैला दिए और भाई को ढक लिया। श्श्श!",
+   "जटायु बच गया। पर सम्पाति के पंख जल गए, और वो नीचे गिर गया।",
+   "अब वही सम्पाति वानरों के सामने है, और वो अपने भाई का हाल पूछता है।",
+   "वानरों का दिल टूट जाता है। जटायु सीता के लिए जान दे चुका था।",
+   "पर यहाँ सब ग़लत समझते हैं। ये विलेन था ही नहीं।",
+   "सम्पाति बोला: \"सीता रावण के पास लंका में है, सौ योजन दूर।\"",
+   "वाल्मीकि के मुताबिक, लंका सबसे पहले उसी की तेज़ नज़र ने देखी, हनुमान की नहीं।",
+   "वानरों को पहली बार रास्ता मिला। सर्च अब अंधेरा नहीं था।",
+   "फिर धड़ाम! सम्पाति के नए पंख उग आए।",
+   "इसलिए याद रखना, वाल्मीकि के मुताबिक, जिस गिद्ध ने"
+  ]
+ },
+ "e25": {
+  "slug": "tilottama-sunda-upasunda",
+  "title": "Do asur bhai jinhe koi nahi maar sakta tha, unhe kisne aapas mein lada diya?",
+  "lines": [
+   "Adi Parva mein do asur bhai the, jinhe koi nahi maar sakta tha, par ek cheez ne unhe aapas mein lada diya. Kaunsi?",
+   "Socho, Sunda aur Upasunda ke saamne devta bhaag rahe hain.",
+   "Unka boon tha: unhe sirf ek doosra hi maar sakta hai.",
+   "Toh Brahma ne Vishwakarma ko bulaya.",
+   "Vishwakarma ne har ratna ka ek-ek tinka jodkar ek ladki banayi: Tilottama.",
+   "Woh jungle mein bhaiyon ke paas se guzri. Whoosh!",
+   "Dono ne ek saath haath pakda, aur dono chillaye: yeh meri hai!",
+   "Gadaa uthi. Dhadaam! Dono zameen par gir pade.",
+   "Ek bhi devta ko ungli nahi uthani padi.",
+   "Indra ki [ek hazaar|1000] aankhein aur Mahadev ke [chaar|4] chehre? Woh bas side effect hain, kyunki sab use dekhne ke liye mudte rahe.",
+   "Jinhe koi taaqat nahi hara saki, unhe unke hi pyaar ne maar diya.",
+   "Aur yeh sab likha hai Mahabharat ke"
+  ],
+  "voice": [
+   "आदि पर्व में दो असुर भाई थे, जिन्हें कोई नहीं मार सकता था, पर एक चीज़ ने उन्हें आपस में लड़ा दिया। कौनसी?",
+   "सोचो, सुंद और उपसुंद के सामने देवता भाग रहे हैं।",
+   "उनका वरदान था: उन्हें सिर्फ़ एक दूसरा ही मार सकता है।",
+   "तो ब्रह्मा ने विश्वकर्मा को बुलाया।",
+   "विश्वकर्मा ने हर रत्न का एक-एक तिनका जोड़कर एक लड़की बनायी: तिलोत्तमा।",
+   "वो जंगल में भाइयों के पास से गुज़री। व्हूश!",
+   "दोनों ने एक साथ हाथ पकड़ा, और दोनों चिल्लाए: यह मेरी है!",
+   "गदा उठी। धड़ाम! दोनों ज़मीन पर गिर पड़े।",
+   "एक भी देवता को उंगली नहीं उठानी पड़ी।",
+   "इंद्र की एक-हज़ार आँखें और महादेव के चार चेहरे? वो बस साइड इफ़ेक्ट हैं, क्योंकि सब उसे देखने के लिए मुड़ते रहे।",
+   "जिन्हें कोई ताक़त नहीं हरा सकी, उन्हें उनके ही प्यार ने मार दिया।",
+   "और यह सब लिखा है महाभारत के"
+  ]
+ },
+ "e26": {
+  "slug": "gayasur-pind-daan",
+  "title": "Gaya mein hi pind daan kyun? Ek rakshas ka sharir pavitra zameen kaise bana?",
+  "lines": [
+   "Ek rakshas ka sharir Bharat ki sabse pavitra zameen kaise ban gaya?",
+   "Socho, tum Falgu kinare baithe ho, haath mein chawal ke pind.",
+   "Poori duniya chhodke pind daan yahin Gaya mein kyun?",
+   "Vayu Purana ke Gaya Mahatmya ke mutabik, Gayasur Vishnu ka pakka bhakt tha.",
+   "Uski tapasya itni tez thi ki dharti kaanp gayi.",
+   "Jo use dekhta, uske saare paap khatam.",
+   "Yamraj ka bahi-khata khaali! Narak mein koi aa hi nahi raha tha.",
+   "Toh devtaon ne yagya ke liye uska sharir maanga.",
+   "Gayasur lait gaya, aur Vishnupad ne use dabaya. Dhadaam!",
+   "Par yahan sab galat samajhte hain.",
+   "Gaya kisi haar se nahi, Gayasur ke vardaan se pavitra hai.",
+   "Usne maanga: yeh jagah pitron ke liye hamesha pavitra rahe.",
+   "Lok katha kehti hai, Sita ne yahin Dasharath ka pind daan kiya.",
+   "Falgu ke shraap ki baat bhi lok katha mein hai, aur kathayein alag-alag hain.",
+   "Tum jis mitti par khade ho, woh asal mein hai..."
+  ],
+  "voice": [
+   "एक राक्षस का शरीर भारत की सबसे पवित्र ज़मीन कैसे बन गया?",
+   "सोचो, तुम फल्गु किनारे बैठे हो, हाथ में चावल के पिंड।",
+   "पूरी दुनिया छोड़के पिंड दान यहीं गया में क्यों?",
+   "वायु पुराण के गया माहात्म्य के मुताबिक, गयासुर विष्णु का पक्का भक्त था।",
+   "उसकी तपस्या इतनी तेज़ थी कि धरती काँप गयी।",
+   "जो उसे देखता, उसके सारे पाप ख़त्म।",
+   "यमराज का बही-खाता खाली! नरक में कोई आ ही नहीं रहा था।",
+   "तो देवताओं ने यज्ञ के लिए उसका शरीर माँगा।",
+   "गयासुर लेट गया, और विष्णुपद ने उसे दबाया। धड़ाम!",
+   "पर यहाँ सब गलत समझते हैं।",
+   "गया किसी हार से नहीं, गयासुर के वरदान से पवित्र है।",
+   "उसने माँगा: यह जगह पितरों के लिए हमेशा पवित्र रहे।",
+   "लोक कथा कहती है, सीता ने यहीं दशरथ का पिंड दान किया।",
+   "फल्गु के श्राप की बात भी लोक कथा में है, और कथाएँ अलग-अलग हैं।",
+   "तुम जिस मिट्टी पर खड़े हो, वो असल में है..."
+  ]
+ },
+ "e27": {
+  "slug": "barbarik-teen-baan",
+  "title": "Arjun ke baan jise chhoo nahi sakte the, wo Barbarik kaun tha?",
+  "lines": [
+   "Teen baanon se ek minute mein yuddh khatam, ye daava kiska tha?",
+   "Ye lok-parampara aur Skanda Purana ki katha hai, Vyas ki Mahabharat ki nahi.",
+   "Socho, Kurukshetra mein dono senayein khadi hain, aur ek ladka ghode par aata hai.",
+   "Wo Barbarik, Ghatotkach ka beta. Maa ko vachan diya: kamzor ka saath dunga.",
+   "Lok-katha mein sirf [teen|3] baan the.",
+   "Pehla nishaan, doosra bachane walon ko chunta, teesra baaki sab khatam.",
+   "Krishna bole: ye to haarne wale ka saath dega, yuddh kabhi khatam nahi hoga.",
+   "Unhone raasta roka, aur daan mein maanga, \"Tumhara sheesh.\"",
+   "Par yahan sab galat samajhte hain.",
+   "Lok-katha ke anusaar Barbarik ne khushi se sheesh daan kar diya.",
+   "Bas ek iccha boli: \"Mujhe poora yuddh dekhna hai.\"",
+   "Sheesh pahadi par rakha gaya, aur usne poora yuddh dekha.",
+   "Lok katha kehti hai, usne bola: maidan mein bas Krishna ka chakra dikha.",
+   "Aaj Khatu Shyam ke roop mein poojit hain. Toh ab tum hi batao,"
+  ],
+  "voice": [
+   "तीन बाणों से एक मिनट में युद्ध खत्म, ये दावा किसका था?",
+   "ये लोक-परंपरा और स्कंद पुराण की कथा है, व्यास की महाभारत की नहीं।",
+   "सोचो, कुरुक्षेत्र में दोनों सेनाएँ खड़ी हैं, और एक लड़का घोड़े पर आता है।",
+   "वो बर्बरीक, घटोत्कच का बेटा। माँ को वचन दिया: कमज़ोर का साथ दूँगा।",
+   "लोक-कथा में सिर्फ़ तीन बाण थे।",
+   "पहला निशान, दूसरा बचाने वालों को चुनता, तीसरा बाकी सब खत्म।",
+   "कृष्ण बोले: ये तो हारने वाले का साथ देगा, युद्ध कभी खत्म नहीं होगा।",
+   "उन्होंने रास्ता रोका, और दान में माँगा, \"तुम्हारा शीश।\"",
+   "पर यहाँ सब गलत समझते हैं।",
+   "लोक-कथा के अनुसार बर्बरीक ने खुशी से शीश दान कर दिया।",
+   "बस एक इच्छा बोली: \"मुझे पूरा युद्ध देखना है।\"",
+   "शीश पहाड़ी पर रखा गया, और उसने पूरा युद्ध देखा।",
+   "लोक कथा कहती है, उसने बोला: मैदान में बस कृष्ण का चक्र दिखा।",
+   "आज खाटू श्याम के रूप में पूजित हैं। तो अब तुम ही बताओ,"
   ]
  }
 }

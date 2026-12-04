@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Code-drawn 'box world' YouTube Shorts engine (Remotion + Kokoro TTS) used by BitsLogicReelAutomation.",
+  "description": "Code-drawn YouTube Shorts engine for Indian story videos (Remotion + Kokoro TTS) used by BitsLogicReelAutomation.",
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "typecheck": "tsc --noEmit"

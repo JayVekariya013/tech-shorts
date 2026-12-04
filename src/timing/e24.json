@@ -1,0 +1,1631 @@
+{
+ "episode": "e24",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 67.38,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Valmiki ke mutabik, jis gidh ne vanaron ko khane ki dhamki di, usi ne Sita ka pata diya. Kaise?",
+   "shown": "Valmiki ke mutabik, jis gidh ne vanaron ko khane ki dhamki di, usi ne Sita ka pata diya. Kaise?",
+   "s": 0.11,
+   "e": 6.73,
+   "words": [
+    {
+     "shown": "Valmiki",
+     "spoken": "Valmiki",
+     "key": "valmiki",
+     "spokenKey": "valmiki",
+     "s": 0.11,
+     "e": 0.651
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 0.651,
+     "e": 0.813
+    },
+    {
+     "shown": "mutabik,",
+     "spoken": "mutabik,",
+     "key": "mutabik",
+     "spokenKey": "mutabik",
+     "s": 0.813,
+     "e": 1.3
+    },
+    {
+     "shown": "jis",
+     "spoken": "jis",
+     "key": "jis",
+     "spokenKey": "jis",
+     "s": 1.68,
+     "e": 1.894
+    },
+    {
+     "shown": "gidh",
+     "spoken": "gidh",
+     "key": "gidh",
+     "spokenKey": "gidh",
+     "s": 1.894,
+     "e": 2.214
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 2.214,
+     "e": 2.428
+    },
+    {
+     "shown": "vanaron",
+     "spoken": "vanaron",
+     "key": "vanaron",
+     "spokenKey": "vanaron",
+     "s": 2.428,
+     "e": 2.908
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 2.908,
+     "e": 3.069
+    },
+    {
+     "shown": "khane",
+     "spoken": "khane",
+     "key": "khane",
+     "spokenKey": "khane",
+     "s": 3.069,
+     "e": 3.496
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 3.496,
+     "e": 3.603
+    },
+    {
+     "shown": "dhamki",
+     "spoken": "dhamki",
+     "key": "dhamki",
+     "spokenKey": "dhamki",
+     "s": 3.603,
+     "e": 4.03
+    },
+    {
+     "shown": "di,",
+     "spoken": "di,",
+     "key": "di",
+     "spokenKey": "di",
+     "s": 4.03,
+     "e": 4.19
+    },
+    {
+     "shown": "usi",
+     "spoken": "usi",
+     "key": "usi",
+     "spokenKey": "usi",
+     "s": 4.59,
+     "e": 4.785
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 4.785,
+     "e": 4.979
+    },
+    {
+     "shown": "Sita",
+     "spoken": "Sita",
+     "key": "sita",
+     "spokenKey": "sita",
+     "s": 4.979,
+     "e": 5.32
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 5.32,
+     "e": 5.466
+    },
+    {
+     "shown": "pata",
+     "spoken": "pata",
+     "key": "pata",
+     "spokenKey": "pata",
+     "s": 5.466,
+     "e": 5.758
+    },
+    {
+     "shown": "diya.",
+     "spoken": "diya.",
+     "key": "diya",
+     "spokenKey": "diya",
+     "s": 5.758,
+     "e": 6.05
+    },
+    {
+     "shown": "Kaise?",
+     "spoken": "Kaise?",
+     "key": "kaise",
+     "spokenKey": "kaise",
+     "s": 6.43,
+     "e": 6.73
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Socho, tum ek unchi cliff par ho. Bhookhe ho, aur tumhare pankh hi nahi hain.",
+   "shown": "Socho, tum ek unchi cliff par ho. Bhookhe ho, aur tumhare pankh hi nahi hain.",
+   "s": 6.94,
+   "e": 11.33,
+   "words": [
+    {
+     "shown": "Socho,",
+     "spoken": "Socho,",
+     "key": "socho",
+     "spokenKey": "socho",
+     "s": 6.94,
+     "e": 7.288
+    },
+    {
+     "shown": "tum",
+     "spoken": "tum",
+     "key": "tum",
+     "spokenKey": "tum",
+     "s": 7.288,
+     "e": 7.487
+    },
+    {
+     "shown": "ek",
+     "spoken": "ek",
+     "key": "ek",
+     "spokenKey": "ek",
+     "s": 7.487,
+     "e": 7.685
+    },
+    {
+     "shown": "unchi",
+     "spoken": "unchi",
+     "key": "unchi",
+     "spokenKey": "unchi",
+     "s": 7.685,
+     "e": 7.934
+    },
+    {
+     "shown": "cliff",
+     "spoken": "cliff",
+     "key": "cliff",
+     "spokenKey": "cliff",
+     "s": 7.934,
+     "e": 8.182
+    },
+    {
+     "shown": "par",
+     "spoken": "par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 8.182,
+     "e": 8.381
+    },
+    {
+     "shown": "ho.",
+     "spoken": "ho.",
+     "key": "ho",
+     "spokenKey": "ho",
+     "s": 8.381,
+     "e": 8.53
+    },
+    {
+     "shown": "Bhookhe",
+     "spoken": "Bhookhe",
+     "key": "bhookhe",
+     "spokenKey": "bhookhe",
+     "s": 8.65,
+     "e": 9.393
+    },
+    {
+     "shown": "ho,",
+     "spoken": "ho,",
+     "key": "ho",
+     "spokenKey": "ho",
+     "s": 9.393,
+     "e": 9.64
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 10,
+     "e": 10.129
+    },
+    {
+     "shown": "tumhare",
+     "spoken": "tumhare",
+     "key": "tumhare",
+     "spokenKey": "tumhare",
+     "s": 10.129,
+     "e": 10.558
+    },
+    {
+     "shown": "pankh",
+     "spoken": "pankh",
+     "key": "pankh",
+     "spokenKey": "pankh",
+     "s": 10.558,
+     "e": 10.815
+    },
+    {
+     "shown": "hi",
+     "spoken": "hi",
+     "key": "hi",
+     "spokenKey": "hi",
+     "s": 10.815,
+     "e": 10.944
+    },
+    {
+     "shown": "nahi",
+     "spoken": "nahi",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 10.944,
+     "e": 11.201
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 11.201,
+     "e": 11.33
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Neeche vanar dikhte hain. Tum garajte ho: \"Aaj sabko kha jaunga!\"",
+   "shown": "Neeche vanar dikhte hain. Tum garajte ho: \"Aaj sabko kha jaunga!\"",
+   "s": 11.54,
+   "e": 15.64,
+   "words": [
+    {
+     "shown": "Neeche",
+     "spoken": "Neeche",
+     "key": "neeche",
+     "spokenKey": "neeche",
+     "s": 11.54,
+     "e": 11.89
+    },
+    {
+     "shown": "vanar",
+     "spoken": "vanar",
+     "key": "vanar",
+     "spokenKey": "vanar",
+     "s": 11.89,
+     "e": 12.24
+    },
+    {
+     "shown": "dikhte",
+     "spoken": "dikhte",
+     "key": "dikhte",
+     "spokenKey": "dikhte",
+     "s": 12.24,
+     "e": 12.69
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 12.69,
+     "e": 12.84
+    },
+    {
+     "shown": "Tum",
+     "spoken": "Tum",
+     "key": "tum",
+     "spokenKey": "tum",
+     "s": 13.18,
+     "e": 13.387
+    },
+    {
+     "shown": "garajte",
+     "spoken": "garajte",
+     "key": "garajte",
+     "spokenKey": "garajte",
+     "s": 13.387,
+     "e": 13.854
+    },
+    {
+     "shown": "ho:",
+     "spoken": "ho:",
+     "key": "ho",
+     "spokenKey": "ho",
+     "s": 13.854,
+     "e": 14.01
+    },
+    {
+     "shown": "\"Aaj",
+     "spoken": "\"Aaj",
+     "key": "aaj",
+     "spokenKey": "aaj",
+     "s": 14.33,
+     "e": 14.532
+    },
+    {
+     "shown": "sabko",
+     "spoken": "sabko",
+     "key": "sabko",
+     "spokenKey": "sabko",
+     "s": 14.532,
+     "e": 14.935
+    },
+    {
+     "shown": "kha",
+     "spoken": "kha",
+     "key": "kha",
+     "spokenKey": "kha",
+     "s": 14.935,
+     "e": 15.187
+    },
+    {
+     "shown": "jaunga!\"",
+     "spoken": "jaunga!\"",
+     "key": "jaunga",
+     "spokenKey": "jaunga",
+     "s": 15.187,
+     "e": 15.64
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Ye Sampati hai. Jatayu ka bada bhai.",
+   "shown": "Ye Sampati hai. Jatayu ka bada bhai.",
+   "s": 15.85,
+   "e": 18.31,
+   "words": [
+    {
+     "shown": "Ye",
+     "spoken": "Ye",
+     "key": "ye",
+     "spokenKey": "ye",
+     "s": 15.85,
+     "e": 16.046
+    },
+    {
+     "shown": "Sampati",
+     "spoken": "Sampati",
+     "key": "sampati",
+     "spokenKey": "sampati",
+     "s": 16.046,
+     "e": 16.634
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 16.634,
+     "e": 16.83
+    },
+    {
+     "shown": "Jatayu",
+     "spoken": "Jatayu",
+     "key": "jatayu",
+     "spokenKey": "jatayu",
+     "s": 17.08,
+     "e": 17.49
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 17.49,
+     "e": 17.644
+    },
+    {
+     "shown": "bada",
+     "spoken": "bada",
+     "key": "bada",
+     "spokenKey": "bada",
+     "s": 17.644,
+     "e": 18.003
+    },
+    {
+     "shown": "bhai.",
+     "spoken": "bhai.",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 18.003,
+     "e": 18.31
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Bahut pehle dono suraj ki taraf ude. Tez garmi mein Jatayu jalne laga.",
+   "shown": "Bahut pehle dono suraj ki taraf ude. Tez garmi mein Jatayu jalne laga.",
+   "s": 18.52,
+   "e": 23.55,
+   "words": [
+    {
+     "shown": "Bahut",
+     "spoken": "Bahut",
+     "key": "bahut",
+     "spokenKey": "bahut",
+     "s": 18.52,
+     "e": 18.867
+    },
+    {
+     "shown": "pehle",
+     "spoken": "pehle",
+     "key": "pehle",
+     "spokenKey": "pehle",
+     "s": 18.867,
+     "e": 19.389
+    },
+    {
+     "shown": "dono",
+     "spoken": "dono",
+     "key": "dono",
+     "spokenKey": "dono",
+     "s": 19.389,
+     "e": 19.794
+    },
+    {
+     "shown": "suraj",
+     "spoken": "suraj",
+     "key": "suraj",
+     "spokenKey": "suraj",
+     "s": 19.794,
+     "e": 20.199
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 20.199,
+     "e": 20.315
+    },
+    {
+     "shown": "taraf",
+     "spoken": "taraf",
+     "key": "taraf",
+     "spokenKey": "taraf",
+     "s": 20.315,
+     "e": 20.663
+    },
+    {
+     "shown": "ude.",
+     "spoken": "ude.",
+     "key": "ude",
+     "spokenKey": "ude",
+     "s": 20.663,
+     "e": 21.01
+    },
+    {
+     "shown": "Tez",
+     "spoken": "Tez",
+     "key": "tez",
+     "spokenKey": "tez",
+     "s": 21.47,
+     "e": 21.744
+    },
+    {
+     "shown": "garmi",
+     "spoken": "garmi",
+     "key": "garmi",
+     "spokenKey": "garmi",
+     "s": 21.744,
+     "e": 22.072
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 22.072,
+     "e": 22.346
+    },
+    {
+     "shown": "Jatayu",
+     "spoken": "Jatayu",
+     "key": "jatayu",
+     "spokenKey": "jatayu",
+     "s": 22.346,
+     "e": 22.784
+    },
+    {
+     "shown": "jalne",
+     "spoken": "jalne",
+     "key": "jalne",
+     "spokenKey": "jalne",
+     "s": 22.784,
+     "e": 23.222
+    },
+    {
+     "shown": "laga.",
+     "spoken": "laga.",
+     "key": "laga",
+     "spokenKey": "laga",
+     "s": 23.222,
+     "e": 23.55
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Sampati ne apne pankh phaila diye aur bhai ko dhak liya. Sshhh!",
+   "shown": "Sampati ne apne pankh phaila diye aur bhai ko dhak liya. Sshhh!",
+   "s": 23.76,
+   "e": 27.78,
+   "words": [
+    {
+     "shown": "Sampati",
+     "spoken": "Sampati",
+     "key": "sampati",
+     "spokenKey": "sampati",
+     "s": 23.76,
+     "e": 24.3
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 24.3,
+     "e": 24.54
+    },
+    {
+     "shown": "apne",
+     "spoken": "apne",
+     "key": "apne",
+     "spokenKey": "apne",
+     "s": 24.54,
+     "e": 24.96
+    },
+    {
+     "shown": "pankh",
+     "spoken": "pankh",
+     "key": "pankh",
+     "spokenKey": "pankh",
+     "s": 24.96,
+     "e": 25.32
+    },
+    {
+     "shown": "phaila",
+     "spoken": "phaila",
+     "key": "phaila",
+     "spokenKey": "phaila",
+     "s": 25.32,
+     "e": 25.8
+    },
+    {
+     "shown": "diye",
+     "spoken": "diye",
+     "key": "diye",
+     "spokenKey": "diye",
+     "s": 25.8,
+     "e": 26.1
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 26.1,
+     "e": 26.28
+    },
+    {
+     "shown": "bhai",
+     "spoken": "bhai",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 26.28,
+     "e": 26.64
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 26.64,
+     "e": 26.82
+    },
+    {
+     "shown": "dhak",
+     "spoken": "dhak",
+     "key": "dhak",
+     "spokenKey": "dhak",
+     "s": 26.82,
+     "e": 27.12
+    },
+    {
+     "shown": "liya.",
+     "spoken": "liya.",
+     "key": "liya",
+     "spokenKey": "liya",
+     "s": 27.12,
+     "e": 27.48
+    },
+    {
+     "shown": "Sshhh!",
+     "spoken": "Sshhh!",
+     "key": "sshhh",
+     "spokenKey": "sshhh",
+     "s": 27.48,
+     "e": 27.78
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Jatayu bach gaya. Par Sampati ke pankh jal gaye, aur wo neeche gir gaya.",
+   "shown": "Jatayu bach gaya. Par Sampati ke pankh jal gaye, aur wo neeche gir gaya.",
+   "s": 27.99,
+   "e": 32.53,
+   "words": [
+    {
+     "shown": "Jatayu",
+     "spoken": "Jatayu",
+     "key": "jatayu",
+     "spokenKey": "jatayu",
+     "s": 27.99,
+     "e": 28.426
+    },
+    {
+     "shown": "bach",
+     "spoken": "bach",
+     "key": "bach",
+     "spokenKey": "bach",
+     "s": 28.426,
+     "e": 28.643
+    },
+    {
+     "shown": "gaya.",
+     "spoken": "gaya.",
+     "key": "gaya",
+     "spokenKey": "gaya",
+     "s": 28.643,
+     "e": 28.97
+    },
+    {
+     "shown": "Par",
+     "spoken": "Par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 29.35,
+     "e": 29.572
+    },
+    {
+     "shown": "Sampati",
+     "spoken": "Sampati",
+     "key": "sampati",
+     "spokenKey": "sampati",
+     "s": 29.572,
+     "e": 30.071
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 30.071,
+     "e": 30.238
+    },
+    {
+     "shown": "pankh",
+     "spoken": "pankh",
+     "key": "pankh",
+     "spokenKey": "pankh",
+     "s": 30.238,
+     "e": 30.571
+    },
+    {
+     "shown": "jal",
+     "spoken": "jal",
+     "key": "jal",
+     "spokenKey": "jal",
+     "s": 30.571,
+     "e": 30.793
+    },
+    {
+     "shown": "gaye,",
+     "spoken": "gaye,",
+     "key": "gaye",
+     "spokenKey": "gaye",
+     "s": 30.793,
+     "e": 31.07
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 31.35,
+     "e": 31.504
+    },
+    {
+     "shown": "wo",
+     "spoken": "wo",
+     "key": "wo",
+     "spokenKey": "wo",
+     "s": 31.504,
+     "e": 31.658
+    },
+    {
+     "shown": "neeche",
+     "spoken": "neeche",
+     "key": "neeche",
+     "spokenKey": "neeche",
+     "s": 31.658,
+     "e": 32.017
+    },
+    {
+     "shown": "gir",
+     "spoken": "gir",
+     "key": "gir",
+     "spokenKey": "gir",
+     "s": 32.017,
+     "e": 32.222
+    },
+    {
+     "shown": "gaya.",
+     "spoken": "gaya.",
+     "key": "gaya",
+     "spokenKey": "gaya",
+     "s": 32.222,
+     "e": 32.53
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Ab wahi Sampati vanaron ke saamne hai, aur wo apne bhai ka haal poochta hai.",
+   "shown": "Ab wahi Sampati vanaron ke saamne hai, aur wo apne bhai ka haal poochta hai.",
+   "s": 32.74,
+   "e": 37.7,
+   "words": [
+    {
+     "shown": "Ab",
+     "spoken": "Ab",
+     "key": "ab",
+     "spokenKey": "ab",
+     "s": 32.74,
+     "e": 32.909
+    },
+    {
+     "shown": "wahi",
+     "spoken": "wahi",
+     "key": "wahi",
+     "spokenKey": "wahi",
+     "s": 32.909,
+     "e": 33.191
+    },
+    {
+     "shown": "Sampati",
+     "spoken": "Sampati",
+     "key": "sampati",
+     "spokenKey": "sampati",
+     "s": 33.191,
+     "e": 33.698
+    },
+    {
+     "shown": "vanaron",
+     "spoken": "vanaron",
+     "key": "vanaron",
+     "spokenKey": "vanaron",
+     "s": 33.698,
+     "e": 34.205
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 34.205,
+     "e": 34.374
+    },
+    {
+     "shown": "saamne",
+     "spoken": "saamne",
+     "key": "saamne",
+     "spokenKey": "saamne",
+     "s": 34.374,
+     "e": 34.881
+    },
+    {
+     "shown": "hai,",
+     "spoken": "hai,",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 34.881,
+     "e": 35.05
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 35.45,
+     "e": 35.619
+    },
+    {
+     "shown": "wo",
+     "spoken": "wo",
+     "key": "wo",
+     "spokenKey": "wo",
+     "s": 35.619,
+     "e": 35.788
+    },
+    {
+     "shown": "apne",
+     "spoken": "apne",
+     "key": "apne",
+     "spokenKey": "apne",
+     "s": 35.788,
+     "e": 36.181
+    },
+    {
+     "shown": "bhai",
+     "spoken": "bhai",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 36.181,
+     "e": 36.519
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 36.519,
+     "e": 36.688
+    },
+    {
+     "shown": "haal",
+     "spoken": "haal",
+     "key": "haal",
+     "spokenKey": "haal",
+     "s": 36.688,
+     "e": 36.969
+    },
+    {
+     "shown": "poochta",
+     "spoken": "poochta",
+     "key": "poochta",
+     "spokenKey": "poochta",
+     "s": 36.969,
+     "e": 37.531
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 37.531,
+     "e": 37.7
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Vanaron ka dil toot jaata hai. Jatayu Sita ke liye jaan de chuka tha.",
+   "shown": "Vanaron ka dil toot jaata hai. Jatayu Sita ke liye jaan de chuka tha.",
+   "s": 37.91,
+   "e": 42.25,
+   "words": [
+    {
+     "shown": "Vanaron",
+     "spoken": "Vanaron",
+     "key": "vanaron",
+     "spokenKey": "vanaron",
+     "s": 37.91,
+     "e": 38.398
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 38.398,
+     "e": 38.56
+    },
+    {
+     "shown": "dil",
+     "spoken": "dil",
+     "key": "dil",
+     "spokenKey": "dil",
+     "s": 38.56,
+     "e": 38.777
+    },
+    {
+     "shown": "toot",
+     "spoken": "toot",
+     "key": "toot",
+     "spokenKey": "toot",
+     "s": 38.777,
+     "e": 39.048
+    },
+    {
+     "shown": "jaata",
+     "spoken": "jaata",
+     "key": "jaata",
+     "spokenKey": "jaata",
+     "s": 39.048,
+     "e": 39.427
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 39.427,
+     "e": 39.59
+    },
+    {
+     "shown": "Jatayu",
+     "spoken": "Jatayu",
+     "key": "jatayu",
+     "spokenKey": "jatayu",
+     "s": 39.99,
+     "e": 40.42
+    },
+    {
+     "shown": "Sita",
+     "spoken": "Sita",
+     "key": "sita",
+     "spokenKey": "sita",
+     "s": 40.42,
+     "e": 40.797
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 40.797,
+     "e": 40.959
+    },
+    {
+     "shown": "liye",
+     "spoken": "liye",
+     "key": "liye",
+     "spokenKey": "liye",
+     "s": 40.959,
+     "e": 41.228
+    },
+    {
+     "shown": "jaan",
+     "spoken": "jaan",
+     "key": "jaan",
+     "spokenKey": "jaan",
+     "s": 41.228,
+     "e": 41.497
+    },
+    {
+     "shown": "de",
+     "spoken": "de",
+     "key": "de",
+     "spokenKey": "de",
+     "s": 41.497,
+     "e": 41.712
+    },
+    {
+     "shown": "chuka",
+     "spoken": "chuka",
+     "key": "chuka",
+     "spokenKey": "chuka",
+     "s": 41.712,
+     "e": 42.035
+    },
+    {
+     "shown": "tha.",
+     "spoken": "tha.",
+     "key": "tha",
+     "spokenKey": "tha",
+     "s": 42.035,
+     "e": 42.25
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Par yahan sab galat samajhte hain. Ye villain tha hi nahi.",
+   "shown": "Par yahan sab galat samajhte hain. Ye villain tha hi nahi.",
+   "s": 42.46,
+   "e": 45.65,
+   "words": [
+    {
+     "shown": "Par",
+     "spoken": "Par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 42.46,
+     "e": 42.683
+    },
+    {
+     "shown": "yahan",
+     "spoken": "yahan",
+     "key": "yahan",
+     "spokenKey": "yahan",
+     "s": 42.683,
+     "e": 43.018
+    },
+    {
+     "shown": "sab",
+     "spoken": "sab",
+     "key": "sab",
+     "spokenKey": "sab",
+     "s": 43.018,
+     "e": 43.241
+    },
+    {
+     "shown": "galat",
+     "spoken": "galat",
+     "key": "galat",
+     "spokenKey": "galat",
+     "s": 43.241,
+     "e": 43.575
+    },
+    {
+     "shown": "samajhte",
+     "spoken": "samajhte",
+     "key": "samajhte",
+     "spokenKey": "samajhte",
+     "s": 43.575,
+     "e": 44.133
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 44.133,
+     "e": 44.3
+    },
+    {
+     "shown": "Ye",
+     "spoken": "Ye",
+     "key": "ye",
+     "spokenKey": "ye",
+     "s": 44.65,
+     "e": 44.78
+    },
+    {
+     "shown": "villain",
+     "spoken": "villain",
+     "key": "villain",
+     "spokenKey": "villain",
+     "s": 44.78,
+     "e": 45.085
+    },
+    {
+     "shown": "tha",
+     "spoken": "tha",
+     "key": "tha",
+     "spokenKey": "tha",
+     "s": 45.085,
+     "e": 45.259
+    },
+    {
+     "shown": "hi",
+     "spoken": "hi",
+     "key": "hi",
+     "spokenKey": "hi",
+     "s": 45.259,
+     "e": 45.389
+    },
+    {
+     "shown": "nahi.",
+     "spoken": "nahi.",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 45.389,
+     "e": 45.65
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Sampati bola: \"Sita Ravan ke paas Lanka mein hai, sau yojan door.\"",
+   "shown": "Sampati bola: \"Sita Ravan ke paas Lanka mein hai, 100 yojan door.\"",
+   "s": 45.86,
+   "e": 50.27,
+   "words": [
+    {
+     "shown": "Sampati",
+     "spoken": "Sampati",
+     "key": "sampati",
+     "spokenKey": "sampati",
+     "s": 45.86,
+     "e": 46.361
+    },
+    {
+     "shown": "bola:",
+     "spoken": "bola:",
+     "key": "bola",
+     "spokenKey": "bola",
+     "s": 46.361,
+     "e": 46.75
+    },
+    {
+     "shown": "\"Sita",
+     "spoken": "\"Sita",
+     "key": "sita",
+     "spokenKey": "sita",
+     "s": 47.12,
+     "e": 47.483
+    },
+    {
+     "shown": "Ravan",
+     "spoken": "Ravan",
+     "key": "ravan",
+     "spokenKey": "ravan",
+     "s": 47.483,
+     "e": 47.846
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 47.846,
+     "e": 48.002
+    },
+    {
+     "shown": "paas",
+     "spoken": "paas",
+     "key": "paas",
+     "spokenKey": "paas",
+     "s": 48.002,
+     "e": 48.262
+    },
+    {
+     "shown": "Lanka",
+     "spoken": "Lanka",
+     "key": "lanka",
+     "spokenKey": "lanka",
+     "s": 48.262,
+     "e": 48.625
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 48.625,
+     "e": 48.884
+    },
+    {
+     "shown": "hai,",
+     "spoken": "hai,",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 48.884,
+     "e": 49.04
+    },
+    {
+     "shown": "100",
+     "spoken": "sau",
+     "key": "100",
+     "spokenKey": "sau",
+     "s": 49.33,
+     "e": 49.565
+    },
+    {
+     "shown": "yojan",
+     "spoken": "yojan",
+     "key": "yojan",
+     "spokenKey": "yojan",
+     "s": 49.565,
+     "e": 49.976
+    },
+    {
+     "shown": "door.\"",
+     "spoken": "door.\"",
+     "key": "door",
+     "spokenKey": "door",
+     "s": 49.976,
+     "e": 50.27
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Valmiki ke mutabik, Lanka sabse pehle usi ki tez nazar ne dekhi, Hanuman ki nahi.",
+   "shown": "Valmiki ke mutabik, Lanka sabse pehle usi ki tez nazar ne dekhi, Hanuman ki nahi.",
+   "s": 50.48,
+   "e": 56.1,
+   "words": [
+    {
+     "shown": "Valmiki",
+     "spoken": "Valmiki",
+     "key": "valmiki",
+     "spokenKey": "valmiki",
+     "s": 50.48,
+     "e": 51.025
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 51.025,
+     "e": 51.189
+    },
+    {
+     "shown": "mutabik,",
+     "spoken": "mutabik,",
+     "key": "mutabik",
+     "spokenKey": "mutabik",
+     "s": 51.189,
+     "e": 51.68
+    },
+    {
+     "shown": "Lanka",
+     "spoken": "Lanka",
+     "key": "lanka",
+     "spokenKey": "lanka",
+     "s": 52.08,
+     "e": 52.46
+    },
+    {
+     "shown": "sabse",
+     "spoken": "sabse",
+     "key": "sabse",
+     "spokenKey": "sabse",
+     "s": 52.46,
+     "e": 52.893
+    },
+    {
+     "shown": "pehle",
+     "spoken": "pehle",
+     "key": "pehle",
+     "spokenKey": "pehle",
+     "s": 52.893,
+     "e": 53.382
+    },
+    {
+     "shown": "usi",
+     "spoken": "usi",
+     "key": "usi",
+     "spokenKey": "usi",
+     "s": 53.382,
+     "e": 53.598
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 53.598,
+     "e": 53.707
+    },
+    {
+     "shown": "tez",
+     "spoken": "tez",
+     "key": "tez",
+     "spokenKey": "tez",
+     "s": 53.707,
+     "e": 53.978
+    },
+    {
+     "shown": "nazar",
+     "spoken": "nazar",
+     "key": "nazar",
+     "spokenKey": "nazar",
+     "s": 53.978,
+     "e": 54.303
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 54.303,
+     "e": 54.52
+    },
+    {
+     "shown": "dekhi,",
+     "spoken": "dekhi,",
+     "key": "dekhi",
+     "spokenKey": "dekhi",
+     "s": 54.52,
+     "e": 54.9
+    },
+    {
+     "shown": "Hanuman",
+     "spoken": "Hanuman",
+     "key": "hanuman",
+     "spokenKey": "hanuman",
+     "s": 55.27,
+     "e": 55.731
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 55.731,
+     "e": 55.823
+    },
+    {
+     "shown": "nahi.",
+     "spoken": "nahi.",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 55.823,
+     "e": 56.1
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Vanaron ko pehli baar raasta mila. Search ab andhera nahi tha.",
+   "shown": "Vanaron ko pehli baar raasta mila. Search ab andhera nahi tha.",
+   "s": 56.31,
+   "e": 60.32,
+   "words": [
+    {
+     "shown": "Vanaron",
+     "spoken": "Vanaron",
+     "key": "vanaron",
+     "spokenKey": "vanaron",
+     "s": 56.31,
+     "e": 56.792
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 56.792,
+     "e": 56.953
+    },
+    {
+     "shown": "pehli",
+     "spoken": "pehli",
+     "key": "pehli",
+     "spokenKey": "pehli",
+     "s": 56.953,
+     "e": 57.382
+    },
+    {
+     "shown": "baar",
+     "spoken": "baar",
+     "key": "baar",
+     "spokenKey": "baar",
+     "s": 57.382,
+     "e": 57.65
+    },
+    {
+     "shown": "raasta",
+     "spoken": "raasta",
+     "key": "raasta",
+     "spokenKey": "raasta",
+     "s": 57.65,
+     "e": 58.078
+    },
+    {
+     "shown": "mila.",
+     "spoken": "mila.",
+     "key": "mila",
+     "spokenKey": "mila",
+     "s": 58.078,
+     "e": 58.4
+    },
+    {
+     "shown": "Search",
+     "spoken": "Search",
+     "key": "search",
+     "spokenKey": "search",
+     "s": 58.82,
+     "e": 59.088
+    },
+    {
+     "shown": "ab",
+     "spoken": "ab",
+     "key": "ab",
+     "spokenKey": "ab",
+     "s": 59.088,
+     "e": 59.249
+    },
+    {
+     "shown": "andhera",
+     "spoken": "andhera",
+     "key": "andhera",
+     "spokenKey": "andhera",
+     "s": 59.249,
+     "e": 59.784
+    },
+    {
+     "shown": "nahi",
+     "spoken": "nahi",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 59.784,
+     "e": 60.106
+    },
+    {
+     "shown": "tha.",
+     "spoken": "tha.",
+     "key": "tha",
+     "spokenKey": "tha",
+     "s": 60.106,
+     "e": 60.32
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Phir Dhadaam! Sampati ke naye pankh ug aaye.",
+   "shown": "Phir Dhadaam! Sampati ke naye pankh ug aaye.",
+   "s": 60.53,
+   "e": 63.17,
+   "words": [
+    {
+     "shown": "Phir",
+     "spoken": "Phir",
+     "key": "phir",
+     "spokenKey": "phir",
+     "s": 60.53,
+     "e": 60.794
+    },
+    {
+     "shown": "Dhadaam!",
+     "spoken": "Dhadaam!",
+     "key": "dhadaam",
+     "spokenKey": "dhadaam",
+     "s": 60.794,
+     "e": 61.27
+    },
+    {
+     "shown": "Sampati",
+     "spoken": "Sampati",
+     "key": "sampati",
+     "spokenKey": "sampati",
+     "s": 61.51,
+     "e": 61.992
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 61.992,
+     "e": 62.153
+    },
+    {
+     "shown": "naye",
+     "spoken": "naye",
+     "key": "naye",
+     "spokenKey": "naye",
+     "s": 62.153,
+     "e": 62.42
+    },
+    {
+     "shown": "pankh",
+     "spoken": "pankh",
+     "key": "pankh",
+     "spokenKey": "pankh",
+     "s": 62.42,
+     "e": 62.742
+    },
+    {
+     "shown": "ug",
+     "spoken": "ug",
+     "key": "ug",
+     "spokenKey": "ug",
+     "s": 62.742,
+     "e": 62.902
+    },
+    {
+     "shown": "aaye.",
+     "spoken": "aaye.",
+     "key": "aaye",
+     "spokenKey": "aaye",
+     "s": 62.902,
+     "e": 63.17
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Isliye yaad rakhna, Valmiki ke mutabik, jis gidh ne",
+   "shown": "Isliye yaad rakhna, Valmiki ke mutabik, jis gidh ne",
+   "s": 63.38,
+   "e": 67.02,
+   "words": [
+    {
+     "shown": "Isliye",
+     "spoken": "Isliye",
+     "key": "isliye",
+     "spokenKey": "isliye",
+     "s": 63.38,
+     "e": 63.813
+    },
+    {
+     "shown": "yaad",
+     "spoken": "yaad",
+     "key": "yaad",
+     "spokenKey": "yaad",
+     "s": 63.813,
+     "e": 64.083
+    },
+    {
+     "shown": "rakhna,",
+     "spoken": "rakhna,",
+     "key": "rakhna",
+     "spokenKey": "rakhna",
+     "s": 64.083,
+     "e": 64.57
+    },
+    {
+     "shown": "Valmiki",
+     "spoken": "Valmiki",
+     "key": "valmiki",
+     "spokenKey": "valmiki",
+     "s": 64.85,
+     "e": 65.391
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 65.391,
+     "e": 65.553
+    },
+    {
+     "shown": "mutabik,",
+     "spoken": "mutabik,",
+     "key": "mutabik",
+     "spokenKey": "mutabik",
+     "s": 65.553,
+     "e": 66.04
+    },
+    {
+     "shown": "jis",
+     "spoken": "jis",
+     "key": "jis",
+     "spokenKey": "jis",
+     "s": 66.32,
+     "e": 66.52
+    },
+    {
+     "shown": "gidh",
+     "spoken": "gidh",
+     "key": "gidh",
+     "spokenKey": "gidh",
+     "s": 66.52,
+     "e": 66.82
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 66.82,
+     "e": 67.02
+    }
+   ]
+  }
+ ]
+}
