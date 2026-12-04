@@ -42,6 +42,7 @@ export const MOODS = {
   e25: { seed: 3397, mood: "tense" },
   e26: { seed: 3541, mood: "mysterious" },
   e27: { seed: 3689, mood: "tense" },
+  e28: { seed: 3821, mood: "calm" },
 };
 
 const PRESETS = {

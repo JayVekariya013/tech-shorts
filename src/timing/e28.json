@@ -1,0 +1,1358 @@
+{
+ "episode": "e28",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 56.32,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Maut ke devta ko ghar bula liya! Kaun thi woh?",
+   "shown": "Maut ke devta ko ghar bula liya! Kaun thi woh?",
+   "s": 0.11,
+   "e": 2.95,
+   "words": [
+    {
+     "shown": "Maut",
+     "spoken": "Maut",
+     "key": "maut",
+     "spokenKey": "maut",
+     "s": 0.11,
+     "e": 0.378
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 0.378,
+     "e": 0.538
+    },
+    {
+     "shown": "devta",
+     "spoken": "devta",
+     "key": "devta",
+     "spokenKey": "devta",
+     "s": 0.538,
+     "e": 1.02
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 1.02,
+     "e": 1.18
+    },
+    {
+     "shown": "ghar",
+     "spoken": "ghar",
+     "key": "ghar",
+     "spokenKey": "ghar",
+     "s": 1.18,
+     "e": 1.448
+    },
+    {
+     "shown": "bula",
+     "spoken": "bula",
+     "key": "bula",
+     "spokenKey": "bula",
+     "s": 1.448,
+     "e": 1.769
+    },
+    {
+     "shown": "liya!",
+     "spoken": "liya!",
+     "key": "liya",
+     "spokenKey": "liya",
+     "s": 1.769,
+     "e": 2.09
+    },
+    {
+     "shown": "Kaun",
+     "spoken": "Kaun",
+     "key": "kaun",
+     "spokenKey": "kaun",
+     "s": 2.36,
+     "e": 2.628
+    },
+    {
+     "shown": "thi",
+     "spoken": "thi",
+     "key": "thi",
+     "spokenKey": "thi",
+     "s": 2.628,
+     "e": 2.789
+    },
+    {
+     "shown": "woh?",
+     "spoken": "woh?",
+     "key": "woh",
+     "spokenKey": "woh",
+     "s": 2.789,
+     "e": 2.95
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Socho, tum Yamraj ho, jiske naam se saans ruk jaati hai.",
+   "shown": "Socho, tum Yamraj ho, jiske naam se saans ruk jaati hai.",
+   "s": 3.16,
+   "e": 6.73,
+   "words": [
+    {
+     "shown": "Socho,",
+     "spoken": "Socho,",
+     "key": "socho",
+     "spokenKey": "socho",
+     "s": 3.16,
+     "e": 3.51
+    },
+    {
+     "shown": "tum",
+     "spoken": "tum",
+     "key": "tum",
+     "spokenKey": "tum",
+     "s": 3.63,
+     "e": 3.837
+    },
+    {
+     "shown": "Yamraj",
+     "spoken": "Yamraj",
+     "key": "yamraj",
+     "spokenKey": "yamraj",
+     "s": 3.837,
+     "e": 4.304
+    },
+    {
+     "shown": "ho,",
+     "spoken": "ho,",
+     "key": "ho",
+     "spokenKey": "ho",
+     "s": 4.304,
+     "e": 4.46
+    },
+    {
+     "shown": "jiske",
+     "spoken": "jiske",
+     "key": "jiske",
+     "spokenKey": "jiske",
+     "s": 4.8,
+     "e": 5.241
+    },
+    {
+     "shown": "naam",
+     "spoken": "naam",
+     "key": "naam",
+     "spokenKey": "naam",
+     "s": 5.241,
+     "e": 5.517
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 5.517,
+     "e": 5.682
+    },
+    {
+     "shown": "saans",
+     "spoken": "saans",
+     "key": "saans",
+     "spokenKey": "saans",
+     "s": 5.682,
+     "e": 6.013
+    },
+    {
+     "shown": "ruk",
+     "spoken": "ruk",
+     "key": "ruk",
+     "spokenKey": "ruk",
+     "s": 6.013,
+     "e": 6.234
+    },
+    {
+     "shown": "jaati",
+     "spoken": "jaati",
+     "key": "jaati",
+     "spokenKey": "jaati",
+     "s": 6.234,
+     "e": 6.565
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 6.565,
+     "e": 6.73
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Saalon se koi tumhe ghar nahi bulata.",
+   "shown": "Saalon se koi tumhe ghar nahi bulata.",
+   "s": 6.94,
+   "e": 9.31,
+   "words": [
+    {
+     "shown": "Saalon",
+     "spoken": "Saalon",
+     "key": "saalon",
+     "spokenKey": "saalon",
+     "s": 6.94,
+     "e": 7.326
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 7.326,
+     "e": 7.491
+    },
+    {
+     "shown": "koi",
+     "spoken": "koi",
+     "key": "koi",
+     "spokenKey": "koi",
+     "s": 7.491,
+     "e": 7.767
+    },
+    {
+     "shown": "tumhe",
+     "spoken": "tumhe",
+     "key": "tumhe",
+     "spokenKey": "tumhe",
+     "s": 7.767,
+     "e": 8.208
+    },
+    {
+     "shown": "ghar",
+     "spoken": "ghar",
+     "key": "ghar",
+     "spokenKey": "ghar",
+     "s": 8.208,
+     "e": 8.483
+    },
+    {
+     "shown": "nahi",
+     "spoken": "nahi",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 8.483,
+     "e": 8.814
+    },
+    {
+     "shown": "bulata.",
+     "spoken": "bulata.",
+     "key": "bulata",
+     "spokenKey": "bulata",
+     "s": 8.814,
+     "e": 9.31
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Puranon ke anusaar Yamuna unki judwa behen thi, Surya dev ki santaan.",
+   "shown": "Puranon ke anusaar Yamuna unki judwa behen thi, Surya dev ki santaan.",
+   "s": 9.52,
+   "e": 14.19,
+   "words": [
+    {
+     "shown": "Puranon",
+     "spoken": "Puranon",
+     "key": "puranon",
+     "spokenKey": "puranon",
+     "s": 9.52,
+     "e": 10.027
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 10.027,
+     "e": 10.196
+    },
+    {
+     "shown": "anusaar",
+     "spoken": "anusaar",
+     "key": "anusaar",
+     "spokenKey": "anusaar",
+     "s": 10.196,
+     "e": 10.702
+    },
+    {
+     "shown": "Yamuna",
+     "spoken": "Yamuna",
+     "key": "yamuna",
+     "spokenKey": "yamuna",
+     "s": 10.702,
+     "e": 11.209
+    },
+    {
+     "shown": "unki",
+     "spoken": "unki",
+     "key": "unki",
+     "spokenKey": "unki",
+     "s": 11.209,
+     "e": 11.547
+    },
+    {
+     "shown": "judwa",
+     "spoken": "judwa",
+     "key": "judwa",
+     "spokenKey": "judwa",
+     "s": 11.547,
+     "e": 12.053
+    },
+    {
+     "shown": "behen",
+     "spoken": "behen",
+     "key": "behen",
+     "spokenKey": "behen",
+     "s": 12.053,
+     "e": 12.391
+    },
+    {
+     "shown": "thi,",
+     "spoken": "thi,",
+     "key": "thi",
+     "spokenKey": "thi",
+     "s": 12.391,
+     "e": 12.56
+    },
+    {
+     "shown": "Surya",
+     "spoken": "Surya",
+     "key": "surya",
+     "spokenKey": "surya",
+     "s": 12.99,
+     "e": 13.372
+    },
+    {
+     "shown": "dev",
+     "spoken": "dev",
+     "key": "dev",
+     "spokenKey": "dev",
+     "s": 13.372,
+     "e": 13.645
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 13.645,
+     "e": 13.754
+    },
+    {
+     "shown": "santaan.",
+     "spoken": "santaan.",
+     "key": "santaan",
+     "spokenKey": "santaan",
+     "s": 13.754,
+     "e": 14.19
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Woh bulati rahi, Yamraj har baar taal dete.",
+   "shown": "Woh bulati rahi, Yamraj har baar taal dete.",
+   "s": 14.4,
+   "e": 17.2,
+   "words": [
+    {
+     "shown": "Woh",
+     "spoken": "Woh",
+     "key": "woh",
+     "spokenKey": "woh",
+     "s": 14.4,
+     "e": 14.58
+    },
+    {
+     "shown": "bulati",
+     "spoken": "bulati",
+     "key": "bulati",
+     "spokenKey": "bulati",
+     "s": 14.58,
+     "e": 15.06
+    },
+    {
+     "shown": "rahi,",
+     "spoken": "rahi,",
+     "key": "rahi",
+     "spokenKey": "rahi",
+     "s": 15.06,
+     "e": 15.36
+    },
+    {
+     "shown": "Yamraj",
+     "spoken": "Yamraj",
+     "key": "yamraj",
+     "spokenKey": "yamraj",
+     "s": 15.65,
+     "e": 16.115
+    },
+    {
+     "shown": "har",
+     "spoken": "har",
+     "key": "har",
+     "spokenKey": "har",
+     "s": 16.115,
+     "e": 16.322
+    },
+    {
+     "shown": "baar",
+     "spoken": "baar",
+     "key": "baar",
+     "spokenKey": "baar",
+     "s": 16.322,
+     "e": 16.58
+    },
+    {
+     "shown": "taal",
+     "spoken": "taal",
+     "key": "taal",
+     "spokenKey": "taal",
+     "s": 16.58,
+     "e": 16.838
+    },
+    {
+     "shown": "dete.",
+     "spoken": "dete.",
+     "key": "dete",
+     "spokenKey": "dete",
+     "s": 16.838,
+     "e": 17.2
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Phir Kartik ke ujale pakh ki dwitiya ko, woh chal pade.",
+   "shown": "Phir Kartik ke ujale pakh ki dwitiya ko, woh chal pade.",
+   "s": 17.41,
+   "e": 20.91,
+   "words": [
+    {
+     "shown": "Phir",
+     "spoken": "Phir",
+     "key": "phir",
+     "spokenKey": "phir",
+     "s": 17.41,
+     "e": 17.705
+    },
+    {
+     "shown": "Kartik",
+     "spoken": "Kartik",
+     "key": "kartik",
+     "spokenKey": "kartik",
+     "s": 17.705,
+     "e": 18.178
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 18.178,
+     "e": 18.355
+    },
+    {
+     "shown": "ujale",
+     "spoken": "ujale",
+     "key": "ujale",
+     "spokenKey": "ujale",
+     "s": 18.355,
+     "e": 18.828
+    },
+    {
+     "shown": "pakh",
+     "spoken": "pakh",
+     "key": "pakh",
+     "spokenKey": "pakh",
+     "s": 18.828,
+     "e": 19.124
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 19.124,
+     "e": 19.242
+    },
+    {
+     "shown": "dwitiya",
+     "spoken": "dwitiya",
+     "key": "dwitiya",
+     "spokenKey": "dwitiya",
+     "s": 19.242,
+     "e": 19.833
+    },
+    {
+     "shown": "ko,",
+     "spoken": "ko,",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 19.833,
+     "e": 20.01
+    },
+    {
+     "shown": "woh",
+     "spoken": "woh",
+     "key": "woh",
+     "spokenKey": "woh",
+     "s": 20.3,
+     "e": 20.431
+    },
+    {
+     "shown": "chal",
+     "spoken": "chal",
+     "key": "chal",
+     "spokenKey": "chal",
+     "s": 20.431,
+     "e": 20.605
+    },
+    {
+     "shown": "pade.",
+     "spoken": "pade.",
+     "key": "pade",
+     "spokenKey": "pade",
+     "s": 20.605,
+     "e": 20.91
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Yamuna ne diya jalaya, tika lagaya.",
+   "shown": "Yamuna ne diya jalaya, tika lagaya.",
+   "s": 21.12,
+   "e": 23.4,
+   "words": [
+    {
+     "shown": "Yamuna",
+     "spoken": "Yamuna",
+     "key": "yamuna",
+     "spokenKey": "yamuna",
+     "s": 21.12,
+     "e": 21.554
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 21.554,
+     "e": 21.747
+    },
+    {
+     "shown": "diya",
+     "spoken": "diya",
+     "key": "diya",
+     "spokenKey": "diya",
+     "s": 21.747,
+     "e": 22.036
+    },
+    {
+     "shown": "jalaya,",
+     "spoken": "jalaya,",
+     "key": "jalaya",
+     "spokenKey": "jalaya",
+     "s": 22.036,
+     "e": 22.47
+    },
+    {
+     "shown": "tika",
+     "spoken": "tika",
+     "key": "tika",
+     "spokenKey": "tika",
+     "s": 22.78,
+     "e": 23.051
+    },
+    {
+     "shown": "lagaya.",
+     "spoken": "lagaya.",
+     "key": "lagaya",
+     "spokenKey": "lagaya",
+     "s": 23.051,
+     "e": 23.4
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Haath se bana khaana khilaya, pehli baar kisi ne pyaar se.",
+   "shown": "Haath se bana khaana khilaya, pehli baar kisi ne pyaar se.",
+   "s": 23.61,
+   "e": 27.18,
+   "words": [
+    {
+     "shown": "Haath",
+     "spoken": "Haath",
+     "key": "haath",
+     "spokenKey": "haath",
+     "s": 23.61,
+     "e": 23.921
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 23.921,
+     "e": 24.076
+    },
+    {
+     "shown": "bana",
+     "spoken": "bana",
+     "key": "bana",
+     "spokenKey": "bana",
+     "s": 24.076,
+     "e": 24.387
+    },
+    {
+     "shown": "khaana",
+     "spoken": "khaana",
+     "key": "khaana",
+     "spokenKey": "khaana",
+     "s": 24.387,
+     "e": 24.802
+    },
+    {
+     "shown": "khilaya,",
+     "spoken": "khilaya,",
+     "key": "khilaya",
+     "spokenKey": "khilaya",
+     "s": 24.802,
+     "e": 25.32
+    },
+    {
+     "shown": "pehli",
+     "spoken": "pehli",
+     "key": "pehli",
+     "spokenKey": "pehli",
+     "s": 25.65,
+     "e": 26.032
+    },
+    {
+     "shown": "baar",
+     "spoken": "baar",
+     "key": "baar",
+     "spokenKey": "baar",
+     "s": 26.032,
+     "e": 26.272
+    },
+    {
+     "shown": "kisi",
+     "spoken": "kisi",
+     "key": "kisi",
+     "spokenKey": "kisi",
+     "s": 26.272,
+     "e": 26.511
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 26.511,
+     "e": 26.702
+    },
+    {
+     "shown": "pyaar",
+     "spoken": "pyaar",
+     "key": "pyaar",
+     "spokenKey": "pyaar",
+     "s": 26.702,
+     "e": 27.037
+    },
+    {
+     "shown": "se.",
+     "spoken": "se.",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 27.037,
+     "e": 27.18
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Yamraj bole, \"Maango, jo maangna hai.\"",
+   "shown": "Yamraj bole, \"Maango, jo maangna hai.\"",
+   "s": 27.39,
+   "e": 29.93,
+   "words": [
+    {
+     "shown": "Yamraj",
+     "spoken": "Yamraj",
+     "key": "yamraj",
+     "spokenKey": "yamraj",
+     "s": 27.39,
+     "e": 27.666
+    },
+    {
+     "shown": "bole,",
+     "spoken": "bole,",
+     "key": "bole",
+     "spokenKey": "bole",
+     "s": 27.666,
+     "e": 27.88
+    },
+    {
+     "shown": "\"Maango,",
+     "spoken": "\"Maango,",
+     "key": "maango",
+     "spokenKey": "maango",
+     "s": 27.97,
+     "e": 28.29
+    },
+    {
+     "shown": "jo",
+     "spoken": "jo",
+     "key": "jo",
+     "spokenKey": "jo",
+     "s": 28.55,
+     "e": 28.857
+    },
+    {
+     "shown": "maangna",
+     "spoken": "maangna",
+     "key": "maangna",
+     "spokenKey": "maangna",
+     "s": 28.857,
+     "e": 29.7
+    },
+    {
+     "shown": "hai.\"",
+     "spoken": "hai.\"",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 29.7,
+     "e": 29.93
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Bhai Dooj ko aksar Raksha Bandhan samjhte hain, par katha Yamraj-Yamuna ki hai.",
+   "shown": "Bhai Dooj ko aksar Raksha Bandhan samjhte hain, par katha Yamraj-Yamuna ki hai.",
+   "s": 30.14,
+   "e": 35.38,
+   "words": [
+    {
+     "shown": "Bhai",
+     "spoken": "Bhai",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 30.14,
+     "e": 30.502
+    },
+    {
+     "shown": "Dooj",
+     "spoken": "Dooj",
+     "key": "dooj",
+     "spokenKey": "dooj",
+     "s": 30.502,
+     "e": 30.805
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 30.805,
+     "e": 30.986
+    },
+    {
+     "shown": "aksar",
+     "spoken": "aksar",
+     "key": "aksar",
+     "spokenKey": "aksar",
+     "s": 30.986,
+     "e": 31.348
+    },
+    {
+     "shown": "Raksha",
+     "spoken": "Raksha",
+     "key": "raksha",
+     "spokenKey": "raksha",
+     "s": 31.348,
+     "e": 31.771
+    },
+    {
+     "shown": "Bandhan",
+     "spoken": "Bandhan",
+     "key": "bandhan",
+     "spokenKey": "bandhan",
+     "s": 31.771,
+     "e": 32.255
+    },
+    {
+     "shown": "samjhte",
+     "spoken": "samjhte",
+     "key": "samjhte",
+     "spokenKey": "samjhte",
+     "s": 32.255,
+     "e": 32.859
+    },
+    {
+     "shown": "hain,",
+     "spoken": "hain,",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 32.859,
+     "e": 33.04
+    },
+    {
+     "shown": "par",
+     "spoken": "par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 33.45,
+     "e": 33.671
+    },
+    {
+     "shown": "katha",
+     "spoken": "katha",
+     "key": "katha",
+     "spokenKey": "katha",
+     "s": 33.671,
+     "e": 34.057
+    },
+    {
+     "shown": "Yamraj-Yamuna",
+     "spoken": "Yamraj-Yamuna",
+     "key": "yamraj-yamuna",
+     "spokenKey": "yamraj-yamuna",
+     "s": 34.057,
+     "e": 35.104
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 35.104,
+     "e": 35.215
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 35.215,
+     "e": 35.38
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Parampara mein is din Yama ki pooja aur behen ke ghar bhojan ka vidhaan hai.",
+   "shown": "Parampara mein is din Yama ki pooja aur behen ke ghar bhojan ka vidhaan hai.",
+   "s": 35.59,
+   "e": 40.38,
+   "words": [
+    {
+     "shown": "Parampara",
+     "spoken": "Parampara",
+     "key": "parampara",
+     "spokenKey": "parampara",
+     "s": 35.59,
+     "e": 36.346
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 36.346,
+     "e": 36.661
+    },
+    {
+     "shown": "is",
+     "spoken": "is",
+     "key": "is",
+     "spokenKey": "is",
+     "s": 36.661,
+     "e": 36.851
+    },
+    {
+     "shown": "din",
+     "spoken": "din",
+     "key": "din",
+     "spokenKey": "din",
+     "s": 36.851,
+     "e": 37.103
+    },
+    {
+     "shown": "Yama",
+     "spoken": "Yama",
+     "key": "yama",
+     "spokenKey": "yama",
+     "s": 37.103,
+     "e": 37.355
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 37.355,
+     "e": 37.481
+    },
+    {
+     "shown": "pooja",
+     "spoken": "pooja",
+     "key": "pooja",
+     "spokenKey": "pooja",
+     "s": 37.481,
+     "e": 37.922
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 37.922,
+     "e": 38.111
+    },
+    {
+     "shown": "behen",
+     "spoken": "behen",
+     "key": "behen",
+     "spokenKey": "behen",
+     "s": 38.111,
+     "e": 38.489
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 38.489,
+     "e": 38.678
+    },
+    {
+     "shown": "ghar",
+     "spoken": "ghar",
+     "key": "ghar",
+     "spokenKey": "ghar",
+     "s": 38.678,
+     "e": 38.993
+    },
+    {
+     "shown": "bhojan",
+     "spoken": "bhojan",
+     "key": "bhojan",
+     "spokenKey": "bhojan",
+     "s": 38.993,
+     "e": 39.498
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 39.498,
+     "e": 39.687
+    },
+    {
+     "shown": "vidhaan",
+     "spoken": "vidhaan",
+     "key": "vidhaan",
+     "spokenKey": "vidhaan",
+     "s": 39.687,
+     "e": 40.191
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 40.191,
+     "e": 40.38
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Maana jaata hai, Yamuna ke vardaan se tika aur bhojan paane wale bhai ko akaal mrityu ka bhay nahi rehta.",
+   "shown": "Maana jaata hai, Yamuna ke vardaan se tika aur bhojan paane wale bhai ko akaal mrityu ka bhay nahi rehta.",
+   "s": 40.59,
+   "e": 47.87,
+   "words": [
+    {
+     "shown": "Maana",
+     "spoken": "Maana",
+     "key": "maana",
+     "spokenKey": "maana",
+     "s": 40.59,
+     "e": 40.936
+    },
+    {
+     "shown": "jaata",
+     "spoken": "jaata",
+     "key": "jaata",
+     "spokenKey": "jaata",
+     "s": 40.936,
+     "e": 41.282
+    },
+    {
+     "shown": "hai,",
+     "spoken": "hai,",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 41.282,
+     "e": 41.43
+    },
+    {
+     "shown": "Yamuna",
+     "spoken": "Yamuna",
+     "key": "yamuna",
+     "spokenKey": "yamuna",
+     "s": 41.88,
+     "e": 42.403
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 42.403,
+     "e": 42.578
+    },
+    {
+     "shown": "vardaan",
+     "spoken": "vardaan",
+     "key": "vardaan",
+     "spokenKey": "vardaan",
+     "s": 42.578,
+     "e": 43.101
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 43.101,
+     "e": 43.276
+    },
+    {
+     "shown": "tika",
+     "spoken": "tika",
+     "key": "tika",
+     "spokenKey": "tika",
+     "s": 43.276,
+     "e": 43.683
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 43.683,
+     "e": 43.857
+    },
+    {
+     "shown": "bhojan",
+     "spoken": "bhojan",
+     "key": "bhojan",
+     "spokenKey": "bhojan",
+     "s": 43.857,
+     "e": 44.323
+    },
+    {
+     "shown": "paane",
+     "spoken": "paane",
+     "key": "paane",
+     "spokenKey": "paane",
+     "s": 44.323,
+     "e": 44.73
+    },
+    {
+     "shown": "wale",
+     "spoken": "wale",
+     "key": "wale",
+     "spokenKey": "wale",
+     "s": 44.73,
+     "e": 45.137
+    },
+    {
+     "shown": "bhai",
+     "spoken": "bhai",
+     "key": "bhai",
+     "spokenKey": "bhai",
+     "s": 45.137,
+     "e": 45.486
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 45.486,
+     "e": 45.66
+    },
+    {
+     "shown": "akaal",
+     "spoken": "akaal",
+     "key": "akaal",
+     "spokenKey": "akaal",
+     "s": 45.66,
+     "e": 46.009
+    },
+    {
+     "shown": "mrityu",
+     "spoken": "mrityu",
+     "key": "mrityu",
+     "spokenKey": "mrityu",
+     "s": 46.009,
+     "e": 46.474
+    },
+    {
+     "shown": "ka",
+     "spoken": "ka",
+     "key": "ka",
+     "spokenKey": "ka",
+     "s": 46.474,
+     "e": 46.649
+    },
+    {
+     "shown": "bhay",
+     "spoken": "bhay",
+     "key": "bhay",
+     "spokenKey": "bhay",
+     "s": 46.649,
+     "e": 46.998
+    },
+    {
+     "shown": "nahi",
+     "spoken": "nahi",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 46.998,
+     "e": 47.347
+    },
+    {
+     "shown": "rehta.",
+     "spoken": "rehta.",
+     "key": "rehta",
+     "spokenKey": "rehta",
+     "s": 47.347,
+     "e": 47.87
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Isi wajah se ise Yama Dwitiya bhi kehte hain.",
+   "shown": "Isi wajah se ise Yama Dwitiya bhi kehte hain.",
+   "s": 48.08,
+   "e": 51.11,
+   "words": [
+    {
+     "shown": "Isi",
+     "spoken": "Isi",
+     "key": "isi",
+     "spokenKey": "isi",
+     "s": 48.08,
+     "e": 48.332
+    },
+    {
+     "shown": "wajah",
+     "spoken": "wajah",
+     "key": "wajah",
+     "spokenKey": "wajah",
+     "s": 48.332,
+     "e": 48.711
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 48.711,
+     "e": 48.901
+    },
+    {
+     "shown": "ise",
+     "spoken": "ise",
+     "key": "ise",
+     "spokenKey": "ise",
+     "s": 48.901,
+     "e": 49.216
+    },
+    {
+     "shown": "Yama",
+     "spoken": "Yama",
+     "key": "yama",
+     "spokenKey": "yama",
+     "s": 49.216,
+     "e": 49.469
+    },
+    {
+     "shown": "Dwitiya",
+     "spoken": "Dwitiya",
+     "key": "dwitiya",
+     "spokenKey": "dwitiya",
+     "s": 49.469,
+     "e": 50.1
+    },
+    {
+     "shown": "bhi",
+     "spoken": "bhi",
+     "key": "bhi",
+     "spokenKey": "bhi",
+     "s": 50.1,
+     "e": 50.352
+    },
+    {
+     "shown": "kehte",
+     "spoken": "kehte",
+     "key": "kehte",
+     "spokenKey": "kehte",
+     "s": 50.352,
+     "e": 50.921
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 50.921,
+     "e": 51.11
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Aaj bhi har tika mein wahi vardaan zinda hai, aur Yamuna wahi thi, jisne",
+   "shown": "Aaj bhi har tika mein wahi vardaan zinda hai, aur Yamuna wahi thi, jisne",
+   "s": 51.32,
+   "e": 55.96,
+   "words": [
+    {
+     "shown": "Aaj",
+     "spoken": "Aaj",
+     "key": "aaj",
+     "spokenKey": "aaj",
+     "s": 51.32,
+     "e": 51.548
+    },
+    {
+     "shown": "bhi",
+     "spoken": "bhi",
+     "key": "bhi",
+     "spokenKey": "bhi",
+     "s": 51.548,
+     "e": 51.777
+    },
+    {
+     "shown": "har",
+     "spoken": "har",
+     "key": "har",
+     "spokenKey": "har",
+     "s": 51.777,
+     "e": 52.005
+    },
+    {
+     "shown": "tika",
+     "spoken": "tika",
+     "key": "tika",
+     "spokenKey": "tika",
+     "s": 52.005,
+     "e": 52.405
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 52.405,
+     "e": 52.69
+    },
+    {
+     "shown": "wahi",
+     "spoken": "wahi",
+     "key": "wahi",
+     "spokenKey": "wahi",
+     "s": 52.69,
+     "e": 52.975
+    },
+    {
+     "shown": "vardaan",
+     "spoken": "vardaan",
+     "key": "vardaan",
+     "spokenKey": "vardaan",
+     "s": 52.975,
+     "e": 53.489
+    },
+    {
+     "shown": "zinda",
+     "spoken": "zinda",
+     "key": "zinda",
+     "spokenKey": "zinda",
+     "s": 53.489,
+     "e": 53.889
+    },
+    {
+     "shown": "hai,",
+     "spoken": "hai,",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 53.889,
+     "e": 54.06
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 54.46,
+     "e": 54.621
+    },
+    {
+     "shown": "Yamuna",
+     "spoken": "Yamuna",
+     "key": "yamuna",
+     "spokenKey": "yamuna",
+     "s": 54.621,
+     "e": 55.103
+    },
+    {
+     "shown": "wahi",
+     "spoken": "wahi",
+     "key": "wahi",
+     "spokenKey": "wahi",
+     "s": 55.103,
+     "e": 55.371
+    },
+    {
+     "shown": "thi,",
+     "spoken": "thi,",
+     "key": "thi",
+     "spokenKey": "thi",
+     "s": 55.371,
+     "e": 55.531
+    },
+    {
+     "shown": "jisne",
+     "spoken": "jisne",
+     "key": "jisne",
+     "spokenKey": "jisne",
+     "s": 55.531,
+     "e": 55.96
+    }
+   ]
+  }
+ ]
+}
