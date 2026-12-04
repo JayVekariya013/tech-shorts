@@ -1,0 +1,1327 @@
+{
+ "episode": "e29",
+ "voice": "hm_omega",
+ "speed": 1.08,
+ "duration": 59.17,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ek kamal kam pad gaya, aur Ram ne apni aankh nikalni chahi. Kyun?",
+   "shown": "Ek kamal kam pad gaya, aur Ram ne apni aankh nikalni chahi. Kyun?",
+   "s": 0.11,
+   "e": 4.37,
+   "words": [
+    {
+     "shown": "Ek",
+     "spoken": "Ek",
+     "key": "ek",
+     "spokenKey": "ek",
+     "s": 0.11,
+     "e": 0.304
+    },
+    {
+     "shown": "kamal",
+     "spoken": "kamal",
+     "key": "kamal",
+     "spokenKey": "kamal",
+     "s": 0.304,
+     "e": 0.594
+    },
+    {
+     "shown": "kam",
+     "spoken": "kam",
+     "key": "kam",
+     "spokenKey": "kam",
+     "s": 0.594,
+     "e": 0.788
+    },
+    {
+     "shown": "pad",
+     "spoken": "pad",
+     "key": "pad",
+     "spokenKey": "pad",
+     "s": 0.788,
+     "e": 1.03
+    },
+    {
+     "shown": "gaya,",
+     "spoken": "gaya,",
+     "key": "gaya",
+     "spokenKey": "gaya",
+     "s": 1.03,
+     "e": 1.32
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 1.71,
+     "e": 1.883
+    },
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 1.883,
+     "e": 2.173
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 2.173,
+     "e": 2.404
+    },
+    {
+     "shown": "apni",
+     "spoken": "apni",
+     "key": "apni",
+     "spokenKey": "apni",
+     "s": 2.404,
+     "e": 2.751
+    },
+    {
+     "shown": "aankh",
+     "spoken": "aankh",
+     "key": "aankh",
+     "spokenKey": "aankh",
+     "s": 2.751,
+     "e": 3.098
+    },
+    {
+     "shown": "nikalni",
+     "spoken": "nikalni",
+     "key": "nikalni",
+     "spokenKey": "nikalni",
+     "s": 3.098,
+     "e": 3.676
+    },
+    {
+     "shown": "chahi.",
+     "spoken": "chahi.",
+     "key": "chahi",
+     "spokenKey": "chahi",
+     "s": 3.676,
+     "e": 4.023
+    },
+    {
+     "shown": "Kyun?",
+     "spoken": "Kyun?",
+     "key": "kyun",
+     "spokenKey": "kyun",
+     "s": 4.023,
+     "e": 4.37
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Socho, samudra kinare ho tum, kal Ravan se yuddh hai.",
+   "shown": "Socho, samudra kinare ho tum, kal Ravan se yuddh hai.",
+   "s": 4.58,
+   "e": 7.87,
+   "words": [
+    {
+     "shown": "Socho,",
+     "spoken": "Socho,",
+     "key": "socho",
+     "spokenKey": "socho",
+     "s": 4.58,
+     "e": 4.91
+    },
+    {
+     "shown": "samudra",
+     "spoken": "samudra",
+     "key": "samudra",
+     "spokenKey": "samudra",
+     "s": 5.04,
+     "e": 5.477
+    },
+    {
+     "shown": "kinare",
+     "spoken": "kinare",
+     "key": "kinare",
+     "spokenKey": "kinare",
+     "s": 5.477,
+     "e": 5.968
+    },
+    {
+     "shown": "ho",
+     "spoken": "ho",
+     "key": "ho",
+     "spokenKey": "ho",
+     "s": 5.968,
+     "e": 6.132
+    },
+    {
+     "shown": "tum,",
+     "spoken": "tum,",
+     "key": "tum",
+     "spokenKey": "tum",
+     "s": 6.132,
+     "e": 6.35
+    },
+    {
+     "shown": "kal",
+     "spoken": "kal",
+     "key": "kal",
+     "spokenKey": "kal",
+     "s": 6.69,
+     "e": 6.895
+    },
+    {
+     "shown": "Ravan",
+     "spoken": "Ravan",
+     "key": "ravan",
+     "spokenKey": "ravan",
+     "s": 6.895,
+     "e": 7.254
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 7.254,
+     "e": 7.408
+    },
+    {
+     "shown": "yuddh",
+     "spoken": "yuddh",
+     "key": "yuddh",
+     "spokenKey": "yuddh",
+     "s": 7.408,
+     "e": 7.716
+    },
+    {
+     "shown": "hai.",
+     "spoken": "hai.",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 7.716,
+     "e": 7.87
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Saamne ek sau aath neel kamal, Durga puja ki aakhri raat.",
+   "shown": "Saamne 108 neel kamal, Durga puja ki aakhri raat.",
+   "s": 8.08,
+   "e": 11.87,
+   "words": [
+    {
+     "shown": "Saamne",
+     "spoken": "Saamne",
+     "key": "saamne",
+     "spokenKey": "saamne",
+     "s": 8.08,
+     "e": 8.574
+    },
+    {
+     "shown": "108",
+     "spoken": "ek sau aath",
+     "key": "108",
+     "spokenKey": "eksauaath",
+     "s": 8.574,
+     "e": 9.287
+    },
+    {
+     "shown": "neel",
+     "spoken": "neel",
+     "key": "neel",
+     "spokenKey": "neel",
+     "s": 9.287,
+     "e": 9.561
+    },
+    {
+     "shown": "kamal,",
+     "spoken": "kamal,",
+     "key": "kamal",
+     "spokenKey": "kamal",
+     "s": 9.561,
+     "e": 9.89
+    },
+    {
+     "shown": "Durga",
+     "spoken": "Durga",
+     "key": "durga",
+     "spokenKey": "durga",
+     "s": 10.22,
+     "e": 10.618
+    },
+    {
+     "shown": "puja",
+     "spoken": "puja",
+     "key": "puja",
+     "spokenKey": "puja",
+     "s": 10.618,
+     "e": 11.017
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 11.017,
+     "e": 11.13
+    },
+    {
+     "shown": "aakhri",
+     "spoken": "aakhri",
+     "key": "aakhri",
+     "spokenKey": "aakhri",
+     "s": 11.13,
+     "e": 11.586
+    },
+    {
+     "shown": "raat.",
+     "spoken": "raat.",
+     "key": "raat",
+     "spokenKey": "raat",
+     "s": 11.586,
+     "e": 11.87
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Krittivasi Ramayan ke mutabik, Ram ek-ek kamal chadhate gaye.",
+   "shown": "Krittivasi Ramayan ke mutabik, Ram ek-ek kamal chadhate gaye.",
+   "s": 12.08,
+   "e": 16.36,
+   "words": [
+    {
+     "shown": "Krittivasi",
+     "spoken": "Krittivasi",
+     "key": "krittivasi",
+     "spokenKey": "krittivasi",
+     "s": 12.08,
+     "e": 12.841
+    },
+    {
+     "shown": "Ramayan",
+     "spoken": "Ramayan",
+     "key": "ramayan",
+     "spokenKey": "ramayan",
+     "s": 12.841,
+     "e": 13.427
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 13.427,
+     "e": 13.603
+    },
+    {
+     "shown": "mutabik,",
+     "spoken": "mutabik,",
+     "key": "mutabik",
+     "spokenKey": "mutabik",
+     "s": 13.603,
+     "e": 14.13
+    },
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 14.55,
+     "e": 14.809
+    },
+    {
+     "shown": "ek-ek",
+     "spoken": "ek-ek",
+     "key": "ek-ek",
+     "spokenKey": "ek-ek",
+     "s": 14.809,
+     "e": 15.222
+    },
+    {
+     "shown": "kamal",
+     "spoken": "kamal",
+     "key": "kamal",
+     "spokenKey": "kamal",
+     "s": 15.222,
+     "e": 15.533
+    },
+    {
+     "shown": "chadhate",
+     "spoken": "chadhate",
+     "key": "chadhate",
+     "spokenKey": "chadhate",
+     "s": 15.533,
+     "e": 16.101
+    },
+    {
+     "shown": "gaye.",
+     "spoken": "gaye.",
+     "key": "gaye",
+     "spokenKey": "gaye",
+     "s": 16.101,
+     "e": 16.36
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "ek sau saat ho gaye... aur thaali khaali!",
+   "shown": "107 ho gaye... aur thaali khaali!",
+   "s": 16.57,
+   "e": 19,
+   "words": [
+    {
+     "shown": "107",
+     "spoken": "ek sau saat",
+     "key": "107",
+     "spokenKey": "eksausaat",
+     "s": 16.57,
+     "e": 17.164
+    },
+    {
+     "shown": "ho",
+     "spoken": "ho",
+     "key": "ho",
+     "spokenKey": "ho",
+     "s": 17.164,
+     "e": 17.301
+    },
+    {
+     "shown": "gaye...",
+     "spoken": "gaye...",
+     "key": "gaye",
+     "spokenKey": "gaye",
+     "s": 17.301,
+     "e": 17.53
+    },
+    {
+     "shown": "aur",
+     "spoken": "aur",
+     "key": "aur",
+     "spokenKey": "aur",
+     "s": 17.7,
+     "e": 17.944
+    },
+    {
+     "shown": "thaali",
+     "spoken": "thaali",
+     "key": "thaali",
+     "spokenKey": "thaali",
+     "s": 17.944,
+     "e": 18.512
+    },
+    {
+     "shown": "khaali!",
+     "spoken": "khaali!",
+     "key": "khaali",
+     "spokenKey": "khaali",
+     "s": 18.512,
+     "e": 19
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Lok katha kehti hai, Devi ne ek kamal chhupa liya tha.",
+   "shown": "Lok katha kehti hai, Devi ne ek kamal chhupa liya tha.",
+   "s": 19.21,
+   "e": 22.54,
+   "words": [
+    {
+     "shown": "Lok",
+     "spoken": "Lok",
+     "key": "lok",
+     "spokenKey": "lok",
+     "s": 19.21,
+     "e": 19.464
+    },
+    {
+     "shown": "katha",
+     "spoken": "katha",
+     "key": "katha",
+     "spokenKey": "katha",
+     "s": 19.464,
+     "e": 19.82
+    },
+    {
+     "shown": "kehti",
+     "spoken": "kehti",
+     "key": "kehti",
+     "spokenKey": "kehti",
+     "s": 19.82,
+     "e": 20.227
+    },
+    {
+     "shown": "hai,",
+     "spoken": "hai,",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 20.227,
+     "e": 20.38
+    },
+    {
+     "shown": "Devi",
+     "spoken": "Devi",
+     "key": "devi",
+     "spokenKey": "devi",
+     "s": 20.7,
+     "e": 20.998
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 20.998,
+     "e": 21.197
+    },
+    {
+     "shown": "ek",
+     "spoken": "ek",
+     "key": "ek",
+     "spokenKey": "ek",
+     "s": 21.197,
+     "e": 21.396
+    },
+    {
+     "shown": "kamal",
+     "spoken": "kamal",
+     "key": "kamal",
+     "spokenKey": "kamal",
+     "s": 21.396,
+     "e": 21.695
+    },
+    {
+     "shown": "chhupa",
+     "spoken": "chhupa",
+     "key": "chhupa",
+     "spokenKey": "chhupa",
+     "s": 21.695,
+     "e": 22.043
+    },
+    {
+     "shown": "liya",
+     "spoken": "liya",
+     "key": "liya",
+     "spokenKey": "liya",
+     "s": 22.043,
+     "e": 22.341
+    },
+    {
+     "shown": "tha.",
+     "spoken": "tha.",
+     "key": "tha",
+     "spokenKey": "tha",
+     "s": 22.341,
+     "e": 22.54
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Ram bole, mujhe kamal-nayan kehte hain, meri aankh hi chadha dunga.",
+   "shown": "Ram bole, mujhe kamal-nayan kehte hain, meri aankh hi chadha dunga.",
+   "s": 22.75,
+   "e": 27,
+   "words": [
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 22.75,
+     "e": 23.042
+    },
+    {
+     "shown": "bole,",
+     "spoken": "bole,",
+     "key": "bole",
+     "spokenKey": "bole",
+     "s": 23.042,
+     "e": 23.45
+    },
+    {
+     "shown": "mujhe",
+     "spoken": "mujhe",
+     "key": "mujhe",
+     "spokenKey": "mujhe",
+     "s": 23.71,
+     "e": 24.003
+    },
+    {
+     "shown": "kamal-nayan",
+     "spoken": "kamal-nayan",
+     "key": "kamal-nayan",
+     "spokenKey": "kamal-nayan",
+     "s": 24.003,
+     "e": 24.588
+    },
+    {
+     "shown": "kehte",
+     "spoken": "kehte",
+     "key": "kehte",
+     "spokenKey": "kehte",
+     "s": 24.588,
+     "e": 24.965
+    },
+    {
+     "shown": "hain,",
+     "spoken": "hain,",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 24.965,
+     "e": 25.09
+    },
+    {
+     "shown": "meri",
+     "spoken": "meri",
+     "key": "meri",
+     "spokenKey": "meri",
+     "s": 25.48,
+     "e": 25.774
+    },
+    {
+     "shown": "aankh",
+     "spoken": "aankh",
+     "key": "aankh",
+     "spokenKey": "aankh",
+     "s": 25.774,
+     "e": 26.068
+    },
+    {
+     "shown": "hi",
+     "spoken": "hi",
+     "key": "hi",
+     "spokenKey": "hi",
+     "s": 26.068,
+     "e": 26.215
+    },
+    {
+     "shown": "chadha",
+     "spoken": "chadha",
+     "key": "chadha",
+     "spokenKey": "chadha",
+     "s": 26.215,
+     "e": 26.608
+    },
+    {
+     "shown": "dunga.",
+     "spoken": "dunga.",
+     "key": "dunga",
+     "spokenKey": "dunga",
+     "s": 26.608,
+     "e": 27
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Whoosh! Baan aankh ke paas pahuncha.",
+   "shown": "Whoosh! Baan aankh ke paas pahuncha.",
+   "s": 27.21,
+   "e": 29.4,
+   "words": [
+    {
+     "shown": "Whoosh!",
+     "spoken": "Whoosh!",
+     "key": "whoosh",
+     "spokenKey": "whoosh",
+     "s": 27.21,
+     "e": 27.61
+    },
+    {
+     "shown": "Baan",
+     "spoken": "Baan",
+     "key": "baan",
+     "spokenKey": "baan",
+     "s": 27.73,
+     "e": 28.018
+    },
+    {
+     "shown": "aankh",
+     "spoken": "aankh",
+     "key": "aankh",
+     "spokenKey": "aankh",
+     "s": 28.018,
+     "e": 28.363
+    },
+    {
+     "shown": "ke",
+     "spoken": "ke",
+     "key": "ke",
+     "spokenKey": "ke",
+     "s": 28.363,
+     "e": 28.536
+    },
+    {
+     "shown": "paas",
+     "spoken": "paas",
+     "key": "paas",
+     "spokenKey": "paas",
+     "s": 28.536,
+     "e": 28.824
+    },
+    {
+     "shown": "pahuncha.",
+     "spoken": "pahuncha.",
+     "key": "pahuncha",
+     "spokenKey": "pahuncha",
+     "s": 28.824,
+     "e": 29.4
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Tabhi Devi ne haath rok liya.",
+   "shown": "Tabhi Devi ne haath rok liya.",
+   "s": 29.61,
+   "e": 31.54,
+   "words": [
+    {
+     "shown": "Tabhi",
+     "spoken": "Tabhi",
+     "key": "tabhi",
+     "spokenKey": "tabhi",
+     "s": 29.61,
+     "e": 29.961
+    },
+    {
+     "shown": "Devi",
+     "spoken": "Devi",
+     "key": "devi",
+     "spokenKey": "devi",
+     "s": 29.961,
+     "e": 30.312
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 30.312,
+     "e": 30.546
+    },
+    {
+     "shown": "haath",
+     "spoken": "haath",
+     "key": "haath",
+     "spokenKey": "haath",
+     "s": 30.546,
+     "e": 30.897
+    },
+    {
+     "shown": "rok",
+     "spoken": "rok",
+     "key": "rok",
+     "spokenKey": "rok",
+     "s": 30.897,
+     "e": 31.189
+    },
+    {
+     "shown": "liya.",
+     "spoken": "liya.",
+     "key": "liya",
+     "spokenKey": "liya",
+     "s": 31.189,
+     "e": 31.54
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Par yahan sab galat samajhte hain.",
+   "shown": "Par yahan sab galat samajhte hain.",
+   "s": 31.75,
+   "e": 33.68,
+   "words": [
+    {
+     "shown": "Par",
+     "spoken": "Par",
+     "key": "par",
+     "spokenKey": "par",
+     "s": 31.75,
+     "e": 31.984
+    },
+    {
+     "shown": "yahan",
+     "spoken": "yahan",
+     "key": "yahan",
+     "spokenKey": "yahan",
+     "s": 31.984,
+     "e": 32.335
+    },
+    {
+     "shown": "sab",
+     "spoken": "sab",
+     "key": "sab",
+     "spokenKey": "sab",
+     "s": 32.335,
+     "e": 32.569
+    },
+    {
+     "shown": "galat",
+     "spoken": "galat",
+     "key": "galat",
+     "spokenKey": "galat",
+     "s": 32.569,
+     "e": 32.92
+    },
+    {
+     "shown": "samajhte",
+     "spoken": "samajhte",
+     "key": "samajhte",
+     "spokenKey": "samajhte",
+     "s": 32.92,
+     "e": 33.505
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 33.505,
+     "e": 33.68
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Valmiki Ramayan mein ye Durga puja hai hi nahi; wahan Agastya Aditya Hridayam sikhate hain.",
+   "shown": "Valmiki Ramayan mein ye Durga puja hai hi nahi; wahan Agastya Aditya Hridayam sikhate hain.",
+   "s": 33.89,
+   "e": 39.81,
+   "words": [
+    {
+     "shown": "Valmiki",
+     "spoken": "Valmiki",
+     "key": "valmiki",
+     "spokenKey": "valmiki",
+     "s": 33.89,
+     "e": 34.42
+    },
+    {
+     "shown": "Ramayan",
+     "spoken": "Ramayan",
+     "key": "ramayan",
+     "spokenKey": "ramayan",
+     "s": 34.42,
+     "e": 34.949
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 34.949,
+     "e": 35.214
+    },
+    {
+     "shown": "ye",
+     "spoken": "ye",
+     "key": "ye",
+     "spokenKey": "ye",
+     "s": 35.214,
+     "e": 35.373
+    },
+    {
+     "shown": "Durga",
+     "spoken": "Durga",
+     "key": "durga",
+     "spokenKey": "durga",
+     "s": 35.373,
+     "e": 35.744
+    },
+    {
+     "shown": "puja",
+     "spoken": "puja",
+     "key": "puja",
+     "spokenKey": "puja",
+     "s": 35.744,
+     "e": 36.114
+    },
+    {
+     "shown": "hai",
+     "spoken": "hai",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 36.114,
+     "e": 36.273
+    },
+    {
+     "shown": "hi",
+     "spoken": "hi",
+     "key": "hi",
+     "spokenKey": "hi",
+     "s": 36.273,
+     "e": 36.432
+    },
+    {
+     "shown": "nahi;",
+     "spoken": "nahi;",
+     "key": "nahi",
+     "spokenKey": "nahi",
+     "s": 36.432,
+     "e": 36.75
+    },
+    {
+     "shown": "wahan",
+     "spoken": "wahan",
+     "key": "wahan",
+     "spokenKey": "wahan",
+     "s": 37.18,
+     "e": 37.516
+    },
+    {
+     "shown": "Agastya",
+     "spoken": "Agastya",
+     "key": "agastya",
+     "spokenKey": "agastya",
+     "s": 37.516,
+     "e": 38.019
+    },
+    {
+     "shown": "Aditya",
+     "spoken": "Aditya",
+     "key": "aditya",
+     "spokenKey": "aditya",
+     "s": 38.019,
+     "e": 38.523
+    },
+    {
+     "shown": "Hridayam",
+     "spoken": "Hridayam",
+     "key": "hridayam",
+     "spokenKey": "hridayam",
+     "s": 38.523,
+     "e": 39.083
+    },
+    {
+     "shown": "sikhate",
+     "spoken": "sikhate",
+     "key": "sikhate",
+     "spokenKey": "sikhate",
+     "s": 39.083,
+     "e": 39.642
+    },
+    {
+     "shown": "hain.",
+     "spoken": "hain.",
+     "key": "hain",
+     "spokenKey": "hain",
+     "s": 39.642,
+     "e": 39.81
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "pandrahvi sadi ki Krittivasi Ramayan se mashhoor; jagane ki katha kuch Puranon mein.",
+   "shown": "15th century ki Krittivasi Ramayan se mashhoor; jagane ki katha kuch Puranon mein.",
+   "s": 40.02,
+   "e": 45.62,
+   "words": [
+    {
+     "shown": "15th century",
+     "spoken": "pandrahvi sadi",
+     "key": "15thcentury",
+     "spokenKey": "pandrahvisadi",
+     "s": 40.02,
+     "e": 41.133
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 41.133,
+     "e": 41.256
+    },
+    {
+     "shown": "Krittivasi",
+     "spoken": "Krittivasi",
+     "key": "krittivasi",
+     "spokenKey": "krittivasi",
+     "s": 41.256,
+     "e": 42.06
+    },
+    {
+     "shown": "Ramayan",
+     "spoken": "Ramayan",
+     "key": "ramayan",
+     "spokenKey": "ramayan",
+     "s": 42.06,
+     "e": 42.678
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 42.678,
+     "e": 42.864
+    },
+    {
+     "shown": "mashhoor;",
+     "spoken": "mashhoor;",
+     "key": "mashhoor",
+     "spokenKey": "mashhoor",
+     "s": 42.864,
+     "e": 43.42
+    },
+    {
+     "shown": "jagane",
+     "spoken": "jagane",
+     "key": "jagane",
+     "spokenKey": "jagane",
+     "s": 43.86,
+     "e": 44.288
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 44.288,
+     "e": 44.383
+    },
+    {
+     "shown": "katha",
+     "spoken": "katha",
+     "key": "katha",
+     "spokenKey": "katha",
+     "s": 44.383,
+     "e": 44.716
+    },
+    {
+     "shown": "kuch",
+     "spoken": "kuch",
+     "key": "kuch",
+     "spokenKey": "kuch",
+     "s": 44.716,
+     "e": 44.954
+    },
+    {
+     "shown": "Puranon",
+     "spoken": "Puranon",
+     "key": "puranon",
+     "spokenKey": "puranon",
+     "s": 44.954,
+     "e": 45.382
+    },
+    {
+     "shown": "mein.",
+     "spoken": "mein.",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 45.382,
+     "e": 45.62
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Navratri to pehle se Chaitra, vasant mein hoti thi.",
+   "shown": "Navratri to pehle se Chaitra, vasant mein hoti thi.",
+   "s": 45.83,
+   "e": 49.09,
+   "words": [
+    {
+     "shown": "Navratri",
+     "spoken": "Navratri",
+     "key": "navratri",
+     "spokenKey": "navratri",
+     "s": 45.83,
+     "e": 46.422
+    },
+    {
+     "shown": "to",
+     "spoken": "to",
+     "key": "to",
+     "spokenKey": "to",
+     "s": 46.422,
+     "e": 46.637
+    },
+    {
+     "shown": "pehle",
+     "spoken": "pehle",
+     "key": "pehle",
+     "spokenKey": "pehle",
+     "s": 46.637,
+     "e": 47.122
+    },
+    {
+     "shown": "se",
+     "spoken": "se",
+     "key": "se",
+     "spokenKey": "se",
+     "s": 47.122,
+     "e": 47.283
+    },
+    {
+     "shown": "Chaitra,",
+     "spoken": "Chaitra,",
+     "key": "chaitra",
+     "spokenKey": "chaitra",
+     "s": 47.283,
+     "e": 47.66
+    },
+    {
+     "shown": "vasant",
+     "spoken": "vasant",
+     "key": "vasant",
+     "spokenKey": "vasant",
+     "s": 47.96,
+     "e": 48.337
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 48.337,
+     "e": 48.606
+    },
+    {
+     "shown": "hoti",
+     "spoken": "hoti",
+     "key": "hoti",
+     "spokenKey": "hoti",
+     "s": 48.606,
+     "e": 48.929
+    },
+    {
+     "shown": "thi.",
+     "spoken": "thi.",
+     "key": "thi",
+     "spokenKey": "thi",
+     "s": 48.929,
+     "e": 49.09
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Ram ne Devi ko autumn mein jagaya, yahi Akal Bodhan, yaani bewaqt jagana.",
+   "shown": "Ram ne Devi ko autumn mein jagaya, yahi Akal Bodhan, yaani bewaqt jagana.",
+   "s": 49.3,
+   "e": 54.31,
+   "words": [
+    {
+     "shown": "Ram",
+     "spoken": "Ram",
+     "key": "ram",
+     "spokenKey": "ram",
+     "s": 49.3,
+     "e": 49.558
+    },
+    {
+     "shown": "ne",
+     "spoken": "ne",
+     "key": "ne",
+     "spokenKey": "ne",
+     "s": 49.558,
+     "e": 49.765
+    },
+    {
+     "shown": "Devi",
+     "spoken": "Devi",
+     "key": "devi",
+     "spokenKey": "devi",
+     "s": 49.765,
+     "e": 50.074
+    },
+    {
+     "shown": "ko",
+     "spoken": "ko",
+     "key": "ko",
+     "spokenKey": "ko",
+     "s": 50.074,
+     "e": 50.229
+    },
+    {
+     "shown": "autumn",
+     "spoken": "autumn",
+     "key": "autumn",
+     "spokenKey": "autumn",
+     "s": 50.229,
+     "e": 50.487
+    },
+    {
+     "shown": "mein",
+     "spoken": "mein",
+     "key": "mein",
+     "spokenKey": "mein",
+     "s": 50.487,
+     "e": 50.745
+    },
+    {
+     "shown": "jagaya,",
+     "spoken": "jagaya,",
+     "key": "jagaya",
+     "spokenKey": "jagaya",
+     "s": 50.745,
+     "e": 51.21
+    },
+    {
+     "shown": "yahi",
+     "spoken": "yahi",
+     "key": "yahi",
+     "spokenKey": "yahi",
+     "s": 51.63,
+     "e": 51.927
+    },
+    {
+     "shown": "Akal",
+     "spoken": "Akal",
+     "key": "akal",
+     "spokenKey": "akal",
+     "s": 51.927,
+     "e": 52.284
+    },
+    {
+     "shown": "Bodhan,",
+     "spoken": "Bodhan,",
+     "key": "bodhan",
+     "spokenKey": "bodhan",
+     "s": 52.284,
+     "e": 52.76
+    },
+    {
+     "shown": "yaani",
+     "spoken": "yaani",
+     "key": "yaani",
+     "spokenKey": "yaani",
+     "s": 53.07,
+     "e": 53.393
+    },
+    {
+     "shown": "bewaqt",
+     "spoken": "bewaqt",
+     "key": "bewaqt",
+     "spokenKey": "bewaqt",
+     "s": 53.393,
+     "e": 53.825
+    },
+    {
+     "shown": "jagana.",
+     "spoken": "jagana.",
+     "key": "jagana",
+     "spokenKey": "jagana",
+     "s": 53.825,
+     "e": 54.31
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Bengal ki Sharadiya Durga Puja ki sabse mashhoor katha yahi hai, jab",
+   "shown": "Bengal ki Sharadiya Durga Puja ki sabse mashhoor katha yahi hai, jab",
+   "s": 54.52,
+   "e": 58.81,
+   "words": [
+    {
+     "shown": "Bengal",
+     "spoken": "Bengal",
+     "key": "bengal",
+     "spokenKey": "bengal",
+     "s": 54.52,
+     "e": 54.972
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 54.972,
+     "e": 55.085
+    },
+    {
+     "shown": "Sharadiya",
+     "spoken": "Sharadiya",
+     "key": "sharadiya",
+     "spokenKey": "sharadiya",
+     "s": 55.085,
+     "e": 55.649
+    },
+    {
+     "shown": "Durga",
+     "spoken": "Durga",
+     "key": "durga",
+     "spokenKey": "durga",
+     "s": 55.649,
+     "e": 56.045
+    },
+    {
+     "shown": "Puja",
+     "spoken": "Puja",
+     "key": "puja",
+     "spokenKey": "puja",
+     "s": 56.045,
+     "e": 56.44
+    },
+    {
+     "shown": "ki",
+     "spoken": "ki",
+     "key": "ki",
+     "spokenKey": "ki",
+     "s": 56.44,
+     "e": 56.553
+    },
+    {
+     "shown": "sabse",
+     "spoken": "sabse",
+     "key": "sabse",
+     "spokenKey": "sabse",
+     "s": 56.553,
+     "e": 57.005
+    },
+    {
+     "shown": "mashhoor",
+     "spoken": "mashhoor",
+     "key": "mashhoor",
+     "spokenKey": "mashhoor",
+     "s": 57.005,
+     "e": 57.513
+    },
+    {
+     "shown": "katha",
+     "spoken": "katha",
+     "key": "katha",
+     "spokenKey": "katha",
+     "s": 57.513,
+     "e": 57.908
+    },
+    {
+     "shown": "yahi",
+     "spoken": "yahi",
+     "key": "yahi",
+     "spokenKey": "yahi",
+     "s": 57.908,
+     "e": 58.191
+    },
+    {
+     "shown": "hai,",
+     "spoken": "hai,",
+     "key": "hai",
+     "spokenKey": "hai",
+     "s": 58.191,
+     "e": 58.36
+    },
+    {
+     "shown": "jab",
+     "spoken": "jab",
+     "key": "jab",
+     "spokenKey": "jab",
+     "s": 58.7,
+     "e": 58.81
+    }
+   ]
+  }
+ ]
+}
